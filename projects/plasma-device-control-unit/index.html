@@ -24,13 +24,13 @@
     <link rel="canonical" href="https://arseniykuzmin.github.io/projects/plasma-device-control-unit/">
     <link rel="alternate" href="https://queezz.github.io/projects/plasma-device-control-unit/">
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1783566494">
+    <link rel="stylesheet" href="styles/styles.css?v=1797094841">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1783566494" />
+    <link rel="stylesheet" href="styles/project.css?v=1797094841" />
 
 </head>
 
@@ -198,7 +198,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1783566494"></script>
+    <script src="scripts/scroltotop.js?v=1797094841"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -225,13 +225,15 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
                         <li><a href="projects/cell-adhesion-study/">Cell Adhesion Study</a></li>
 
+                        <li><a href="projects/pihti-setup/">PIHTI Experimental Setup</a></li>
+
                         <li><a href="projects/plasma-device-control-unit/" class="is-active" aria-current="page">Plasma Device Control Unit</a></li>
 
                         <li><a href="projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
 
                         <li><a href="projects/quest-permeation-experiments/">Permeation Experiments in QUEST</a></li>
 
-                        <li><a href="projects/carbon-impurity-flow-lhd/">Carbon impurity flow in LHD</a></li>
+                        <li><a href="projects/carbon-impurity-flow-lhd/">Carbon Impurity Flow in LHD</a></li>
 
                         <li><a href="projects/boron-powder-plasma-sputtering/">Boron powder plasma sputtering</a></li>
 
@@ -239,11 +241,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
                         <li><a href="projects/seawater-desalination-device/">Sea Water Desalination Device</a></li>
 
-                        <li><a href="projects/echelle-spectrometer-gui/">GUI for Echelle Spectrometer Image processing</a></li>
+                        <li><a href="projects/echelle-spectrometer-gui/">Echelle Spectrometer Image Processing</a></li>
 
                         <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
 
-                        <li><a href="projects/fulcher-alpha-analizer/">Fulcher-alpha Emission Analizer</a></li>
+                        <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
 
                     </ul>
                 </nav>
@@ -256,7 +258,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                         Details
                     </button>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Instrument control</p><h1 class="project-title">Plasma Device Control Unit</h1><p class="project-subtitle">Open-source control and acquisition unit for plasma experiments.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Plasma Device Control Unit" decoding="async" fetchpriority="high" src="/projects/plasma-device-control-unit/controlunit-render.jpg"/><figcaption>CAD layout of the aluminum-framed unit — a Raspberry Pi with a stacked HAT, DAC boards, and a front panel of feedthroughs, thermocouple ports, and mains inlet.</figcaption></figure><article class="project-body"><p>An open-source control and data-acquisition unit for my plasma irradiation and
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Instrument control</p><h1 class="project-title">Plasma Device Control Unit</h1><p class="project-subtitle">Raspberry Pi control and acquisition unit for plasma experiments, now growing into a family of networked ESP32 instrument boxes.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Plasma Device Control Unit" decoding="async" fetchpriority="high" src="/projects/plasma-device-control-unit/controlunit-render.jpg"/><figcaption>CAD layout of the aluminum-framed unit — a Raspberry Pi with a stacked HAT, DAC boards, and a front panel of feedthroughs, thermocouple ports, and mains inlet.</figcaption></figure><article class="project-body"><p>An open-source control and data-acquisition unit for my plasma irradiation and
 hydrogen transport experiments (PIHTI). It runs on a Raspberry Pi with a
 Python/PyQt interface — logging vacuum and plasma parameters, driving the gas
 flows, and closing the loop on plasma current — while staying cheap, hackable,
@@ -265,13 +267,18 @@ and fully documented.</p></article></section><section class="project-more"><h2 i
 <li>Orchestrates a plasma run end to end — logging chamber pressures and
   plasma/probe currents through onboard ADC boards over long, steady-state
   operations.</li>
-<li>Drives the process-gas mass-flow controllers and closes a feedback loop on
-  the plasma current.</li>
+<li>Drives the process-gas mass-flow controllers (H₂ and O₂) and, since April
+  2026, closes a PID loop on the plasma current through a galvanically
+  isolated DAC.</li>
 <li>Emits sync signals and a front-panel LED to time-align external instruments
   such as the QMS.</li>
+<li>Records the plasma power supply's voltage and current over LAN, when wanted.</li>
+<li>Answers a browser as well: a read-only web view lets anyone on the lab
+  network see the rig's state without touching it.</li>
 <li>Built on a Raspberry Pi with custom PiHat breakout PCBs, Hall current
   sensors, a proper power supply, and deliberate grounding and EMI proofing.</li>
-<li>Python software — open-source and documented.</li>
+<li>Python software — open-source and documented. Off the rig, the same program
+  starts on Windows or macOS with dummy hardware, for development and teaching.</li>
 </ul>
 <h2 id="from-spaghetti-to-an-instrument">From spaghetti to an instrument</h2>
 <p>The unit grew up over six years. It began as a bare Raspberry Pi and a HAT
@@ -281,15 +288,34 @@ with the boards, breadboard, and feedthroughs laid out behind a real front
 panel. The current generation adds a proper MeanWell PSU, custom breakout PCBs,
 and genuine attention to grounding and signal routing: the difference between
 "works on the bench" and an instrument you can trust.</p>
-<h2 id="where-its-going">Where it's going</h2>
-<p>The next step trades the single box for <strong>small, self-contained modules</strong> —
-3D-printed slide-in cases that drop into a rack, each an ESP32 (or Raspberry Pi)
-that talks over <strong>LAN</strong>. Let the network carry the distance, and keep the fast,
-noisy SPI/I²C buses local to each module, so a sensor's analog front end never
-has to cross the lab.</p>
-<p>It's a deliberate bet against the National Instruments / LabVIEW way: something
-more flexible, far cheaper, and — honestly — more charming. If there is ever
-time to finish it. But someone will.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-spaghetti.jpg"/></div><figcaption>2019 — a bare Raspberry Pi and HAT in a food container, wired straight into the plasma bench.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-prototype.jpg"/></div><figcaption>2020 — the breadboard prototype beside its CAD render and the first aluminum-extrusion enclosure.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-pcb.jpg"/></div><figcaption>2025 — the custom aklab Pi-Hat Breakout (rev 1) PCB, retiring the hand-soldered perfboards for a proper board.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-panel-2026.jpg"/></div><figcaption>2026 — cleaning up the plug interfaces — the scratched, hand-labeled panel (bottom) gives way to keyed connectors, labeled BNCs, and an RJ45 for LAN (top).</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-heater.jpg"/></div><figcaption>A sibling 3D-printed module — the probe-heater box — small, self-contained, and slide-in, the way the design is heading.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-tclogger.jpg"/></div><figcaption>The new direction in the flesh — a networked ESP32 thermocouple logger, 3D-printed, with an OLED readout and phone access over Wi-Fi.</figcaption></figure></div></div>
+<h2 id="the-continuation-small-networked-boxes">The continuation: small networked boxes</h2>
+<p>The plan was to trade the single box for <strong>small, self-contained modules</strong> —
+3D-printed cases, each an ESP32 that talks over the network. Let the network
+carry the distance, and keep the fast, noisy SPI/I²C buses local to each
+module, so a sensor's analog front end never has to cross the lab.</p>
+<p>That plan is now hardware on the bench:</p>
+<ul>
+<li><strong>TC logger (2025–).</strong> The first box: an ESP32 with a MAX31855
+  thermocouple amplifier, a real-time clock, an SD card and a small OLED. It
+  logs to its own SD card, serves its own web page over Wi-Fi, and can be read
+  from a phone.</li>
+<li><strong>One firmware, a family of boxes.</strong> The same codebase now builds a
+  thermocouple logger, a weather box (temperature and humidity), and a current
+  box that reads a Hall-effect transducer through a 24-bit ADC. A fix to the
+  Wi-Fi, the logging, or the web page reaches every box at once.</li>
+<li><strong>LabKeeper (2026).</strong> A small Python web server that finds the boxes on the
+  network, shows them live in a browser, and records named runs to one CSV per
+  box. The boxes never depend on it: each keeps measuring and writing its own
+  SD card, which stays the original record.</li>
+<li><strong>Boards.</strong> Custom KiCad boards, generated from Python sources: a head for
+  the current box (first revision built and reading in December 2026), a front panel with
+  the display, buttons and status LEDs on one cable, and a second-generation
+  logger motherboard that puts the clock and SD card on the board itself.</li>
+</ul>
+<p>It's a deliberate bet against the National Instruments / LabVIEW way:
+something more flexible, far cheaper, and — honestly — more charming. The
+Raspberry Pi unit still runs the plasma; the boxes grow around it, one
+instrument at a time.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-spaghetti.jpg"/></div><figcaption>2019 — a bare Raspberry Pi and HAT in a food container, wired straight into the plasma bench.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-prototype.jpg"/></div><figcaption>2020 — the breadboard prototype beside its CAD render and the first aluminum-extrusion enclosure.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-pcb.jpg"/></div><figcaption>2025 — the custom aklab Pi-Hat Breakout (rev 1) PCB, retiring the hand-soldered perfboards for a proper board.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-panel-2026.jpg"/></div><figcaption>2026 — cleaning up the plug interfaces — the scratched, hand-labeled panel (bottom) gives way to keyed connectors, labeled BNCs, and an RJ45 for LAN (top).</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-heater.jpg"/></div><figcaption>A sibling 3D-printed module — the probe-heater box — small, self-contained, and slide-in, the way the design is heading.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-tclogger.jpg"/></div><figcaption>The new direction in the flesh — a networked ESP32 thermocouple logger, 3D-printed, with an OLED readout and phone access over Wi-Fi.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" height="1600" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-hall-head-breakout.jpg" width="1200"/></div><figcaption>December 2026 — the current box's Hall head (top) above the ESP32 logger breakout, both custom aklab boards, on a 3D-printed base.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" height="1600" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-hall-head.jpg" width="1200"/></div><figcaption>The Hall head, first revision — a LEM HO 6-P transducer with the measured wire through its aperture, read by a 24-bit ADS1220 ADC.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" height="1600" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-current-box.jpg" width="1200"/></div><figcaption>The assembled current box showing its reading on the OLED. Like every box, it logs to its own SD card and serves its own Wi-Fi page.</figcaption></figure></div></div>
             </main>
 
             <aside class="project-rail project-rail--right">
@@ -327,7 +353,7 @@ time to finish it. But someone will.</p></section><h2 class="project-section-tit
 
                         <li class="lvl-2"><a href="projects/plasma-device-control-unit/#from-spaghetti-to-an-instrument">From spaghetti to an instrument</a></li>
 
-                        <li class="lvl-2"><a href="projects/plasma-device-control-unit/#where-its-going">Where it&#39;s going</a></li>
+                        <li class="lvl-2"><a href="projects/plasma-device-control-unit/#the-continuation-small-networked-boxes">The continuation: small networked boxes</a></li>
 
                         <li class="lvl-2"><a href="projects/plasma-device-control-unit/#gallery">Gallery</a></li>
 
@@ -378,7 +404,7 @@ time to finish it. But someone will.</p></section><h2 class="project-section-tit
 
                         <li class="lvl-2"><a href="projects/plasma-device-control-unit/#from-spaghetti-to-an-instrument">From spaghetti to an instrument</a></li>
 
-                        <li class="lvl-2"><a href="projects/plasma-device-control-unit/#where-its-going">Where it&#39;s going</a></li>
+                        <li class="lvl-2"><a href="projects/plasma-device-control-unit/#the-continuation-small-networked-boxes">The continuation: small networked boxes</a></li>
 
                         <li class="lvl-2"><a href="projects/plasma-device-control-unit/#gallery">Gallery</a></li>
 
@@ -394,7 +420,7 @@ time to finish it. But someone will.</p></section><h2 class="project-section-tit
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"></script>
-  <script defer src="scripts/project_detail_ui.js?v=1783566494"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797094841"></script>
 
 </body>
 

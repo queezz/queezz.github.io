@@ -24,13 +24,13 @@
     <link rel="canonical" href="https://arseniykuzmin.github.io/projects/quest-permeation-experiments/">
     <link rel="alternate" href="https://queezz.github.io/projects/quest-permeation-experiments/">
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1783566494">
+    <link rel="stylesheet" href="styles/styles.css?v=1797094841">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1783566494" />
+    <link rel="stylesheet" href="styles/project.css?v=1797094841" />
 
 </head>
 
@@ -198,7 +198,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1783566494"></script>
+    <script src="scripts/scroltotop.js?v=1797094841"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -225,13 +225,15 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
                         <li><a href="projects/cell-adhesion-study/">Cell Adhesion Study</a></li>
 
+                        <li><a href="projects/pihti-setup/">PIHTI Experimental Setup</a></li>
+
                         <li><a href="projects/plasma-device-control-unit/">Plasma Device Control Unit</a></li>
 
                         <li><a href="projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
 
                         <li><a href="projects/quest-permeation-experiments/" class="is-active" aria-current="page">Permeation Experiments in QUEST</a></li>
 
-                        <li><a href="projects/carbon-impurity-flow-lhd/">Carbon impurity flow in LHD</a></li>
+                        <li><a href="projects/carbon-impurity-flow-lhd/">Carbon Impurity Flow in LHD</a></li>
 
                         <li><a href="projects/boron-powder-plasma-sputtering/">Boron powder plasma sputtering</a></li>
 
@@ -239,11 +241,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
                         <li><a href="projects/seawater-desalination-device/">Sea Water Desalination Device</a></li>
 
-                        <li><a href="projects/echelle-spectrometer-gui/">GUI for Echelle Spectrometer Image processing</a></li>
+                        <li><a href="projects/echelle-spectrometer-gui/">Echelle Spectrometer Image Processing</a></li>
 
                         <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
 
-                        <li><a href="projects/fulcher-alpha-analizer/">Fulcher-alpha Emission Analizer</a></li>
+                        <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
 
                     </ul>
                 </nav>
@@ -256,13 +258,79 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                         Details
                     </button>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Tokamak diagnostic</p><h1 class="project-title">Permeation Experiments in QUEST</h1><p class="project-subtitle">Hydrogen flux measurements with membrane probes in QUEST tokamak.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Permeation Experiments in QUEST" decoding="async" fetchpriority="high" height="235" src="generated/project-cards/quest-permeation-experiments.webp?v=1783566494" width="176"/></figure><article class="project-body"><p>For several years I worked as a member of the QUEST tokamak team. I worked with membrane prboes to detect atomic and ionic hydrogen flux, coming to the walls of the device. Several iterations of the diagnostic were designed and adopted, and several papers regarding hydrogen recycling in QUEST were published.</p></article></section></div>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Tokamak diagnostic</p><h1 class="project-title">Permeation Experiments in QUEST</h1><p class="project-subtitle">Measuring the atomic and ionic hydrogen flux that reaches the walls of a steady-state tokamak.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Permeation Experiments in QUEST" decoding="async" fetchpriority="high" height="235" src="generated/project-cards/quest-permeation-experiments.webp?v=1797094841" width="176"/><figcaption>Inside the QUEST vacuum vessel.</figcaption></figure><article class="project-body"><p>From 2013 to 2017 I was a member of the QUEST spherical tokamak team at
+Kyushu University. My work there was about one question: how much hydrogen is
+the wall really taking in, and where? To answer it I used permeation membrane
+probes, which measure the atomic and ionic hydrogen flux arriving at the walls
+of the device directly.</p></article></section><section class="project-more"><h2 id="why-measure-the-wall-directly">Why measure the wall directly</h2>
+<p>QUEST runs long, fully non-inductive discharges (up to 820 s) with all-metal,
+temperature-controlled walls. A global gas balance showed that during
+steady-state operation the wall pumps hydrogen: 70–80% of the injected H₂
+could be retained in the plasma-facing materials, and right after the plasma
+ended the release rate jumped to about 10¹⁹ H/s. A global balance tells you
+how much is retained. It cannot tell you where, or by which channel. A probe
+in the wall can.</p>
+<h2 id="the-probe">The probe</h2>
+<p>A thin metal membrane faces the plasma. Hydrogen atoms and ions that land on
+its front surface diffuse through it, and the permeated flux is measured on
+the vacuum side; a diffusion model fitted to that signal recovers the flux
+that hit the membrane. The probe went through several iterations with
+colleagues at Kyushu and Kyoto universities:</p>
+<ul>
+<li><strong>F82H ferritic steel membranes</strong>, a first-wall candidate material, which
+  also showed how surface impurity layers change permeation.</li>
+<li><strong>PdCu alloy membranes</strong>, characterized in the laboratory for high
+  sensitivity and a response time of about a second or less at 473 K.</li>
+<li><strong>Four fixed probes and one movable probe</strong> around the poloidal
+  cross-section, sensitive enough to follow a 10% modulation of the incident
+  flux, about 10¹⁷ H m⁻² s⁻¹.</li>
+<li><strong>Tungsten-coated membranes</strong>, to see how a sputter-deposited W layer
+  changes plasma-driven permeation.</li>
+</ul>
+<h2 id="what-we-found">What we found</h2>
+<ul>
+<li>Far from the main plasma-wall contact, atomic hydrogen dominates. Behind
+  the plasma-facing components the incident flux profile was nearly flat,
+  about 2 × 10¹⁸ H m⁻² s⁻¹.</li>
+<li>Adding a reciprocating Langmuir probe separates ions from atoms. Behind the
+  plasma-facing components the ion flux is negligible, and the atomic flux
+  falls to about 4 × 10¹⁵ H m⁻² s⁻¹, roughly 6% of its value just in front of
+  them.</li>
+<li>These wall-side measurements fed into the team's particle-balance and wall
+  models of hydrogen recycling in long-duration discharges.</li>
+</ul>
+<h2 id="a-recycling-monitor">A recycling monitor</h2>
+<p>The last iteration combines the permeation membrane with a Langmuir probe in
+one head: a monitor for both the atomic and the ionic hydrogen flux to
+plasma-facing components. It covers fluxes from 10¹⁶ to more than
+10²⁰ H m⁻² s⁻¹ with a 0.1–0.5 s response. A preparation chamber cleans the
+membrane with argon plasma, and visible spectroscopy gives an absolute
+calibration.</p></section></div>
             </main>
 
             <aside class="project-rail project-rail--right">
                 <div class="rail-card">
                     <p class="rail-card-label">Category</p>
                     <p class="rail-card-value">Tokamak diagnostic</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Details</p>
+
+                    <p class="rail-card-label">Period</p>
+                    <p class="rail-card-value">2013–2017 (analysis and papers through 2023)</p>
+
+
+                    <p class="rail-card-label">Lab</p>
+                    <p class="rail-card-value">Kyushu University, RIAM — QUEST spherical tokamak</p>
+
+
+                    <div class="rail-link-list">
+
+                        <a href="https://www.triam.kyushu-u.ac.jp/QUEST_HP/indexen.html" target="_blank" rel="noopener noreferrer">QUEST &#8599;</a>
+
+                    </div>
+
                 </div>
 
 
@@ -273,6 +341,16 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
                         <div class="rail-paper-item">
                             <a href="publications.html#paper-10-1585-pfr-9-3405041" title="First Wall Particle Flux Measurements by an F82H Permeation Probe in QUEST">PFR 2014</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="publications.html#paper-10-1016-j-jnucmat-2014-12-092" title="Global gas balance and influence of atomic hydrogen irradiation on the wall inventory in steady-state operation of QUEST tokamak">JNM 2015</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="publications.html#paper-10-1016-j-jnucmat-2014-10-092" title="Effects of surface conditions on the plasma-driven permeation behaviour through a ferritic steel alloy observed in VEHICLE-1 and QUEST">JNM 2015</a>
 
                         </div>
 
@@ -297,6 +375,16 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                         </div>
 
                         <div class="rail-paper-item">
+                            <a href="publications.html#paper-10-1088-1741-4326-aa8121" title="Investigation of hydrogen recycling in long-duration discharges and its modification with a hot wall in the spherical tokamak QUEST">NF 2017</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="publications.html#paper-10-1088-1741-4326-ab1858" title="Particle balance investigation with the combination of the hydrogen barrier model and rate equations of hydrogen state in long duration discharges on an all-metal plasma facing wall in QUEST">NF 2019</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
                             <a href="publications.html#paper-10-1016-j-nme-2020-100872" title="Investigation of radial distribution of atomic hydrogen flux to the plasma facing components in steady state discharges in QUEST tokamak">NME 2021</a>
 
                         </div>
@@ -309,6 +397,21 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                     </div>
                 </div>
 
+
+                <nav class="rail-outline" aria-label="On this page">
+                    <p class="rail-outline-title">On this page</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="projects/quest-permeation-experiments/#why-measure-the-wall-directly">Why measure the wall directly</a></li>
+
+                        <li class="lvl-2"><a href="projects/quest-permeation-experiments/#the-probe">The probe</a></li>
+
+                        <li class="lvl-2"><a href="projects/quest-permeation-experiments/#what-we-found">What we found</a></li>
+
+                        <li class="lvl-2"><a href="projects/quest-permeation-experiments/#a-recycling-monitor">A recycling monitor</a></li>
+
+                    </ul>
+                </nav>
 
             </aside>
         </div>
@@ -325,6 +428,25 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                     <p class="rail-card-value">Tokamak diagnostic</p>
                 </div>
 
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Details</p>
+
+                    <p class="rail-card-label">Period</p>
+                    <p class="rail-card-value">2013–2017 (analysis and papers through 2023)</p>
+
+
+                    <p class="rail-card-label">Lab</p>
+                    <p class="rail-card-value">Kyushu University, RIAM — QUEST spherical tokamak</p>
+
+
+                    <div class="rail-link-list">
+
+                        <a href="https://www.triam.kyushu-u.ac.jp/QUEST_HP/indexen.html" target="_blank" rel="noopener noreferrer">QUEST &#8599;</a>
+
+                    </div>
+
+                </div>
+
 
 
                 <div class="rail-card rail-card--papers">
@@ -333,6 +455,16 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
                         <div class="rail-paper-item">
                             <a href="publications.html#paper-10-1585-pfr-9-3405041" title="First Wall Particle Flux Measurements by an F82H Permeation Probe in QUEST">PFR 2014</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="publications.html#paper-10-1016-j-jnucmat-2014-12-092" title="Global gas balance and influence of atomic hydrogen irradiation on the wall inventory in steady-state operation of QUEST tokamak">JNM 2015</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="publications.html#paper-10-1016-j-jnucmat-2014-10-092" title="Effects of surface conditions on the plasma-driven permeation behaviour through a ferritic steel alloy observed in VEHICLE-1 and QUEST">JNM 2015</a>
 
                         </div>
 
@@ -357,6 +489,16 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                         </div>
 
                         <div class="rail-paper-item">
+                            <a href="publications.html#paper-10-1088-1741-4326-aa8121" title="Investigation of hydrogen recycling in long-duration discharges and its modification with a hot wall in the spherical tokamak QUEST">NF 2017</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="publications.html#paper-10-1088-1741-4326-ab1858" title="Particle balance investigation with the combination of the hydrogen barrier model and rate equations of hydrogen state in long duration discharges on an all-metal plasma facing wall in QUEST">NF 2019</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
                             <a href="publications.html#paper-10-1016-j-nme-2020-100872" title="Investigation of radial distribution of atomic hydrogen flux to the plasma facing components in steady state discharges in QUEST tokamak">NME 2021</a>
 
                         </div>
@@ -370,6 +512,21 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 </div>
 
 
+                <nav class="rail-outline project-drawer-outline" aria-label="On this page">
+                    <p class="rail-outline-title">On this page</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="projects/quest-permeation-experiments/#why-measure-the-wall-directly">Why measure the wall directly</a></li>
+
+                        <li class="lvl-2"><a href="projects/quest-permeation-experiments/#the-probe">The probe</a></li>
+
+                        <li class="lvl-2"><a href="projects/quest-permeation-experiments/#what-we-found">What we found</a></li>
+
+                        <li class="lvl-2"><a href="projects/quest-permeation-experiments/#a-recycling-monitor">A recycling monitor</a></li>
+
+                    </ul>
+                </nav>
+
             </aside>
         </div>
     </section>
@@ -379,7 +536,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"></script>
-  <script defer src="scripts/project_detail_ui.js?v=1783566494"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797094841"></script>
 
 </body>
 

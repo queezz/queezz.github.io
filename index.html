@@ -24,12 +24,12 @@
     <link rel="canonical" href="https://arseniykuzmin.github.io/">
     <link rel="alternate" href="https://queezz.github.io/">
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1783566494">
+    <link rel="stylesheet" href="styles/styles.css?v=1797094841">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
-    <link rel="stylesheet" href="styles/about.css?v=1783566494">
+    <link rel="stylesheet" href="styles/about.css?v=1797094841">
     <meta name="keywords" content="physics, fusion, hydrogen, oxygen, tokamak">
     <meta name="viewport" content="width=device-width">
     <meta name="description" content="Plasma physicist">
@@ -204,7 +204,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1783566494"></script>
+    <script src="scripts/scroltotop.js?v=1797094841"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -220,7 +220,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="photo-frame">
 
                     <picture>
-                        <source srcset="generated/about/kaa-320.webp?v=1783566494" type="image/webp">
+                        <source srcset="generated/about/kaa-320.webp?v=1797094841" type="image/webp">
                         <img src="static/kaa.png" alt="Arseniy Kuzmin" width="259" height="320" decoding="async" fetchpriority="high">
                     </picture>
 
@@ -424,13 +424,13 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                         <span class="experience-meta">
                             <span class="experience-dates">12/2018 - Present</span>
 
-                            <span class="experience-duration">7y 7m</span>
+                            <span class="experience-duration" data-start="12/2018" data-end="Present">8y</span>
 
                         </span>
                     </summary>
                     <div class="experience-description">
                         <p class="experience-affiliation"><a href="https://www.kyoto-u.ac.jp/en" target="_blank" rel="noopener noreferrer">Kyoto University</a> (Kyoto, Japan)</p>
-                        <p>Research on hydrogen interaction with materials and surface analysis using laser-based diagnostics. Supervising students and teaching undergraduate physics. Collaborating with <a href='https://www.triam.kyushu-u.ac.jp/QUEST_HP/indexen.html' target='_blank' rel='noopener noreferrer'>Kyushu Univ.</a> and <a href='http://www.nifs.ac.jp/index.html' target='_blank' rel='noopener noreferrer'>NIFS</a>. Full project: <a href='projects.html#hydrogen-gettering'>Hydrogen Getter Films</a>.</p>
+                        <p>Research on hydrogen interaction with materials and surface analysis using laser-based diagnostics. Supervising students and teaching undergraduate physics. Collaborating with <a href='https://www.triam.kyushu-u.ac.jp/QUEST_HP/indexen.html' target='_blank' rel='noopener noreferrer'>Kyushu Univ.</a> and <a href='http://www.nifs.ac.jp/index.html' target='_blank' rel='noopener noreferrer'>NIFS</a>.</p>
                     </div>
                 </details>
 
@@ -444,7 +444,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                         <span class="experience-meta">
                             <span class="experience-dates">04/2017 - 11/2018</span>
 
-                            <span class="experience-duration">1y 7m</span>
+                            <span class="experience-duration" data-start="04/2017" data-end="11/2018">1y 7m</span>
 
                         </span>
                     </summary>
@@ -464,7 +464,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                         <span class="experience-meta">
                             <span class="experience-dates">06/2013 - 03/2017</span>
 
-                            <span class="experience-duration">3y 9m</span>
+                            <span class="experience-duration" data-start="06/2013" data-end="03/2017">3y 9m</span>
 
                         </span>
                     </summary>
@@ -484,7 +484,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                         <span class="experience-meta">
                             <span class="experience-dates">10/2012 - 05/2013</span>
 
-                            <span class="experience-duration">7m</span>
+                            <span class="experience-duration" data-start="10/2012" data-end="05/2013">7m</span>
 
                         </span>
                     </summary>
@@ -504,7 +504,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                         <span class="experience-meta">
                             <span class="experience-dates">04/2008 - 09/2012</span>
 
-                            <span class="experience-duration">4y 5m</span>
+                            <span class="experience-duration" data-start="04/2008" data-end="09/2012">4y 5m</span>
 
                         </span>
                     </summary>
@@ -524,7 +524,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                         <span class="experience-meta">
                             <span class="experience-dates">03/2006 - 03/2008</span>
 
-                            <span class="experience-duration">2y</span>
+                            <span class="experience-duration" data-start="03/2006" data-end="03/2008">2y</span>
 
                         </span>
                     </summary>
@@ -638,6 +638,38 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     }
 
     normalizeDesktopState();
+})();
+
+(function () {
+    // The build writes each duration as of build day; recount here so an
+    // open-ended entry ("Present") stays current between deploys.
+    var spans = document.querySelectorAll('.experience-duration[data-start]');
+    if (!spans.length) return;
+
+    function monthIndex(value) {
+        var match = /^\s*(\d{1,2})\/(\d{4})\s*$/.exec(value || '');
+        if (!match) return null;
+        var month = parseInt(match[1], 10);
+        if (month < 1 || month > 12) return null;
+        return parseInt(match[2], 10) * 12 + (month - 1);
+    }
+
+    var today = new Date();
+    var current = today.getFullYear() * 12 + today.getMonth();
+
+    spans.forEach(function (span) {
+        var start = monthIndex(span.getAttribute('data-start'));
+        var endText = (span.getAttribute('data-end') || '').trim().toLowerCase();
+        var end = endText === 'present' ? current : monthIndex(endText);
+        if (start === null || end === null || end < start) return;
+        var months = end - start;
+        var years = Math.floor(months / 12);
+        var rest = months % 12;
+        var parts = [];
+        if (years) parts.push(years + 'y');
+        if (rest || !parts.length) parts.push(rest + 'm');
+        span.textContent = parts.join(' ');
+    });
 })();
 
 (function () {
