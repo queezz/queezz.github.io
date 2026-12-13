@@ -24,7 +24,7 @@
     <link rel="canonical" href="https://arseniykuzmin.github.io/projects.html">
     <link rel="alternate" href="https://queezz.github.io/projects.html">
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797123661">
+    <link rel="stylesheet" href="styles/styles.css?v=1797126170">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
@@ -204,7 +204,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797123661"></script>
+    <script src="scripts/scroltotop.js?v=1797126170"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -219,29 +219,58 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <h1 class="page-title">Projects</h1>
             </header>
 
-            <div class="grid-container" id="gridContainer">
+
+
+            <section class="project-group" aria-labelledby="place-kyoto">
+                <h2 class="project-group-title" id="place-kyoto">Kyoto University <span class="project-group-years">2018–present</span></h2>
+                <div class="grid-container">
 
 
 
-                <article class="grid-item" id="deposition-device">
-                    <a class="project-card-cover" href="projects/deposition-device/" aria-label="Open project: W-C Deposition Device"></a>
+
+                <article class="grid-item" id="boron-powder-plasma-sputtering">
+                    <a class="project-card-cover" href="projects/boron-powder-plasma-sputtering/" aria-label="Open project: Boron powder plasma sputtering"></a>
                     <figure class="project-card-media">
 
 
                         <picture>
-                            <source srcset="generated/project-cards/deposition-device.webp?v=1797123661" type="image/webp">
-                            <img src="/img/vup2-metal.jpg" alt="W-C Deposition Device" loading="eager" fetchpriority="high" decoding="async" width="720" height="720">
+                            <source srcset="generated/project-cards/boron-powder-plasma-sputtering.webp?v=1797126170" type="image/webp">
+                            <img src="/projects/boron-powder-plasma-sputtering/2024-11-11-Boron-Deposition-Installation-02.jpg" alt="Boron powder plasma sputtering" loading="eager" fetchpriority="high" decoding="async" width="720" height="720">
                         </picture>
 
                     </figure>
                     <div class="project-card-body">
-                        <span class="project-card-meta">Experimental device</span>
-                        <h2>W-C Deposition Device</h2>
-                        <p>Device for simultaneous tungsten-carbon film deposition.</p>
+                        <span class="project-card-meta">Plasma sputtering · 2024–present</span>
+                        <h3>Boron powder plasma sputtering</h3>
+                        <p>Plasma sputtering source for boron-film deposition and in-situ surface studies.</p>
+
+                    </div>
+                </article>
+
+
+
+
+                <article class="grid-item" id="fulcher-alpha-analizer">
+                    <a class="project-card-cover" href="projects/fulcher-alpha-analizer/" aria-label="Open project: Fulcher-α Emission Analyzer"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture>
+                            <source srcset="generated/project-cards/fulcher-alpha-analizer.webp?v=1797126170" type="image/webp">
+                            <img src="/img/fulcheranalizer.png" alt="Fulcher-α Emission Analyzer" loading="eager" fetchpriority="high" decoding="async" width="720" height="634">
+                        </picture>
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Analysis software · 2022–present</span>
+                        <h3>Fulcher-α Emission Analyzer</h3>
+                        <p>Open Python package for H₂ and D₂ rotational and vibrational temperatures from Fulcher-α spectra.</p>
 
                         <div class="project-card-papers" aria-label="Project outputs">
 
-                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-jnucmat-2013-01-211" aria-label="Publication: Deuterium trapping in carbon films formed in different deposition conditions" title="Deuterium trapping in carbon films formed in different deposition conditions">JNM 2013</a>
+                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-jqsrt-2021-107592" aria-label="Publication: Ro-vibrational population distribution in the ground state of hydrogen isotopologues in LHD peripheral plasmas deduced from emission spectroscopy" title="Ro-vibrational population distribution in the ground state of hydrogen isotopologues in LHD peripheral plasmas deduced from emission spectroscopy">JQSRT 2021</a>
+
+                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-jqsrt-2023-108751" aria-label="Publication: Plasma-parameter dependence of ro-vibrational temperatures for H₂ in LHD divertor" title="Plasma-parameter dependence of ro-vibrational temperatures for H₂ in LHD divertor">JQSRT 2023</a>
 
 
                         </div>
@@ -249,109 +278,6 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                     </div>
                 </article>
 
-
-
-                <article class="grid-item" id="hydrogen-retention-tore-supra">
-                    <a class="project-card-cover" href="projects/hydrogen-retention-tore-supra/" aria-label="Open project: Hydrogen Retention in Tore-Supra Tiles"></a>
-                    <figure class="project-card-media">
-
-
-                        <picture>
-                            <source srcset="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797123661" type="image/webp">
-                            <img src="/img/ToreSupra.png" alt="Hydrogen Retention in Tore-Supra Tiles" loading="eager" fetchpriority="high" decoding="async" width="673" height="534">
-                        </picture>
-
-                    </figure>
-                    <div class="project-card-body">
-                        <span class="project-card-meta">Materials analysis</span>
-                        <h2>Hydrogen Retention in Tore-Supra Tiles</h2>
-                        <p>Study of hydrogen retention in Tore-Supra tokamak tiles.</p>
-
-                        <div class="project-card-papers" aria-label="Project outputs">
-
-                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-jnucmat-2009-01-118" aria-label="Publication: Deuterium trapping in carbon fiber composites exposed to D plasma" title="Deuterium trapping in carbon fiber composites exposed to D plasma">JNM 2009</a>
-
-                            <a class="project-paper-link" href="publications.html#paper-10-1088-1742-6596-516-1-012026" aria-label="Publication: Hydrogen retention in volumetric CFC structure" title="Hydrogen retention in volumetric CFC structure">JPConf 2014</a>
-
-                            <a class="project-paper-link" href="publications.html#paper-10-21517-0202-3822-2009-32-3-30-34" aria-label="Publication: Study of hydrogen isotope capture and retention in the first wall tiles of Tore Supra tokamak" title="Study of hydrogen isotope capture and retention in the first wall tiles of Tore Supra tokamak">VANT 2009</a>
-
-
-                        </div>
-
-                    </div>
-                </article>
-
-
-
-                <article class="grid-item" id="wc-film-growth-model">
-                    <a class="project-card-cover" href="projects/wc-film-growth-model/" aria-label="Open project: Tungsten-Carbon Film Growth Model"></a>
-                    <figure class="project-card-media">
-
-
-                        <picture>
-                            <source srcset="generated/project-cards/wc-film-growth-model.webp?v=1797123661" type="image/webp">
-                            <img src="/img/wcfilm.jpg" alt="Tungsten-Carbon Film Growth Model" loading="eager" fetchpriority="high" decoding="async" width="720" height="340">
-                        </picture>
-
-                    </figure>
-                    <div class="project-card-body">
-                        <span class="project-card-meta">Growth model</span>
-                        <h2>Tungsten-Carbon Film Growth Model</h2>
-                        <p>Modeling growth of W-C films during dual sputtering.</p>
-
-                    </div>
-                </article>
-
-
-
-                <article class="grid-item" id="oxygen-removal-graphite-wall">
-                    <a class="project-card-cover" href="projects/oxygen-removal-graphite-wall/" aria-label="Open project: Oxygen Removal from Graphite Wall"></a>
-                    <figure class="project-card-media">
-
-
-                        <picture>
-                            <source srcset="generated/project-cards/oxygen-removal-graphite-wall.webp?v=1797123661" type="image/webp">
-                            <img src="/img/CO2-m.png" alt="Oxygen Removal from Graphite Wall" loading="eager" fetchpriority="high" decoding="async" width="720" height="522">
-                        </picture>
-
-                    </figure>
-                    <div class="project-card-body">
-                        <span class="project-card-meta">Plasma cleaning</span>
-                        <h2>Oxygen Removal from Graphite Wall</h2>
-                        <p>A doctoral-project piece of tokamak housekeeping: how energetic should cleaning ions be before they start burying the oxygen you are trying to remove?</p>
-
-                        <div class="project-card-papers" aria-label="Project outputs">
-
-                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-jnucmat-2010-10-054" aria-label="Publication: Glow discharge cleaning of carbon fiber composite and stainless steel" title="Glow discharge cleaning of carbon fiber composite and stainless steel">JNM 2011</a>
-
-                            <a class="project-paper-link" href="publications.html#paper-10-21517-0202-3822-2010-33-3-29-34" aria-label="Publication: Glow discharge cleaning of oxygen contaminated CFC and stainless steel" title="Glow discharge cleaning of oxygen contaminated CFC and stainless steel">VANT 2010</a>
-
-
-                        </div>
-
-                    </div>
-                </article>
-
-
-
-                <article class="grid-item" id="cell-adhesion-study">
-                    <a class="project-card-cover" href="projects/cell-adhesion-study/" aria-label="Open project: Cell Adhesion Study"></a>
-                    <figure class="project-card-media">
-
-
-                        <picture>
-                            <source srcset="generated/project-cards/cell-adhesion-study.webp?v=1797123661" type="image/webp">
-                            <img src="/img/bioshake.png" alt="Cell Adhesion Study" loading="lazy" fetchpriority="auto" decoding="async" width="720" height="720">
-                        </picture>
-
-                    </figure>
-                    <div class="project-card-body">
-                        <span class="project-card-meta">Bioinstrumentation</span>
-                        <h2>Cell Adhesion Study</h2>
-                        <p>Prototype to measure cell adhesion forces using automated tracking.</p>
-
-                    </div>
-                </article>
 
 
 
@@ -361,14 +287,14 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture>
-                            <source srcset="generated/project-cards/pihti-setup.webp?v=1797123661" type="image/webp">
-                            <img src="/projects/pihti-setup/pihti-assembly.png" alt="PIHTI Experimental Setup" loading="lazy" fetchpriority="auto" decoding="async" width="720" height="481">
+                            <source srcset="generated/project-cards/pihti-setup.webp?v=1797126170" type="image/webp">
+                            <img src="/projects/pihti-setup/pihti-assembly.png" alt="PIHTI Experimental Setup" loading="eager" fetchpriority="high" decoding="async" width="720" height="481">
                         </picture>
 
                     </figure>
                     <div class="project-card-body">
-                        <span class="project-card-meta">Experimental device</span>
-                        <h2>PIHTI Experimental Setup</h2>
+                        <span class="project-card-meta">Experimental device · 2019–present</span>
+                        <h3>PIHTI Experimental Setup</h3>
                         <p>Plasma-driven hydrogen permeation, thin films and in-situ Raman and LIBS in one vacuum apparatus, built since 2019.</p>
 
                         <div class="project-card-papers" aria-label="Project outputs">
@@ -383,20 +309,21 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
 
+
                 <article class="grid-item" id="plasma-device-control-unit">
                     <a class="project-card-cover" href="projects/plasma-device-control-unit/" aria-label="Open project: Plasma Device Control Unit"></a>
                     <figure class="project-card-media">
 
 
                         <picture>
-                            <source srcset="generated/project-cards/plasma-device-control-unit.webp?v=1797123661" type="image/webp">
-                            <img src="/img/ControlUnit.png" alt="Plasma Device Control Unit" loading="lazy" fetchpriority="auto" decoding="async" width="720" height="540">
+                            <source srcset="generated/project-cards/plasma-device-control-unit.webp?v=1797126170" type="image/webp">
+                            <img src="/img/ControlUnit.png" alt="Plasma Device Control Unit" loading="eager" fetchpriority="high" decoding="async" width="720" height="540">
                         </picture>
 
                     </figure>
                     <div class="project-card-body">
-                        <span class="project-card-meta">Instrument control</span>
-                        <h2>Plasma Device Control Unit</h2>
+                        <span class="project-card-meta">Instrument control · 2019–present</span>
+                        <h3>Plasma Device Control Unit</h3>
                         <p>Raspberry Pi control and acquisition unit for plasma experiments, now growing into a family of networked ESP32 instrument boxes.</p>
 
                     </div>
@@ -404,31 +331,132 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
 
-                <article class="grid-item" id="x-ray-filter-inspection">
-                    <a class="project-card-cover" href="projects/x-ray-filter-inspection/" aria-label="Open project: X-ray Filter for Non-destructive Inspection"></a>
+
+                <article class="grid-item" id="hydrogen-molecule-spectroscopy">
+                    <a class="project-card-cover" href="projects/hydrogen-molecule-spectroscopy/" aria-label="Open project: Hydrogen Molecule Spectroscopy"></a>
                     <figure class="project-card-media">
 
 
                         <picture>
-                            <source srcset="generated/project-cards/x-ray-filter-inspection.webp?v=1797123661" type="image/webp">
-                            <img src="/img/Xrayfilter.jpg" alt="X-ray Filter for Non-destructive Inspection" loading="lazy" fetchpriority="auto" decoding="async" width="592" height="555">
+                            <source srcset="generated/project-cards/hydrogen-molecule-spectroscopy.webp?v=1797126170" type="image/webp">
+                            <img src="/img/fulcheralpha.png" alt="Hydrogen Molecule Spectroscopy" loading="lazy" fetchpriority="auto" decoding="async" width="720" height="691">
                         </picture>
 
                     </figure>
                     <div class="project-card-body">
-                        <span class="project-card-meta">Design patent</span>
-                        <h2>X-ray Filter for Non-destructive Inspection</h2>
-                        <p>MCNP simulation and patented filter design for radioisotope inspection of annular welded joints.</p>
+                        <span class="project-card-meta">Molecular spectroscopy · 2018–present</span>
+                        <h3>Hydrogen Molecule Spectroscopy</h3>
+                        <p>Two-temperature ro-vibrational populations of H₂ and D₂ in the LHD divertor, from Fulcher-α spectra.</p>
 
                         <div class="project-card-papers" aria-label="Project outputs">
 
+                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-jqsrt-2021-107592" aria-label="Publication: Ro-vibrational population distribution in the ground state of hydrogen isotopologues in LHD peripheral plasmas deduced from emission spectroscopy" title="Ro-vibrational population distribution in the ground state of hydrogen isotopologues in LHD peripheral plasmas deduced from emission spectroscopy">JQSRT 2021</a>
 
-                            <a class="project-paper-link project-patent-link" href="https://patents.google.com/patent/RU2530452C1/en?oq=RU2530452C1" target="_blank" rel="noopener noreferrer" aria-label="Patent: RU2530452C1" title="Patent: RU2530452C1">Patent RU2530452C1</a>
+                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-jqsrt-2023-108751" aria-label="Publication: Plasma-parameter dependence of ro-vibrational temperatures for H₂ in LHD divertor" title="Plasma-parameter dependence of ro-vibrational temperatures for H₂ in LHD divertor">JQSRT 2023</a>
+
+                            <a class="project-paper-link" href="publications.html#paper-10-1063-5-0220933" aria-label="Publication: Experimental validation of a collision-radiation dataset for molecular hydrogen in plasmas" title="Experimental validation of a collision-radiation dataset for molecular hydrogen in plasmas">PoP 2024</a>
+
 
                         </div>
 
                     </div>
                 </article>
+
+
+
+
+                <article class="grid-item" id="cell-adhesion-study">
+                    <a class="project-card-cover" href="projects/cell-adhesion-study/" aria-label="Open project: Cell Adhesion Study"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture>
+                            <source srcset="generated/project-cards/cell-adhesion-study.webp?v=1797126170" type="image/webp">
+                            <img src="/img/bioshake.png" alt="Cell Adhesion Study" loading="lazy" fetchpriority="auto" decoding="async" width="720" height="720">
+                        </picture>
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Bioinstrumentation · 2021–2022</span>
+                        <h3>Cell Adhesion Study</h3>
+                        <p>Prototype to measure cell adhesion forces using automated tracking.</p>
+
+                    </div>
+                </article>
+
+                </div>
+            </section>
+
+            <section class="project-group" aria-labelledby="place-nifs">
+                <h2 class="project-group-title" id="place-nifs">National Institute for Fusion Science · LHD <span class="project-group-years">2017–2018</span></h2>
+                <div class="grid-container">
+
+
+
+
+                <article class="grid-item" id="echelle-spectrometer-gui">
+                    <a class="project-card-cover" href="projects/echelle-spectrometer-gui/" aria-label="Open project: Echelle Spectrometer Image Processing"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture>
+                            <source srcset="generated/project-cards/echelle-spectrometer-gui.webp?v=1797126170" type="image/webp">
+                            <img src="/img/echellegui.png" alt="Echelle Spectrometer Image Processing" loading="lazy" fetchpriority="auto" decoding="async" width="720" height="670">
+                        </picture>
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Analysis software · 2017–present</span>
+                        <h3>Echelle Spectrometer Image Processing</h3>
+                        <p>Open PyQt toolchain that turns 2D echelle images into calibrated LHD spectra.</p>
+
+                    </div>
+                </article>
+
+
+
+
+                <article class="grid-item" id="carbon-impurity-flow-lhd">
+                    <a class="project-card-cover" href="projects/carbon-impurity-flow-lhd/" aria-label="Open project: Carbon Impurity Flow in LHD"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture>
+                            <source srcset="generated/project-cards/carbon-impurity-flow-lhd.webp?v=1797126170" type="image/webp">
+                            <img src="/img/carbonflow.png" alt="Carbon Impurity Flow in LHD" loading="lazy" fetchpriority="auto" decoding="async" width="548" height="720">
+                        </picture>
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Spectroscopy analysis · 2017–2018</span>
+                        <h3>Carbon Impurity Flow in LHD</h3>
+                        <p>Doppler-shift measurements of carbon ion flows in the stochastic edge and divertor legs of LHD.</p>
+
+                        <div class="project-card-papers" aria-label="Project outputs">
+
+                            <a class="project-paper-link" href="publications.html#paper-10-1585-pfr-13-3402058" aria-label="Publication: Measurements of the Impurity Flow Velocity and Temperature in Deuterium and Hydrogen Plasmas in the Divertor Legs of the Stochastic Layer in LHD" title="Measurements of the Impurity Flow Velocity and Temperature in Deuterium and Hydrogen Plasmas in the Divertor Legs of the Stochastic Layer in LHD">PFR 2018</a>
+
+                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-nme-2018-11-009" aria-label="Publication: Analysis of the impurity flow velocity in a wide plasma parameter range for deuterium and hydrogen plasmas in the divertor legs of the stochastic layer in LHD" title="Analysis of the impurity flow velocity in a wide plasma parameter range for deuterium and hydrogen plasmas in the divertor legs of the stochastic layer in LHD">NME 2018</a>
+
+                            <a class="project-paper-link" href="publications.html#paper-10-1585-pfr-13-3402030" aria-label="Publication: Measurement of Impurity Emission Intensity Distribution in the Edge Region of LHD and Its Relation with Magnetic Field Structure" title="Measurement of Impurity Emission Intensity Distribution in the Edge Region of LHD and Its Relation with Magnetic Field Structure">PFR 2018</a>
+
+                            <a class="project-paper-link" href="publications.html#paper-10-1063-1-5048218" aria-label="Publication: Single field-of-view tomographic imaging of 3D impurity emission distribution in magnetized edge plasma of LHD" title="Single field-of-view tomographic imaging of 3D impurity emission distribution in magnetized edge plasma of LHD">RSI 2018</a>
+
+                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-nme-2019-02-015" aria-label="Publication: Three dimensional distribution of impurity emission in the edge region of LHD obtained by single field-of-view tomography" title="Three dimensional distribution of impurity emission in the edge region of LHD obtained by single field-of-view tomography">NME 2019</a>
+
+
+                        </div>
+
+                    </div>
+                </article>
+
+                </div>
+            </section>
+
+            <section class="project-group" aria-labelledby="place-quest">
+                <h2 class="project-group-title" id="place-quest">Kyushu University · QUEST tokamak <span class="project-group-years">2013–2017</span></h2>
+                <div class="grid-container">
+
 
 
 
@@ -438,14 +466,14 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture>
-                            <source srcset="generated/project-cards/quest-permeation-experiments.webp?v=1797123661" type="image/webp">
+                            <source srcset="generated/project-cards/quest-permeation-experiments.webp?v=1797126170" type="image/webp">
                             <img src="/img/kaainquest.jpg" alt="Permeation Experiments in QUEST" loading="lazy" fetchpriority="auto" decoding="async" width="176" height="235">
                         </picture>
 
                     </figure>
                     <div class="project-card-body">
-                        <span class="project-card-meta">Tokamak diagnostic</span>
-                        <h2>Permeation Experiments in QUEST</h2>
+                        <span class="project-card-meta">Tokamak diagnostic · 2013–2017</span>
+                        <h3>Permeation Experiments in QUEST</h3>
                         <p>Hydrogen flux measurements with membrane probes in QUEST tokamak.</p>
 
                         <div class="project-card-papers" aria-label="Project outputs">
@@ -478,35 +506,71 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                     </div>
                 </article>
 
+                </div>
+            </section>
+
+            <section class="project-group" aria-labelledby="place-industry">
+                <h2 class="project-group-title" id="place-industry">Research Institute of Technical Physics and Automation <span class="project-group-years">2012–2013</span></h2>
+                <div class="grid-container">
 
 
-                <article class="grid-item" id="carbon-impurity-flow-lhd">
-                    <a class="project-card-cover" href="projects/carbon-impurity-flow-lhd/" aria-label="Open project: Carbon Impurity Flow in LHD"></a>
+
+
+                <article class="grid-item" id="x-ray-filter-inspection">
+                    <a class="project-card-cover" href="projects/x-ray-filter-inspection/" aria-label="Open project: X-ray Filter for Non-destructive Inspection"></a>
                     <figure class="project-card-media">
 
 
                         <picture>
-                            <source srcset="generated/project-cards/carbon-impurity-flow-lhd.webp?v=1797123661" type="image/webp">
-                            <img src="/img/carbonflow.png" alt="Carbon Impurity Flow in LHD" loading="lazy" fetchpriority="auto" decoding="async" width="548" height="720">
+                            <source srcset="generated/project-cards/x-ray-filter-inspection.webp?v=1797126170" type="image/webp">
+                            <img src="/img/Xrayfilter.jpg" alt="X-ray Filter for Non-destructive Inspection" loading="lazy" fetchpriority="auto" decoding="async" width="592" height="555">
                         </picture>
 
                     </figure>
                     <div class="project-card-body">
-                        <span class="project-card-meta">Spectroscopy analysis</span>
-                        <h2>Carbon Impurity Flow in LHD</h2>
-                        <p>Doppler-shift measurements of carbon ion flows in the stochastic edge and divertor legs of LHD.</p>
+                        <span class="project-card-meta">Design patent · 2012–2013</span>
+                        <h3>X-ray Filter for Non-destructive Inspection</h3>
+                        <p>MCNP simulation and patented filter design for radioisotope inspection of annular welded joints.</p>
 
                         <div class="project-card-papers" aria-label="Project outputs">
 
-                            <a class="project-paper-link" href="publications.html#paper-10-1585-pfr-13-3402058" aria-label="Publication: Measurements of the Impurity Flow Velocity and Temperature in Deuterium and Hydrogen Plasmas in the Divertor Legs of the Stochastic Layer in LHD" title="Measurements of the Impurity Flow Velocity and Temperature in Deuterium and Hydrogen Plasmas in the Divertor Legs of the Stochastic Layer in LHD">PFR 2018</a>
 
-                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-nme-2018-11-009" aria-label="Publication: Analysis of the impurity flow velocity in a wide plasma parameter range for deuterium and hydrogen plasmas in the divertor legs of the stochastic layer in LHD" title="Analysis of the impurity flow velocity in a wide plasma parameter range for deuterium and hydrogen plasmas in the divertor legs of the stochastic layer in LHD">NME 2018</a>
+                            <a class="project-paper-link project-patent-link" href="https://patents.google.com/patent/RU2530452C1/en?oq=RU2530452C1" target="_blank" rel="noopener noreferrer" aria-label="Patent: RU2530452C1" title="Patent: RU2530452C1">Patent RU2530452C1</a>
 
-                            <a class="project-paper-link" href="publications.html#paper-10-1585-pfr-13-3402030" aria-label="Publication: Measurement of Impurity Emission Intensity Distribution in the Edge Region of LHD and Its Relation with Magnetic Field Structure" title="Measurement of Impurity Emission Intensity Distribution in the Edge Region of LHD and Its Relation with Magnetic Field Structure">PFR 2018</a>
+                        </div>
 
-                            <a class="project-paper-link" href="publications.html#paper-10-1063-1-5048218" aria-label="Publication: Single field-of-view tomographic imaging of 3D impurity emission distribution in magnetized edge plasma of LHD" title="Single field-of-view tomographic imaging of 3D impurity emission distribution in magnetized edge plasma of LHD">RSI 2018</a>
+                    </div>
+                </article>
 
-                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-nme-2019-02-015" aria-label="Publication: Three dimensional distribution of impurity emission in the edge region of LHD obtained by single field-of-view tomography" title="Three dimensional distribution of impurity emission in the edge region of LHD obtained by single field-of-view tomography">NME 2019</a>
+                </div>
+            </section>
+
+            <section class="project-group" aria-labelledby="place-mephi">
+                <h2 class="project-group-title" id="place-mephi">National Research Nuclear University MEPhI <span class="project-group-years">2006–2012</span></h2>
+                <div class="grid-container">
+
+
+
+
+                <article class="grid-item" id="deposition-device">
+                    <a class="project-card-cover" href="projects/deposition-device/" aria-label="Open project: W-C Deposition Device"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture>
+                            <source srcset="generated/project-cards/deposition-device.webp?v=1797126170" type="image/webp">
+                            <img src="/img/vup2-metal.jpg" alt="W-C Deposition Device" loading="lazy" fetchpriority="auto" decoding="async" width="720" height="720">
+                        </picture>
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Experimental device · 2011–2012</span>
+                        <h3>W-C Deposition Device</h3>
+                        <p>Device for simultaneous tungsten-carbon film deposition.</p>
+
+                        <div class="project-card-papers" aria-label="Project outputs">
+
+                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-jnucmat-2013-01-211" aria-label="Publication: Deuterium trapping in carbon films formed in different deposition conditions" title="Deuterium trapping in carbon films formed in different deposition conditions">JNM 2013</a>
 
 
                         </div>
@@ -516,98 +580,26 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
 
-                <article class="grid-item" id="boron-powder-plasma-sputtering">
-                    <a class="project-card-cover" href="projects/boron-powder-plasma-sputtering/" aria-label="Open project: Boron powder plasma sputtering"></a>
+
+                <article class="grid-item" id="wc-film-growth-model">
+                    <a class="project-card-cover" href="projects/wc-film-growth-model/" aria-label="Open project: Tungsten-Carbon Film Growth Model"></a>
                     <figure class="project-card-media">
 
 
                         <picture>
-                            <source srcset="generated/project-cards/boron-powder-plasma-sputtering.webp?v=1797123661" type="image/webp">
-                            <img src="/projects/boron-powder-plasma-sputtering/2024-11-11-Boron-Deposition-Installation-02.jpg" alt="Boron powder plasma sputtering" loading="lazy" fetchpriority="auto" decoding="async" width="720" height="720">
+                            <source srcset="generated/project-cards/wc-film-growth-model.webp?v=1797126170" type="image/webp">
+                            <img src="/img/wcfilm.jpg" alt="Tungsten-Carbon Film Growth Model" loading="lazy" fetchpriority="auto" decoding="async" width="720" height="340">
                         </picture>
 
                     </figure>
                     <div class="project-card-body">
-                        <span class="project-card-meta">Plasma sputtering</span>
-                        <h2>Boron powder plasma sputtering</h2>
-                        <p>Plasma sputtering source for boron-film deposition and in-situ surface studies.</p>
+                        <span class="project-card-meta">Growth model · 2011–2012</span>
+                        <h3>Tungsten-Carbon Film Growth Model</h3>
+                        <p>Modeling growth of W-C films during dual sputtering.</p>
 
                     </div>
                 </article>
 
-
-
-                <article class="grid-item" id="hydrogen-molecule-spectroscopy">
-                    <a class="project-card-cover" href="projects/hydrogen-molecule-spectroscopy/" aria-label="Open project: Hydrogen Molecule Spectroscopy"></a>
-                    <figure class="project-card-media">
-
-
-                        <picture>
-                            <source srcset="generated/project-cards/hydrogen-molecule-spectroscopy.webp?v=1797123661" type="image/webp">
-                            <img src="/img/fulcheralpha.png" alt="Hydrogen Molecule Spectroscopy" loading="lazy" fetchpriority="auto" decoding="async" width="720" height="691">
-                        </picture>
-
-                    </figure>
-                    <div class="project-card-body">
-                        <span class="project-card-meta">Molecular spectroscopy</span>
-                        <h2>Hydrogen Molecule Spectroscopy</h2>
-                        <p>Two-temperature ro-vibrational populations of H₂ and D₂ in the LHD divertor, from Fulcher-α spectra.</p>
-
-                        <div class="project-card-papers" aria-label="Project outputs">
-
-                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-jqsrt-2021-107592" aria-label="Publication: Ro-vibrational population distribution in the ground state of hydrogen isotopologues in LHD peripheral plasmas deduced from emission spectroscopy" title="Ro-vibrational population distribution in the ground state of hydrogen isotopologues in LHD peripheral plasmas deduced from emission spectroscopy">JQSRT 2021</a>
-
-                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-jqsrt-2023-108751" aria-label="Publication: Plasma-parameter dependence of ro-vibrational temperatures for H₂ in LHD divertor" title="Plasma-parameter dependence of ro-vibrational temperatures for H₂ in LHD divertor">JQSRT 2023</a>
-
-                            <a class="project-paper-link" href="publications.html#paper-10-1063-5-0220933" aria-label="Publication: Experimental validation of a collision-radiation dataset for molecular hydrogen in plasmas" title="Experimental validation of a collision-radiation dataset for molecular hydrogen in plasmas">PoP 2024</a>
-
-
-                        </div>
-
-                    </div>
-                </article>
-
-
-
-                <article class="grid-item" id="seawater-desalination-device">
-                    <a class="project-card-cover" href="projects/seawater-desalination-device/" aria-label="Open project: Sea Water Desalination Device"></a>
-                    <figure class="project-card-media">
-
-
-                        <picture>
-                            <source srcset="generated/project-cards/seawater-desalination-device.webp?v=1797123661" type="image/webp">
-                            <img src="/projects/seawater-desalination-device/desalination-field-installation.png" alt="Sea Water Desalination Device" loading="lazy" fetchpriority="auto" decoding="async" width="665" height="414">
-                        </picture>
-
-                    </figure>
-                    <div class="project-card-body">
-                        <span class="project-card-meta">Applied R&amp;D</span>
-                        <h2>Sea Water Desalination Device</h2>
-                        <p>Solar-assisted multi-effect evaporation desalination work with practical product-engineering lessons.</p>
-
-                    </div>
-                </article>
-
-
-
-                <article class="grid-item" id="echelle-spectrometer-gui">
-                    <a class="project-card-cover" href="projects/echelle-spectrometer-gui/" aria-label="Open project: Echelle Spectrometer Image Processing"></a>
-                    <figure class="project-card-media">
-
-
-                        <picture>
-                            <source srcset="generated/project-cards/echelle-spectrometer-gui.webp?v=1797123661" type="image/webp">
-                            <img src="/img/echellegui.png" alt="Echelle Spectrometer Image Processing" loading="lazy" fetchpriority="auto" decoding="async" width="720" height="670">
-                        </picture>
-
-                    </figure>
-                    <div class="project-card-body">
-                        <span class="project-card-meta">Analysis software</span>
-                        <h2>Echelle Spectrometer Image Processing</h2>
-                        <p>Open PyQt toolchain that turns 2D echelle images into calibrated LHD spectra.</p>
-
-                    </div>
-                </article>
 
 
 
@@ -617,14 +609,14 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture>
-                            <source srcset="generated/project-cards/oxygen-effect-hydrogen-retention.webp?v=1797123661" type="image/webp">
+                            <source srcset="generated/project-cards/oxygen-effect-hydrogen-retention.webp?v=1797126170" type="image/webp">
                             <img src="/img/D2O2-m.png" alt="Oxygen Effect on Hydrogen Retention in Graphites" loading="lazy" fetchpriority="auto" decoding="async" width="720" height="493">
                         </picture>
 
                     </figure>
                     <div class="project-card-body">
-                        <span class="project-card-meta">Retention study</span>
-                        <h2>Oxygen Effect on Hydrogen Retention in Graphites</h2>
+                        <span class="project-card-meta">Retention study · 2009–2012</span>
+                        <h3>Oxygen Effect on Hydrogen Retention in Graphites</h3>
                         <p>Small oxygen additions make graphite retain much more hydrogen.</p>
 
                         <div class="project-card-papers" aria-label="Project outputs">
@@ -641,27 +633,50 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
 
-                <article class="grid-item" id="fulcher-alpha-analizer">
-                    <a class="project-card-cover" href="projects/fulcher-alpha-analizer/" aria-label="Open project: Fulcher-α Emission Analyzer"></a>
+
+                <article class="grid-item" id="seawater-desalination-device">
+                    <a class="project-card-cover" href="projects/seawater-desalination-device/" aria-label="Open project: Sea Water Desalination Device"></a>
                     <figure class="project-card-media">
 
 
                         <picture>
-                            <source srcset="generated/project-cards/fulcher-alpha-analizer.webp?v=1797123661" type="image/webp">
-                            <img src="/img/fulcheranalizer.png" alt="Fulcher-α Emission Analyzer" loading="lazy" fetchpriority="auto" decoding="async" width="720" height="634">
+                            <source srcset="generated/project-cards/seawater-desalination-device.webp?v=1797126170" type="image/webp">
+                            <img src="/projects/seawater-desalination-device/desalination-field-installation.png" alt="Sea Water Desalination Device" loading="lazy" fetchpriority="auto" decoding="async" width="665" height="414">
                         </picture>
 
                     </figure>
                     <div class="project-card-body">
-                        <span class="project-card-meta">Analysis software</span>
-                        <h2>Fulcher-α Emission Analyzer</h2>
-                        <p>Open Python package for H₂ and D₂ rotational and vibrational temperatures from Fulcher-α spectra.</p>
+                        <span class="project-card-meta">Applied R&amp;D · 2006–2012</span>
+                        <h3>Sea Water Desalination Device</h3>
+                        <p>Solar-assisted multi-effect evaporation desalination work with practical product-engineering lessons.</p>
+
+                    </div>
+                </article>
+
+
+
+
+                <article class="grid-item" id="oxygen-removal-graphite-wall">
+                    <a class="project-card-cover" href="projects/oxygen-removal-graphite-wall/" aria-label="Open project: Oxygen Removal from Graphite Wall"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture>
+                            <source srcset="generated/project-cards/oxygen-removal-graphite-wall.webp?v=1797126170" type="image/webp">
+                            <img src="/img/CO2-m.png" alt="Oxygen Removal from Graphite Wall" loading="lazy" fetchpriority="auto" decoding="async" width="720" height="522">
+                        </picture>
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Plasma cleaning · 2009–2011</span>
+                        <h3>Oxygen Removal from Graphite Wall</h3>
+                        <p>A doctoral-project piece of tokamak housekeeping: how energetic should cleaning ions be before they start burying the oxygen you are trying to remove?</p>
 
                         <div class="project-card-papers" aria-label="Project outputs">
 
-                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-jqsrt-2021-107592" aria-label="Publication: Ro-vibrational population distribution in the ground state of hydrogen isotopologues in LHD peripheral plasmas deduced from emission spectroscopy" title="Ro-vibrational population distribution in the ground state of hydrogen isotopologues in LHD peripheral plasmas deduced from emission spectroscopy">JQSRT 2021</a>
+                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-jnucmat-2010-10-054" aria-label="Publication: Glow discharge cleaning of carbon fiber composite and stainless steel" title="Glow discharge cleaning of carbon fiber composite and stainless steel">JNM 2011</a>
 
-                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-jqsrt-2023-108751" aria-label="Publication: Plasma-parameter dependence of ro-vibrational temperatures for H₂ in LHD divertor" title="Plasma-parameter dependence of ro-vibrational temperatures for H₂ in LHD divertor">JQSRT 2023</a>
+                            <a class="project-paper-link" href="publications.html#paper-10-21517-0202-3822-2010-33-3-29-34" aria-label="Publication: Glow discharge cleaning of oxygen contaminated CFC and stainless steel" title="Glow discharge cleaning of oxygen contaminated CFC and stainless steel">VANT 2010</a>
 
 
                         </div>
@@ -669,7 +684,42 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                     </div>
                 </article>
 
-            </div>
+
+
+
+                <article class="grid-item" id="hydrogen-retention-tore-supra">
+                    <a class="project-card-cover" href="projects/hydrogen-retention-tore-supra/" aria-label="Open project: Hydrogen Retention in Tore-Supra Tiles"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture>
+                            <source srcset="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797126170" type="image/webp">
+                            <img src="/img/ToreSupra.png" alt="Hydrogen Retention in Tore-Supra Tiles" loading="lazy" fetchpriority="auto" decoding="async" width="673" height="534">
+                        </picture>
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Materials analysis · 2007–2009</span>
+                        <h3>Hydrogen Retention in Tore-Supra Tiles</h3>
+                        <p>Study of hydrogen retention in Tore-Supra tokamak tiles.</p>
+
+                        <div class="project-card-papers" aria-label="Project outputs">
+
+                            <a class="project-paper-link" href="publications.html#paper-10-1016-j-jnucmat-2009-01-118" aria-label="Publication: Deuterium trapping in carbon fiber composites exposed to D plasma" title="Deuterium trapping in carbon fiber composites exposed to D plasma">JNM 2009</a>
+
+                            <a class="project-paper-link" href="publications.html#paper-10-1088-1742-6596-516-1-012026" aria-label="Publication: Hydrogen retention in volumetric CFC structure" title="Hydrogen retention in volumetric CFC structure">JPConf 2014</a>
+
+                            <a class="project-paper-link" href="publications.html#paper-10-21517-0202-3822-2009-32-3-30-34" aria-label="Publication: Study of hydrogen isotope capture and retention in the first wall tiles of Tore Supra tokamak" title="Study of hydrogen isotope capture and retention in the first wall tiles of Tore Supra tokamak">VANT 2009</a>
+
+
+                        </div>
+
+                    </div>
+                </article>
+
+                </div>
+            </section>
+
         </section>
 
 </div>
