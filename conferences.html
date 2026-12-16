@@ -30,21 +30,20 @@
     <meta property="og:site_name" content="Arseniy Kuzmin">
     <meta property="og:title" content="Arseniy Kuzmin: Conferences">
     <meta property="og:description" content="21 international conference contributions on plasma–surface interaction, hydrogen and spectroscopy.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/about.jpg?v=1797407399">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/about.jpg?v=1797412594">
     <meta property="og:image:width" content="630">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Portrait of Arseniy Kuzmin">
     <meta name="twitter:card" content="summary">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797407399">
+    <link rel="stylesheet" href="styles/styles.css?v=1797412594">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
-    <link rel="stylesheet" href="styles/conferences.css?v=1797407399">
-    <link rel="stylesheet" href="styles/sortbuttons.css?v=1797407399">
-    <link rel="stylesheet" href="styles/citations.css?v=1797407399">
+    <link rel="stylesheet" href="styles/rail.css?v=1797412594">
+    <link rel="stylesheet" href="styles/citations.css?v=1797412594">
     <meta name="keywords" content="physics, fusion, hydrogen, oxygen, tokamak">
     <meta name="viewport" content="width=device-width">
 
@@ -53,11 +52,12 @@
 <body>
 
 
+
 <header class="site-header">
     <div class="site-header-inner">
         <a class="site-brand" href="/index.html">Arseniy Kuzmin</a>
         
-        <button class="site-section-title" type="button" data-scroll-top hidden>
+        <button class="site-section-title" type="button" data-scroll-top data-always>
             Conferences
         </button>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Menu">
@@ -189,7 +189,7 @@ function setupHeaderScrollTitle() {
     const update = () => {
         const scrolled = window.scrollY > 96;
         header.classList.toggle('is-scrolled', scrolled);
-        sectionTitle.hidden = !scrolled;
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
         window.requestAnimationFrame(updateHeaderHeight);
     };
 
@@ -214,7 +214,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797407399"></script>
+    <script src="scripts/scroltotop.js?v=1797412594"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -224,16 +224,34 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 <div class="main-content">
     
-        <div class="citations">
-            <div class="citations-heading">
-                <h1 class="page-title">International Conferences</h1>
-            </div>
-            <div class="button-container">
-                <input type="search" id="conferenceFilter" class="filter-box" placeholder="Filter conferences…" aria-label="Filter conferences" autocomplete="off">
-                <button id="sortButton" class="sort-button">Year<span class="arrow"></span></button>
-                <p id="conferenceCount" class="count-label">21</p>
-            </div>
-        </div>
+        <div class="rail-page">
+            <h1 class="visually-hidden">International Conferences</h1>
+            <aside class="page-rail" id="page-rail" aria-label="Find and order" data-noun="conferences">
+                <div class="rail-box">
+                    <label class="rail-label" for="conferenceFilter">Find</label>
+                    <input type="search" id="conferenceFilter" class="rail-find" placeholder="Title, meeting, city…" autocomplete="off">
+                    <div class="rail-state">
+                        <p class="rail-count" role="status" data-rail-count>21 conferences</p>
+                        <button class="rail-clear is-idle" type="button" data-rail-clear>Clear</button>
+                    </div>
+                </div>
+                <div class="rail-box">
+                    <p class="rail-label" id="rail-order">Order</p>
+                    <div class="rail-switch" role="group" aria-labelledby="rail-order">
+                        <button type="button" data-order="newest" aria-pressed="true">Newest</button>
+                        <button type="button" data-order="oldest" aria-pressed="false">Oldest</button>
+                    </div>
+                </div>
+            </aside>
+
+
+        <div class="rail-scrim" id="railScrim"></div>
+        <button class="rail-pill" id="railPill" type="button" aria-expanded="false" aria-controls="page-rail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+            <span data-pill-text>Find</span>
+        </button>
+            <div class="rail-main">
+        <p class="rail-empty" data-rail-empty hidden>No conferences match this search.</p>
 
         <div class="citations paper-grid" id="conference-list">
 
@@ -595,14 +613,95 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
         </div>
+            </div>
+        </div>
 
 </div>
 
     <script type="application/json" id="embed-conferences">[{"authors": "A. Kuzmin,A.  Ajrapetov, L. Begrambekov, P. Shigin", "conference": {"abbr": "IHISM", "badge_hue": 98, "date": "04-08 July 2008", "location": "Nizhnij Novgorod, Russia", "name": "International Conference \u201cInteraction between hydrogen isotopes and structural materials\u201d (IHISM 2008)", "year": "2008"}, "presentation": "oral presentation", "title": "Investigation of hydrogen isotope trapping and retention in Tore Supra tiles"}, {"authors": "A. Airapetov, L. Begrambekov, A. Kuzmin, P. Shigin", "conference": {"abbr": "IHISM", "badge_hue": 98, "date": "06-09 July 2009", "location": "Sarov, Russia", "name": "International Conference \u201cInteraction between hydrogen isotopes and structural materials\u201d (IHISM 2009)", "year": "2009"}, "presentation": "oral presentation", "title": "Oxygen depletion from carbon fiber composite in deuterium plasma with oxygen admixture"}, {"authors": "L. Begrambekov, A. Kuzmin, A. Makarov, Ya. Sadovsky, P. Shigin", "conference": {"abbr": "VEIT", "badge_hue": 32, "date": "19-23 September 2011", "location": "Sunny Beach, Bulgaria", "name": "17th international summer school on vacuum, electron and ion technologies (VEIT 2011)", "year": "2011"}, "presentation": "oral presentation", "title": "Deposition of carbon and tungsten-carbon films in argon discharge with deuterium contaminant"}, {"authors": "A. Kuzmin, H. Zushi, I. Takagi, S. K. Sharma, A. Rusinov, Y. Inoue, Y. Hirooka, H. Zhou, M. Kobayashi, M. Sakamoto, K. Hanada, N. Yoshida, K. Nakamura, A. Fujisawa, K. Matsuoka, H. Idei, Y. Nagashima, M. Hasegawa, T. Onchi, S. Banerjee, K. Mishra", "conference": {"abbr": "TRITIUM", "badge_hue": 278, "date": "21-25 October 2013", "location": "Nice, France", "name": "10th international conference on tritium science and technology (TRITIUM 2013)", "year": "2013"}, "presentation": "poster presentation", "title": "Atomic hydrogen flux measurement using permeation probes in steady state QUEST spherical tokamak plasma"}, {"authors": "A. Kuzmin, H. Zushi, I. Takagi, S. K. Sharma, Y. Hirooka, H. Zhou, M. Kobayashi, M. Sakamoto, K. Hanada, N. Yoshida, K. Nakamura, A. Fujisawa, K. Matsuoka, H. Idei, Y. Nagashima, M. Hasegawa, T. Onchi, S. Banerjee, K. Mishra", "conference": {"abbr": "PSI-21", "badge_hue": 100, "date": "26-30 May 2014", "location": "Kanazawa, Japan", "name": "21st international conference on plasma surface interactions in controlled fusion devices (PSI 2014)", "year": "2014"}, "presentation": "poster presentation", "title": "Global gas balance and influence of atomic hydrogen irradiation on the wall inventory in steady-state operation of QUEST tokamak"}, {"authors": "H. Zushi, A. Kuzmin, I. Takagi, S. K. Sharma, M. Hasegawa, M. Kobayashi, Y. Hirooka, N. Yoshida, A. Rusinov, A. Inoue, H. Zhou, A. Fujisawa, K. Hanada, H. Idei, K. Nakamura, Y. Nagashima, K. Matsuoka, T. Onchi, S. Tashima, S. Banerjee, N. Sakaguchi, E. Kalinnikova, K. Mishra, X. Liu, S. Kubo, Y. Ueda, T. Fujita, S. Ide, N. Ohno, A. Hatayama, A. Ejiri, T. Yamaguchi, J. Hiratsuka, H. Togashi, Y. Takase, A. Fukuyama, O. Mitarai", "conference": {"abbr": "FEC", "badge_hue": 226, "date": "13-18 October 2014", "location": "St. Petersburg, Russia", "name": "25th fusion energy conference (FEC 2014)", "year": "2014"}, "presentation": "poster presentation", "title": "Determination of the system function for the particle circulation process using perturbation technique in QUEST"}, {"authors": "A. Kuzmin, H. Zushi, I. Takagi, K. Hanada, Y. Hirooka, H. Zhou, M. Kobayashi, M. Sakamoto, S. K. Sharma, A. Rusinov, N. Yoshida, K. Nakamura, A. Fujisawa, K. Matsuoka, H. Idei, Y. Nagashima, M. Hasegawa, T. Onchi, K. Mishra", "conference": {"abbr": "IAEA SSO", "badge_hue": 269, "date": "26-29 May 2015", "location": "Nara, Japan", "name": "8th IAEA technical meeting on \u0027steady state operation\u0027 of magnetic fusion devices (IAEA SSO 2015)", "year": "2015"}, "presentation": "poster presentation", "title": "Gas balance and permeation probes for hydrogen retention analysis in QUEST"}, {"authors": "A. Kuzmin, H. Zushi, I. Takagi, K. Hanada, Y. Hirooka, H. Zhou, M. Kobayashi, M. Sakamoto, T. Onchi, Y. Oyama, N. Yoshida, K. Nakamura, A. Fujisawa, K. Matsuoka, H. Idei, Y. Nagashima, M. Hasegawa, K. Mishra", "conference": {"abbr": "ISI", "badge_hue": 249, "date": "20-24 August 2015", "location": "Moscow, Russia", "name": "22nd international conference on ion-surface interactions (ISI 2015)", "year": "2015"}, "presentation": "oral presentation", "title": "Permeation probes for hydrogen retention measurements"}, {"authors": "A. Kuzmin, H. Zushi, I. Takagi, S. K. Sharma, M. Kobayashi, Y. Hirooka, T. Onchi, K. Hanada, Y. Oyama, N. Yoshida, K. Nakamura, A. Fujisawa, H. Idei, Y. Nagashima, M. Hasegawa, T. Mutoh, K. Mishra, H. Ohwada", "conference": {"abbr": "PSI-22", "badge_hue": 101, "date": "30 May - 3 June 2016", "location": "Rome, Italy", "name": "22nd international conference on plasma surface interactions in controlled fusion devices (PSI-22)", "year": "2016"}, "presentation": "poster presentation", "title": "Spatial distribution of the hydrogen retention in long duration discharges"}, {"authors": "A. Kuzmin, M. Kobayashi, M. Hasuo, T. Shikama, T. Nakano, K. Fujii, M. Goto, T. Morisaki", "conference": {"abbr": "ITC-26 \u0026 APFA-11", "badge_hue": 318, "date": "2017", "location": "Toki, Japan", "name": "26th international Toki conference on plasma and fusion research \u0026 11th Asia Plasma and Fusion Association Conference (ITC-26 \u0026 APFA-11)", "year": "2017"}, "presentation": "poster presentation", "title": "Investigation of the impurity flow velocity and temperature in the edge plasma of LHD: dependence on density and isotope effect"}, {"authors": "A. Kuzmin, M. Kobayashi, T. Nakano, G. Kawamura, M. Hasuob, K. Fujiib, T. Morisaki", "conference": {"abbr": "PSI-23", "badge_hue": 102, "date": "17-22 June 2018", "location": "Princeton, New Jersy, USA", "name": "23rd International Conference on Plasma Surface Interactions in Controlled Fusion Devices (PSI-23)", "year": "2018"}, "presentation": "poster presentation", "title": "Measurements of the impurity flow velocity and temperature in a wide plasma parameter range for Deuterium and Hydrogen plasmas in the divertor legs of the stochastic layer in LHD"}, {"authors": "A. Kuzmin, M. Kobayashi, T. Nakanoa, G. Kawamura, M. Hasuob, K. Fujiib, T. Morisaki", "conference": {"abbr": "ITC-27 \u0026 APPTC2018", "badge_hue": 175, "date": "2018", "location": "Toki, Japan", "name": "27th international Toki conference \u0026 13th Asia Pacific Plasma Theory Conference (ITC-27 \u0026 APPTC2018)", "year": "2018"}, "presentation": "poster presentation", "title": "Helium and carbon collisional-radiative model for evaluation of plasma parameters in stochastic layer of LHD"}, {"authors": "A. Kuzmin, M. Kobayashi, T. Nakanoa, G. Kawamura, M. Hasuob, K. Fujiib, T. Morisaki", "conference": {"abbr": "ITC-29", "badge_hue": 96, "date": "2020", "location": "Toki, Japan", "name": "29th international Toki conference (ITC-29)", "year": "2020"}, "poster": "Poster-2-F3-14", "presentation": "poster presentation", "title": "Ro-vibrational population distribution in the ground state of hydrogen and deuterium molecules in LHD peripheral plasma deduced from emission spectroscopy"}, {"authors": "A. Kuzmin, M. Kobayashi, K. Hanada, H. Idei, T. Onchi, S. Mori, N. Yoneda, T. Shikama, M. Hasuo, T. Ido, Y. Nagashima, R. Ikezoe, M. Hasegawa, K. Kuroda, K. Kono, S. Matsuo, T. Nagata, S. Shimabukuro, A. Higashijima, I. Niiya, H. Zushi", "conference": {"abbr": "PSI-24", "badge_hue": 103, "date": "25-29 January 2021", "location": "Jeju, Korea (online)", "name": "24th international conference on plasma surface interactions in controlled fusion devices (PSI-24)", "year": "2021"}, "presentation": "poster presentation", "title": "Investigation of radial distribution of atomic hydrogen flow to the plasma facing components in steady state tokamak operation"}, {"authors": "A. Kuzmin, K. Miura, K. Hanada, T. Shikama, K. Fujii, M. Kobayashi, M. Hasuo", "conference": {"abbr": "ITC-30", "badge_hue": 88, "date": "2021", "location": "Toki, Japan (online)", "name": "30th international Toki conference (ITC-30)", "year": "2021"}, "presentation": "poster presentation", "title": "Oxygen effect on hydrogen permeability through PdCu membrane under hydrogen plasma irradiation"}, {"authors": "A. Kuzmin, K. Miura, M. Kobayashi, K. Hanada, K. Fujii, T. Shikama, M. Hasuo", "conference": {"abbr": "PSI-25", "badge_hue": 104, "date": "13-17 June 2022", "location": "Korea (online)", "name": "25th international conference on plasma surface interactions in controlled fusion devices (PSI-25)", "year": "2022"}, "presentation": "poster presentation", "title": "Atomic and ionic hydrogen flux probe for quantitative in-situ monitoring of hydrogen recycling"}, {"authors": "A. Kuzmin, K. Miura, S. Kurokawa, T. Shikama, M. Hasuo", "conference": {"abbr": "MRM2023 / IUMRS-ICA2023", "badge_hue": 215, "date": "11-16 December 2023", "location": "Kyoto, Japan", "name": "International conference on materials innovation for sustainable development goals (MRM2023 / IUMRS-ICA2023)", "year": "2023"}, "presentation": "oral presentation", "title": "Effect of oxygen on plasma driven permeation of hydrogen through metal membranes"}, {"authors": "A. Kuzmin,J. Hayashi, T. Hashizuka, T. Shikama,M. Hasuo", "conference": {"abbr": "ICMSET 2024", "badge_hue": 105, "conf": "ICMSET 2024", "date": "22-24 November 2024", "location": "Nagoya, Japan", "name": "13th International Conference on Material Science and Engineering Technology", "year": "2024"}, "presentation": "oral presentation", "title": "Effect of oxide and tungsten films on plasma driven hydrogen permeation through Pd, Ni, and steel membranes"}, {"authors": "A. Kuzmin, T. Shikama, T. Kawate, S. Masuzaki, M. Shoji, F. Nespoli, R. Lunsford, E. Gilson, M. Hasuo", "conference": {"abbr": "APiP 2025", "badge_hue": 283, "conf": "APiP 2025", "date": "21-25 July 2025", "location": "Tokyo, Japan", "name": "22nd International Conference on Atomic Processes in Plasmas", "type": "poster", "year": 2025}, "presentation": "poster presentation", "title": "BH molecular emission in the divertor region of LHD: Q-branch analysis and rotational temperature measurement"}, {"authors": "A. Kuzmin, J. Hayashi, N. Mizuno, T. Shikama, M. Hasuo", "conference": {"abbr": "ICFRM 2025", "badge_hue": 22, "conf": "ICFRM 2025", "date": "28 September - 3 October 2025", "location": "Shizuoka, Japan", "name": "22nd International Conference on Fusion Reactor Materials", "type": "poster", "year": 2025}, "presentation": "poster presentation", "title": "Formation, surface characterization, and stability of boron-containing films under plasma irradiation"}, {"authors": "A. Kuzmin, T. Shikama, M. Goto, T. Kawate, S. Masuzaki, M. Shoji, F. Nespoli, R. Lunsford, E. Gilson, M. Hasuo", "conference": {"abbr": "PSI-27", "badge_hue": 106, "conf": "PSI-27", "date": "17-22 May 2026", "location": "Regensburg, Germany", "name": "27th International Conference on Plasma Surface Interactions in Controlled Fusion Devices", "type": "poster", "year": 2026}, "presentation": "poster presentation", "title": "BH molecular emission in the divertor region of LHD: dependence on magnetic axis, plasma parameters, and multi-view spectroscopy"}]</script>
     <script>
 window.__CONFERENCES_DATA__ = JSON.parse(document.getElementById('embed-conferences').textContent);
+// The rail of the list pages: its sheet on narrow screens, the count and Clear.
+// Each page tells it what is shown with PageRail.status(shown, total, active).
+var PageRail = (function () {
+    var root = document.documentElement;
+    var rail = document.getElementById('page-rail');
+    var pill = document.getElementById('railPill');
+    var scrim = document.getElementById('railScrim');
+    var pillText = pill.querySelector('[data-pill-text]');
+    var count = rail.querySelector('[data-rail-count]');
+    var clear = rail.querySelector('[data-rail-clear]');
+    var empty = document.querySelector('[data-rail-empty]');
+    var noun = rail.getAttribute('data-noun');
+    var restText = pillText.textContent;
+    var label = restText;
+    var open = false;
+
+    function paint() {
+        pillText.textContent = open ? 'Done' : label;
+        pill.setAttribute('aria-expanded', open ? 'true' : 'false');
+        root.classList.toggle('rail-open', open);
+    }
+
+    function setOpen(next) {
+        open = next;
+        paint();
+    }
+
+    pill.addEventListener('click', function () {
+        setOpen(!open);
+    });
+    scrim.addEventListener('click', function () {
+        setOpen(false);
+    });
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && open) {
+            setOpen(false);
+            pill.focus();
+        }
+    });
+    // The main menu and the sheet are never open together.
+    document.querySelector('.nav-toggle').addEventListener('click', function () {
+        setOpen(false);
+    });
+    rail.addEventListener('click', function (event) {
+        if (event.target.closest('a')) setOpen(false);
+    });
+    rail.querySelectorAll('input[type="search"]').forEach(function (input) {
+        input.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter') {
+                input.blur();
+                setOpen(false);
+            }
+        });
+    });
+    paint();
+
+    return {
+        // What is on the page now; `active` is true while a filter narrows it.
+        status: function (shown, total, active) {
+            count.textContent = (active ? shown + ' of ' + total : total) + ' ' + noun;
+            clear.classList.toggle('is-idle', !active);
+            if (empty) empty.hidden = shown > 0;
+            label = active ? shown + ' of ' + total : restText;
+            paint();
+        },
+        close: function () {
+            setOpen(false);
+        },
+        onClear: function (reset) {
+            clear.addEventListener('click', reset);
+        },
+        press: function (button, on) {
+            button.setAttribute('aria-pressed', on ? 'true' : 'false');
+        },
+        // A changed list starts at its top, not at the old scroll depth.
+        toTop: function () {
+            if (window.scrollY > 0) window.scrollTo(0, 0);
+        }
+    };
+})();
 var conferencesData = [];
-var sortButton;
 var filterInput;
 var sortAscending = false;
 var filterText = '';
@@ -721,28 +820,34 @@ function renderConferences() {
         conferenceList.appendChild(card);
     }
 
-    document.getElementById('conferenceCount').textContent = list.length;
-}
-
-function sortConferences() {
-    sortAscending = !sortAscending;
-    sortButton.classList.toggle('active', sortAscending);
-    renderConferences();
+    PageRail.status(list.length, conferencesData.length, filterText.trim() !== '');
 }
 
 conferencesData = window.__CONFERENCES_DATA__ || [];
-sortButton = document.getElementById('sortButton');
 filterInput = document.getElementById('conferenceFilter');
 
-if (sortButton) {
-    sortButton.addEventListener('click', sortConferences);
-}
-if (filterInput) {
-    filterInput.addEventListener('input', function () {
-        filterText = filterInput.value;
+document.querySelectorAll('button[data-order]').forEach(function (button) {
+    button.addEventListener('click', function () {
+        sortAscending = button.getAttribute('data-order') === 'oldest';
+        document.querySelectorAll('button[data-order]').forEach(function (other) {
+            PageRail.press(other, other === button);
+        });
         renderConferences();
+        PageRail.toTop();
     });
-}
+});
+
+filterInput.addEventListener('input', function () {
+    filterText = filterInput.value;
+    renderConferences();
+    PageRail.toTop();
+});
+
+PageRail.onClear(function () {
+    filterInput.value = filterText = '';
+    renderConferences();
+    PageRail.toTop();
+});
 
 renderConferences();
     </script>

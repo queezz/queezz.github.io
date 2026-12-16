@@ -30,20 +30,20 @@
     <meta property="og:site_name" content="Arseniy Kuzmin">
     <meta property="og:title" content="Hydrogen Molecule Spectroscopy">
     <meta property="og:description" content="Two-temperature ro-vibrational populations of H₂ and D₂ in the LHD divertor, from Fulcher-α spectra.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-hydrogen-molecule-spectroscopy.jpg?v=1797407399">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-hydrogen-molecule-spectroscopy.jpg?v=1797412594">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Slowly spinning cold hydrogen molecules give few red lines, fast spinning hot ones give many. Both are present at once, at 750 K and 4170 K.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797407399">
+    <link rel="stylesheet" href="styles/styles.css?v=1797412594">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797407399" />
+    <link rel="stylesheet" href="styles/project.css?v=1797412594" />
 
 </head>
 
@@ -186,7 +186,7 @@ function setupHeaderScrollTitle() {
     const update = () => {
         const scrolled = window.scrollY > 96;
         header.classList.toggle('is-scrolled', scrolled);
-        sectionTitle.hidden = !scrolled;
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
         window.requestAnimationFrame(updateHeaderHeight);
     };
 
@@ -211,7 +211,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797407399"></script>
+    <script src="scripts/scroltotop.js?v=1797412594"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -222,6 +222,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 <div class="main-content">
     
     <section class="project-detail-page">
+        <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
         <div class="project-shell">
             <aside class="project-rail project-rail--left">
                 <a class="rail-back" href="projects.html#hydrogen-molecule-spectroscopy">&larr; All projects</a>
@@ -267,11 +268,8 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
             <main class="project-main">
                 <div class="project-mobile-actions">
                     <a href="projects.html#hydrogen-molecule-spectroscopy" class="back-link back-link--mobile">&larr; Projects</a>
-                    <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">
-                        Details
-                    </button>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Molecular spectroscopy</p><h1 class="project-title">Hydrogen Molecule Spectroscopy</h1><p class="project-subtitle">Ro-vibrational populations of H₂ and D₂ in the LHD divertor from Fulcher-α emission.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Slowly spinning cold hydrogen molecules give few red lines, fast spinning hot ones give many. Both are present at once, at 750 K and 4170 K." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-molecule-spectroscopy.webp?v=1797407399" width="960"/><img alt="Slowly spinning cold hydrogen molecules give few red lines, fast spinning hot ones give many. Both are present at once, at 750 K and 4170 K." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-molecule-spectroscopy-dark.webp?v=1797407399" width="960"/><figcaption>Cold molecules spin slowly and give few lines; hot ones spin fast and give many. Both glow at once in the LHD divertor: 750 K and 4170 K for H₂, from the 2022 corrigendum. The line patterns are calculated.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Molecular spectroscopy</p><h1 class="project-title">Hydrogen Molecule Spectroscopy</h1><p class="project-subtitle">Ro-vibrational populations of H₂ and D₂ in the LHD divertor from Fulcher-α emission.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Slowly spinning cold hydrogen molecules give few red lines, fast spinning hot ones give many. Both are present at once, at 750 K and 4170 K." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-molecule-spectroscopy.webp?v=1797412594" width="960"/><img alt="Slowly spinning cold hydrogen molecules give few red lines, fast spinning hot ones give many. Both are present at once, at 750 K and 4170 K." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-molecule-spectroscopy-dark.webp?v=1797412594" width="960"/><figcaption>Cold molecules spin slowly and give few lines; hot ones spin fast and give many. Both glow at once in the LHD divertor: 750 K and 4170 K for H₂, from the 2022 corrigendum. The line patterns are calculated.
 </figcaption></figure><article class="project-body"><p>Molecular hydrogen in the edge of a fusion plasma is far from thermal
 equilibrium, and its emission carries the record of how it got there. With
 colleagues at Kyoto University and NIFS I study the population distribution
@@ -439,7 +437,7 @@ package: see the <a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission 
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"></script>
-  <script defer src="scripts/project_detail_ui.js?v=1797407399"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797412594"></script>
 
 </body>
 

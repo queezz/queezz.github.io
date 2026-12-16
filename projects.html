@@ -30,19 +30,20 @@
     <meta property="og:site_name" content="Arseniy Kuzmin">
     <meta property="og:title" content="Arseniy Kuzmin: Projects">
     <meta property="og:description" content="16 projects: laboratory devices, plasma diagnostics, experiments and open software.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/projects.jpg?v=1797407399">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/projects.jpg?v=1797412594">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Boron powder in a metal dish, plasma ions knocking boron atoms out of it onto a sample above, and the finished film with its interference colours.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797407399">
+    <link rel="stylesheet" href="styles/styles.css?v=1797412594">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
-    <link rel="stylesheet" href="styles/projects.css">
+    <link rel="stylesheet" href="styles/rail.css?v=1797412594">
+    <link rel="stylesheet" href="styles/projects.css?v=1797412594">
     <meta name="keywords" content="physics, fusion, hydrogen, oxygen, tokamak">
     <meta name="viewport" content="width=device-width">
 
@@ -51,11 +52,12 @@
 <body>
 
 
+
 <header class="site-header">
     <div class="site-header-inner">
         <a class="site-brand" href="/index.html">Arseniy Kuzmin</a>
         
-        <button class="site-section-title" type="button" data-scroll-top hidden>
+        <button class="site-section-title" type="button" data-scroll-top data-always>
             Projects
         </button>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Menu">
@@ -187,7 +189,7 @@ function setupHeaderScrollTitle() {
     const update = () => {
         const scrolled = window.scrollY > 96;
         header.classList.toggle('is-scrolled', scrolled);
-        sectionTitle.hidden = !scrolled;
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
         window.requestAnimationFrame(updateHeaderHeight);
     };
 
@@ -212,7 +214,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797407399"></script>
+    <script src="scripts/scroltotop.js?v=1797412594"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -222,10 +224,44 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 <div class="main-content">
     
+        <div class="rail-page">
+            <h1 class="visually-hidden">Projects</h1>
+            <aside class="page-rail" id="page-rail" aria-label="Find and places" data-noun="projects">
+                <div class="rail-box">
+                    <label class="rail-label" for="projectFilter">Find</label>
+                    <input type="search" id="projectFilter" class="rail-find" placeholder="Device, method…" autocomplete="off">
+                    <div class="rail-state">
+                        <p class="rail-count" role="status" data-rail-count>16 projects</p>
+                        <button class="rail-clear is-idle" type="button" data-rail-clear>Clear</button>
+                    </div>
+                </div>
+                <nav class="rail-box" aria-labelledby="rail-places">
+                    <p class="rail-label" id="rail-places">Places</p>
+                    <ul class="rail-places">
+
+                        <li><a href="projects.html#place-kyoto">Kyoto University<small>2018–present</small></a></li>
+
+                        <li><a href="projects.html#place-nifs">National Institute for Fusion Science · LHD<small>2017–2018</small></a></li>
+
+                        <li><a href="projects.html#place-quest">Kyushu University · QUEST tokamak<small>2013–2017</small></a></li>
+
+                        <li><a href="projects.html#place-industry">Research Institute of Technical Physics and Automation<small>2012–2013</small></a></li>
+
+                        <li><a href="projects.html#place-mephi">National Research Nuclear University MEPhI<small>2006–2012</small></a></li>
+
+                    </ul>
+                </nav>
+            </aside>
+
+
+        <div class="rail-scrim" id="railScrim"></div>
+        <button class="rail-pill" id="railPill" type="button" aria-expanded="false" aria-controls="page-rail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+            <span data-pill-text>Find &amp; places</span>
+        </button>
+            <div class="rail-main">
         <section class="projects-page">
-            <header class="projects-header">
-                <h1 class="page-title">Projects</h1>
-            </header>
+            <p class="rail-empty" data-rail-empty hidden>No projects match this search.</p>
 
 
 
@@ -242,11 +278,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/boron-powder-plasma-sputtering.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/boron-powder-plasma-sputtering.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/boron-powder-plasma-sputtering.jpg" alt="Boron powder in a metal dish, plasma ions knocking boron atoms out of it onto a sample above, and the finished film with its interference colours." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/boron-powder-plasma-sputtering-dark.webp?v=1797407399" alt="Boron powder in a metal dish, plasma ions knocking boron atoms out of it onto a sample above, and the finished film with its interference colours." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/boron-powder-plasma-sputtering-dark.webp?v=1797412594" alt="Boron powder in a metal dish, plasma ions knocking boron atoms out of it onto a sample above, and the finished film with its interference colours." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -267,11 +303,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/fulcher-alpha-analizer.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/fulcher-alpha-analizer.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/fulcher-alpha-analizer.jpg" alt="Red spectral lines of hydrogen go into the fulcheranalyzer program, and a bent curve through seven points gives two temperatures, 750 K and 4170 K." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/fulcher-alpha-analizer-dark.webp?v=1797407399" alt="Red spectral lines of hydrogen go into the fulcheranalyzer program, and a bent curve through seven points gives two temperatures, 750 K and 4170 K." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/fulcher-alpha-analizer-dark.webp?v=1797412594" alt="Red spectral lines of hydrogen go into the fulcheranalyzer program, and a bent curve through seven points gives two temperatures, 750 K and 4170 K." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -301,11 +337,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/pihti-setup.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/pihti-setup.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/pihti-setup.jpg" alt="CAD model of the PIHTI apparatus with a close-up of its core: hydrogen from a plasma passes through a hot metal membrane into vacuum, where a mass spectrometer counts it." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/pihti-setup-dark.webp?v=1797407399" alt="CAD model of the PIHTI apparatus with a close-up of its core: hydrogen from a plasma passes through a hot metal membrane into vacuum, where a mass spectrometer counts it." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/pihti-setup-dark.webp?v=1797412594" alt="CAD model of the PIHTI apparatus with a close-up of its core: hydrogen from a plasma passes through a hot metal membrane into vacuum, where a mass spectrometer counts it." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -335,11 +371,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/plasma-device-control-unit.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/plasma-device-control-unit.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/plasma-device-control-unit.jpg" alt="The Control Unit, a home-built box with a touchscreen. It reads pressure, temperature and plasma current, and drives the gas flow and the plasma." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/plasma-device-control-unit-dark.webp?v=1797407399" alt="The Control Unit, a home-built box with a touchscreen. It reads pressure, temperature and plasma current, and drives the gas flow and the plasma." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/plasma-device-control-unit-dark.webp?v=1797412594" alt="The Control Unit, a home-built box with a touchscreen. It reads pressure, temperature and plasma current, and drives the gas flow and the plasma." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -360,11 +396,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/hydrogen-molecule-spectroscopy.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/hydrogen-molecule-spectroscopy.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/hydrogen-molecule-spectroscopy.jpg" alt="Slowly spinning cold hydrogen molecules give few red lines, fast spinning hot ones give many. Both are present at once, at 750 K and 4170 K." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/hydrogen-molecule-spectroscopy-dark.webp?v=1797407399" alt="Slowly spinning cold hydrogen molecules give few red lines, fast spinning hot ones give many. Both are present at once, at 750 K and 4170 K." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/hydrogen-molecule-spectroscopy-dark.webp?v=1797412594" alt="Slowly spinning cold hydrogen molecules give few red lines, fast spinning hot ones give many. Both are present at once, at 750 K and 4170 K." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -396,11 +432,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/cell-adhesion-study.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/cell-adhesion-study.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/cell-adhesion-study.jpg" alt="A shaker moves a dish of cells, a microscope films them, and the distance each cell moves shows how strongly it sticks." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/cell-adhesion-study-dark.webp?v=1797407399" alt="A shaker moves a dish of cells, a microscope films them, and the distance each cell moves shows how strongly it sticks." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/cell-adhesion-study-dark.webp?v=1797412594" alt="A shaker moves a dish of cells, a microscope films them, and the distance each cell moves shows how strongly it sticks." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -428,11 +464,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/echelle-spectrometer-gui.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/echelle-spectrometer-gui.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/echelle-spectrometer-gui.jpg" alt="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/echelle-spectrometer-gui-dark.webp?v=1797407399" alt="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/echelle-spectrometer-gui-dark.webp?v=1797412594" alt="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -453,11 +489,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/carbon-impurity-flow-lhd.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/carbon-impurity-flow-lhd.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/carbon-impurity-flow-lhd.jpg" alt="Carbon ions stream away from the viewer through the twisted LHD vessel, and their spectral line shifts to the red, which gives a speed of 27 km/s." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/carbon-impurity-flow-lhd-dark.webp?v=1797407399" alt="Carbon ions stream away from the viewer through the twisted LHD vessel, and their spectral line shifts to the red, which gives a speed of 27 km/s." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/carbon-impurity-flow-lhd-dark.webp?v=1797412594" alt="Carbon ions stream away from the viewer through the twisted LHD vessel, and their spectral line shifts to the red, which gives a speed of 27 km/s." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -500,11 +536,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/quest-permeation-experiments.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/quest-permeation-experiments.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/quest-permeation-experiments.jpg" alt="The author inside the QUEST vacuum vessel, the tokamak in section with its wall probes, and a probe that counts the hydrogen atoms passing through its membrane." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/quest-permeation-experiments-dark.webp?v=1797407399" alt="The author inside the QUEST vacuum vessel, the tokamak in section with its wall probes, and a probe that counts the hydrogen atoms passing through its membrane." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/quest-permeation-experiments-dark.webp?v=1797412594" alt="The author inside the QUEST vacuum vessel, the tokamak in section with its wall probes, and a probe that counts the hydrogen atoms passing through its membrane." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -559,11 +595,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/x-ray-filter-inspection.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/x-ray-filter-inspection.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/x-ray-filter-inspection.jpg" alt="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797407399" alt="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797412594" alt="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -598,11 +634,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/deposition-device.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/deposition-device.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/deposition-device.jpg" alt="The deposition device running, with a glowing red heater, beside a drawing of plasma ions knocking atoms off a graphite disc and a tungsten ring onto heated samples." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/deposition-device-dark.webp?v=1797407399" alt="The deposition device running, with a glowing red heater, beside a drawing of plasma ions knocking atoms off a graphite disc and a tungsten ring onto heated samples." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/deposition-device-dark.webp?v=1797412594" alt="The deposition device running, with a glowing red heater, beside a drawing of plasma ions knocking atoms off a graphite disc and a tungsten ring onto heated samples." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -630,11 +666,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/wc-film-growth-model.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/wc-film-growth-model.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/wc-film-growth-model.jpg" alt="A tungsten-carbon film in three stages: evenly mixed when thin, tungsten columns with carbon globules when thicker, and flaking off when too thick." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/wc-film-growth-model-dark.webp?v=1797407399" alt="A tungsten-carbon film in three stages: evenly mixed when thin, tungsten columns with carbon globules when thicker, and flaking off when too thick." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/wc-film-growth-model-dark.webp?v=1797412594" alt="A tungsten-carbon film in three stages: evenly mixed when thin, tungsten columns with carbon globules when thicker, and flaking off when too thick." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -655,11 +691,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/oxygen-effect-hydrogen-retention.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/oxygen-effect-hydrogen-retention.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/oxygen-effect-hydrogen-retention.jpg" alt="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/oxygen-effect-hydrogen-retention-dark.webp?v=1797407399" alt="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/oxygen-effect-hydrogen-retention-dark.webp?v=1797412594" alt="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -689,11 +725,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/seawater-desalination-device.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/seawater-desalination-device.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/seawater-desalination-device.jpg" alt="The sun heats a collector, its steam boils sea water in the first of twelve vessels, and the steam of each vessel boils the next one at lower pressure, giving 850 to 910 litres of fresh water a day." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/seawater-desalination-device-dark.webp?v=1797407399" alt="The sun heats a collector, its steam boils sea water in the first of twelve vessels, and the steam of each vessel boils the next one at lower pressure, giving 850 to 910 litres of fresh water a day." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/seawater-desalination-device-dark.webp?v=1797412594" alt="The sun heats a collector, its steam boils sea water in the first of twelve vessels, and the steam of each vessel boils the next one at lower pressure, giving 850 to 910 litres of fresh water a day." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -714,11 +750,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/oxygen-removal-graphite-wall.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/oxygen-removal-graphite-wall.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/oxygen-removal-graphite-wall.jpg" alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/oxygen-removal-graphite-wall-dark.webp?v=1797407399" alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/oxygen-removal-graphite-wall-dark.webp?v=1797412594" alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -748,11 +784,11 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
                         <picture class="theme-light">
-                            <source srcset="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797407399" type="image/webp">
+                            <source srcset="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797412594" type="image/webp">
                             <img src="/img/projects/hydrogen-retention-tore-supra.jpg" alt="A tile from the inner wall of the Tore Supra tokamak in section, with a depth scale: 95 % of the trapped fuel is packed in the skin, and 5 % is spread through the tile down to 9 mm." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
                         </picture>
 
-                        <img class="theme-dark" src="generated/project-cards/hydrogen-retention-tore-supra-dark.webp?v=1797407399" alt="A tile from the inner wall of the Tore Supra tokamak in section, with a depth scale: 95 % of the trapped fuel is packed in the skin, and 5 % is spread through the tile down to 9 mm." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        <img class="theme-dark" src="generated/project-cards/hydrogen-retention-tore-supra-dark.webp?v=1797412594" alt="A tile from the inner wall of the Tore Supra tokamak in section, with a depth scale: 95 % of the trapped fuel is packed in the skin, and 5 % is spread through the tile down to 9 mm." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
 
 
                     </figure>
@@ -779,8 +815,162 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
             </section>
 
         </section>
+            </div>
+        </div>
 
 </div>
+
+    <script>
+// The rail of the list pages: its sheet on narrow screens, the count and Clear.
+// Each page tells it what is shown with PageRail.status(shown, total, active).
+var PageRail = (function () {
+    var root = document.documentElement;
+    var rail = document.getElementById('page-rail');
+    var pill = document.getElementById('railPill');
+    var scrim = document.getElementById('railScrim');
+    var pillText = pill.querySelector('[data-pill-text]');
+    var count = rail.querySelector('[data-rail-count]');
+    var clear = rail.querySelector('[data-rail-clear]');
+    var empty = document.querySelector('[data-rail-empty]');
+    var noun = rail.getAttribute('data-noun');
+    var restText = pillText.textContent;
+    var label = restText;
+    var open = false;
+
+    function paint() {
+        pillText.textContent = open ? 'Done' : label;
+        pill.setAttribute('aria-expanded', open ? 'true' : 'false');
+        root.classList.toggle('rail-open', open);
+    }
+
+    function setOpen(next) {
+        open = next;
+        paint();
+    }
+
+    pill.addEventListener('click', function () {
+        setOpen(!open);
+    });
+    scrim.addEventListener('click', function () {
+        setOpen(false);
+    });
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && open) {
+            setOpen(false);
+            pill.focus();
+        }
+    });
+    // The main menu and the sheet are never open together.
+    document.querySelector('.nav-toggle').addEventListener('click', function () {
+        setOpen(false);
+    });
+    rail.addEventListener('click', function (event) {
+        if (event.target.closest('a')) setOpen(false);
+    });
+    rail.querySelectorAll('input[type="search"]').forEach(function (input) {
+        input.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter') {
+                input.blur();
+                setOpen(false);
+            }
+        });
+    });
+    paint();
+
+    return {
+        // What is on the page now; `active` is true while a filter narrows it.
+        status: function (shown, total, active) {
+            count.textContent = (active ? shown + ' of ' + total : total) + ' ' + noun;
+            clear.classList.toggle('is-idle', !active);
+            if (empty) empty.hidden = shown > 0;
+            label = active ? shown + ' of ' + total : restText;
+            paint();
+        },
+        close: function () {
+            setOpen(false);
+        },
+        onClear: function (reset) {
+            clear.addEventListener('click', reset);
+        },
+        press: function (button, on) {
+            button.setAttribute('aria-pressed', on ? 'true' : 'false');
+        },
+        // A changed list starts at its top, not at the old scroll depth.
+        toTop: function () {
+            if (window.scrollY > 0) window.scrollTo(0, 0);
+        }
+    };
+})();
+// Find on the Projects page, and the mark on the place being read.
+(function () {
+    var input = document.getElementById('projectFilter');
+    var groups = Array.prototype.map.call(document.querySelectorAll('.project-group'), function (section) {
+        var title = section.querySelector('.project-group-title');
+        return {
+            section: section,
+            title: title,
+            place: title.textContent.toLowerCase(),
+            link: document.querySelector('.rail-places a[href$="#' + title.id + '"]'),
+            cards: Array.prototype.slice.call(section.querySelectorAll('.grid-item'))
+        };
+    });
+    var total = document.querySelectorAll('.grid-item').length;
+
+    function words(card) {
+        var body = card.querySelector('.project-card-body').textContent;
+        return (body + ' ' + card.querySelector('img').alt).toLowerCase();
+    }
+
+    function filter() {
+        var text = input.value.trim().toLowerCase();
+        var shown = 0;
+        groups.forEach(function (group) {
+            var all = group.place.indexOf(text) !== -1;
+            var here = 0;
+            group.cards.forEach(function (card) {
+                card.hidden = !(all || words(card).indexOf(text) !== -1);
+                if (!card.hidden) here += 1;
+            });
+            group.section.hidden = here === 0;
+            group.link.parentNode.hidden = here === 0;
+            shown += here;
+        });
+        PageRail.status(shown, total, text !== '');
+        markPlace();
+    }
+
+    function markPlace() {
+        var open = groups.filter(function (group) { return !group.section.hidden; });
+        var line = parseFloat(getComputedStyle(groups[0].title).scrollMarginTop) + 12;
+        var current = open[0];
+        open.forEach(function (group) {
+            if (group.title.getBoundingClientRect().top <= line) current = group;
+        });
+        // At the very end the last place is being read, however short it is.
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+            current = open[open.length - 1];
+        }
+        groups.forEach(function (group) {
+            if (group === current) group.link.setAttribute('aria-current', 'true');
+            else group.link.removeAttribute('aria-current');
+        });
+    }
+
+    input.addEventListener('input', function () {
+        filter();
+        PageRail.toTop();
+    });
+    PageRail.onClear(function () {
+        input.value = '';
+        filter();
+        PageRail.toTop();
+    });
+    window.addEventListener('scroll', markPlace, { passive: true });
+    window.addEventListener('resize', markPlace);
+    window.addEventListener('hashchange', markPlace);
+    filter();
+})();
+    </script>
 
 </body>
 

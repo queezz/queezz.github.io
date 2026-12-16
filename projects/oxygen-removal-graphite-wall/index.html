@@ -30,20 +30,20 @@
     <meta property="og:site_name" content="Arseniy Kuzmin">
     <meta property="og:title" content="Oxygen Removal from Graphite Wall">
     <meta property="og:description" content="A doctoral-project piece of tokamak housekeeping: how energetic should cleaning ions be before they start burying the oxygen you are trying to remove?">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-oxygen-removal-graphite-wall.jpg?v=1797407399">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-oxygen-removal-graphite-wall.jpg?v=1797412594">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797407399">
+    <link rel="stylesheet" href="styles/styles.css?v=1797412594">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797407399" />
+    <link rel="stylesheet" href="styles/project.css?v=1797412594" />
 
 </head>
 
@@ -186,7 +186,7 @@ function setupHeaderScrollTitle() {
     const update = () => {
         const scrolled = window.scrollY > 96;
         header.classList.toggle('is-scrolled', scrolled);
-        sectionTitle.hidden = !scrolled;
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
         window.requestAnimationFrame(updateHeaderHeight);
     };
 
@@ -211,7 +211,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797407399"></script>
+    <script src="scripts/scroltotop.js?v=1797412594"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -222,6 +222,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 <div class="main-content">
     
     <section class="project-detail-page">
+        <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
         <div class="project-shell">
             <aside class="project-rail project-rail--left">
                 <a class="rail-back" href="projects.html#oxygen-removal-graphite-wall">&larr; All projects</a>
@@ -267,11 +268,8 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
             <main class="project-main">
                 <div class="project-mobile-actions">
                     <a href="projects.html#oxygen-removal-graphite-wall" class="back-link back-link--mobile">&larr; Projects</a>
-                    <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">
-                        Details
-                    </button>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Plasma cleaning</p><h1 class="project-title">Oxygen Removal from Graphite Wall</h1><p class="project-subtitle">Glow-discharge cleaning parameters for oxygen removal.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-removal-graphite-wall.webp?v=1797407399" width="960"/><img alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-removal-graphite-wall-dark.webp?v=1797407399" width="960"/><figcaption>Two processes compete during cleaning. Ions strip the carbon wall layer by layer and the oxygen leaves with it; the same ions also knock oxygen deeper. A 100 eV ion displaces 4–5 atoms, a 400 eV ion at least 11–16, so harsh cleaning is faster but has to strip twice as much. The depths in the drawing are schematic.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Plasma cleaning</p><h1 class="project-title">Oxygen Removal from Graphite Wall</h1><p class="project-subtitle">Glow-discharge cleaning parameters for oxygen removal.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-removal-graphite-wall.webp?v=1797412594" width="960"/><img alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-removal-graphite-wall-dark.webp?v=1797412594" width="960"/><figcaption>Two processes compete during cleaning. Ions strip the carbon wall layer by layer and the oxygen leaves with it; the same ions also knock oxygen deeper. A 100 eV ion displaces 4–5 atoms, a 400 eV ion at least 11–16, so harsh cleaning is faster but has to strip twice as much. The depths in the drawing are schematic.
 </figcaption></figure><article class="project-body"><p>This comes from my doctoral work on a very practical fusion-materials problem: how do you remove oxygen from the first wall of a tokamak?</p>
 <p>Tore Supra needed a reliable way to clean oxygen from plasma-facing walls, and our group had a contract to help understand the physics behind that cleaning. We worked with carbon-fiber composite, pyrolytic graphite, and stainless steel - the materials and material families that mattered for the wall. It was not a one-person project: students, PhD students, and senior researchers ran long irradiation and thermal-desorption campaigns on several plasma and TDS devices, then stitched the results together into reports, papers, and a practical cleaning scenario.</p>
 <p>The plot in the gallery shows one of the key graphite results. We first loaded the samples with oxygen in deuterium-oxygen plasma, then tried to remove that oxygen by deuterium glow-discharge cleaning. The original oxygen-loading energy mattered much less than one might expect. Once cleaning started, the material response was controlled mainly by the energy of the cleaning ions themselves.</p>
@@ -387,7 +385,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"></script>
-  <script defer src="scripts/project_detail_ui.js?v=1797407399"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797412594"></script>
 
 </body>
 
