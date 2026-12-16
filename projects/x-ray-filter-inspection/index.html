@@ -23,14 +23,27 @@
     <title>X-ray Filter for Non-destructive Inspection</title>
     <link rel="canonical" href="https://arseniykuzmin.github.io/projects/x-ray-filter-inspection/">
     <link rel="alternate" href="https://queezz.github.io/projects/x-ray-filter-inspection/">
+
+    
+    <meta name="description" content="MCNP simulation and patented filter design for radioisotope inspection of annular welded joints.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Arseniy Kuzmin">
+    <meta property="og:title" content="X-ray Filter for Non-destructive Inspection">
+    <meta property="og:description" content="MCNP simulation and patented filter design for radioisotope inspection of annular welded joints.">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-x-ray-filter-inspection.jpg?v=1797404121">
+    <meta property="og:image:width" content="1008">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot.">
+    <meta name="twitter:card" content="summary_large_image">
+
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797400882">
+    <link rel="stylesheet" href="styles/styles.css?v=1797404121">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797400882" />
+    <link rel="stylesheet" href="styles/project.css?v=1797404121" />
 
 </head>
 
@@ -198,7 +211,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797400882"></script>
+    <script src="scripts/scroltotop.js?v=1797404121"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -258,14 +271,15 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                         Details
                     </button>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Design patent</p><h1 class="project-title">X-ray Filter for Non-destructive Inspection</h1><p class="project-subtitle">MCNP simulation and patented filter design for radioisotope inspection of annular welded joints.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="X-ray Filter for Non-destructive Inspection" decoding="async" fetchpriority="high" height="555" src="generated/project-cards/x-ray-filter-inspection.webp?v=1797400882" width="592"/><figcaption>Concept of the perforated radiographic filter disk. The hexagonal channels shape the radiation field reaching the detector.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Design patent</p><h1 class="project-title">X-ray Filter for Non-destructive Inspection</h1><p class="project-subtitle">MCNP simulation and patented filter design for radioisotope inspection of annular welded joints.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot." decoding="async" fetchpriority="high" height="600" src="generated/project-cards/x-ray-filter-inspection.webp?v=1797404121" width="960"/><figcaption>All holes of the filter point at the source, so direct rays reach the detector and scattered rays are stopped. The filter turns during the exposure. The recorded image is drawn after the simulation shown below.
 </figcaption></figure><article class="project-body"><p>This project came from a very applied corner of nuclear engineering: how do you see a tiny defect in a welded joint when the object itself is a compact radiation-scattering machine?</p>
 <p>In fission-reactor fuel assemblies and related tube structures, welded joints are not decorative details. Their quality matters, but cutting the part open defeats the point, so the inspection has to be non-destructive. Radioisotope radiography is a natural route: place a gamma source inside the structure and record the transmitted radiation outside.</p>
 <p>The difficulty is the geometry. Source holder, pipe, flange, weld, detector, and surrounding hardware all sit very close to each other. The useful signal carries information about the weld, but the same compact metal geometry also produces scattered radiation, which lowers contrast and makes small defects harder to see.</p>
 <p>My part was the modelling side. I built an MCNP mock-up of the inspection setup: gamma source, fuel pipe, annular weld, flange, detector, and a candidate filter between the object and the detector. The simulation was not meant to make a pretty picture. It was meant to answer a practical question: if a small defect is present near the weld, does it leave a measurable signature in the detector intensity?</p>
 <p>The filter itself is a deliberately strange object: a thin radiation-opaque disk perforated by a regular pattern of hexagonal channels. During exposure the disk rotates or oscillates, so the detector does not simply see the hole pattern. It sees a time-averaged filtered radiation field. The aim is simple: keep more of the useful directional information and suppress part of the scattered background.</p>
 <p>The MCNP result was encouraging. In the synthetic image, the defect appears as a local perturbation in the intensity field, and the line profile shows it clearly. In the old presentation we wrote the result in the most direct engineering language: with the new filter, defects smaller than 0.1 mm could be detected in the model.</p>
-<p>The work later became part of Russian patent <a href="https://patents.google.com/patent/RU2530452C1/en?oq=RU2530452C1">RU2530452C1</a>, Method and apparatus for radioisotope flaw detection of annular weld joints. It is one of those projects where the useful output was not a paper, but a device concept, a simulation argument, and a small patented piece of nuclear-engineering hardware.</p></article></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/x-ray-filter-inspection/mcnp-simulation-layout.png"/></div><figcaption>MCNP geometry used to test the inspection concept: source, fuel pipe, weld, flange, defect, filter, and detector.
+<p>The work later became part of Russian patent <a href="https://patents.google.com/patent/RU2530452C1/en?oq=RU2530452C1">RU2530452C1</a>, Method and apparatus for radioisotope flaw detection of annular weld joints. It is one of those projects where the useful output was not a paper, but a device concept, a simulation argument, and a small patented piece of nuclear-engineering hardware.</p></article></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><div class="thumb"><img alt="" decoding="async" height="555" loading="lazy" src="/img/Xrayfilter.jpg" width="592"/></div><figcaption>Concept of the perforated radiographic filter disk. The hexagonal channels shape the radiation field reaching the detector.
+</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/x-ray-filter-inspection/mcnp-simulation-layout.png"/></div><figcaption>MCNP geometry used to test the inspection concept: source, fuel pipe, weld, flange, defect, filter, and detector.
 </figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/x-ray-filter-inspection/mcnp-simulation-of-defect-detecton.png"/></div><figcaption>Synthetic radiographic image from the MCNP model. The artificial defect appears as a local intensity disturbance and is also visible in the profile.</figcaption></figure></div></div>
             </main>
 
@@ -365,7 +379,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"></script>
-  <script defer src="scripts/project_detail_ui.js?v=1797400882"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797404121"></script>
 
 </body>
 
