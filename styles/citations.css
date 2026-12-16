@@ -7,7 +7,7 @@
 .paper-grid {
     display: grid;
     /* auto-fill: a search with one hit keeps a card-sized card. */
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
     gap: 14px;
     padding-top: 0;
 }
@@ -26,7 +26,7 @@
     border: 1px solid #ded8cf;
     border-radius: 8px;
     box-shadow: 0 8px 18px rgba(60, 47, 38, 0.1);
-    scroll-margin-top: 96px;
+    transition: border-color 0.4s ease, box-shadow 0.4s ease;
 }
 
 .paper-card:target,
@@ -259,15 +259,72 @@ html.dark-mode .citations .paper-link:hover {
     background: #403b33;
 }
 
-/* Highlight cards */
-[data-view-panel][hidden],
-.highlight-card[hidden] {
-    display: none !important;
+/* The Highlights or the list: html[data-papers] is set before the cards are drawn. */
+html[data-papers="list"] #highlights,
+html:not([data-papers="list"]) #highlights ~ :is(#citations, .list-end),
+.paper-card[hidden] {
+    display: none;
 }
+
+.list-end {
+    margin: 22px 2px 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13.5px;
+}
+
+.list-end a,
+html.dark-mode .list-end a {
+    color: #6f665b;
+    text-underline-offset: 3px;
+}
+
+html.dark-mode .list-end a {
+    color: #b3ab9d;
+}
+
+#citations:focus {
+    outline: none;
+}
+
+/* Where the rail is a sheet, this says that the page is a selection. */
+.set-line {
+    display: none;
+    margin: 0 2px 12px;
+    color: #5d5145;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.set-line a,
+html.dark-mode .set-line a {
+    display: inline-block;
+    margin: -8px 0;
+    padding: 8px 6px;
+    color: #8c0c0c;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+html.dark-mode .set-line {
+    color: #b3ab9d;
+}
+
+html.dark-mode .set-line a {
+    color: #ff9a9a;
+}
+
+@media (max-width: 1119px) {
+    .set-line {
+        display: block;
+    }
+}
+
+/* Highlight cards */
 
 .highlight-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
     gap: 16px;
 }
 
@@ -320,6 +377,86 @@ html.dark-mode .citations .paper-link:hover {
 .highlight-card .paper-actions {
     flex-wrap: wrap;
     margin-top: auto;
+}
+
+/* The last card: how much there is beyond the Highlights. */
+.more-card,
+html.dark-mode .more-card {
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 28px 24px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.more-count {
+    color: #8c0c0c;
+    font-size: 64px;
+    line-height: 1;
+}
+
+.more-what {
+    margin-top: -4px;
+    color: #2d2923;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.more-venues {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 7px;
+    max-width: 380px;
+    margin: 6px 0;
+}
+
+.more-venues small {
+    margin-left: 0.4em;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.more-others {
+    color: #665d51;
+    font-size: 14px;
+}
+
+.more-go {
+    padding: 9px 16px;
+    color: #fff8f4;
+    background: #7f352f;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.more-card:hover .more-go {
+    background: #93413a;
+}
+
+.more-card:focus-visible {
+    outline: 3px solid rgba(140, 12, 12, 0.55);
+    outline-offset: 2px;
+}
+
+html.dark-mode .more-count {
+    color: #f3a6a0;
+}
+
+html.dark-mode .more-what {
+    color: #f0ece3;
+}
+
+html.dark-mode .more-others {
+    color: #b3ab9d;
+}
+
+html.dark-mode .more-card:focus-visible {
+    outline-color: #ff9a9a;
 }
 
 .figure-lightbox {
