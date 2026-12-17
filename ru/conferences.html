@@ -1,0 +1,1846 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "\u0417\u0430\u043a\u0440\u044b\u0442\u044c", "copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e: {text}", "done": "\u0413\u043e\u0442\u043e\u0432\u043e", "lightbox_label": "\u0423\u0432\u0435\u043b\u0438\u0447\u0435\u043d\u043d\u043e\u0435 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435", "lightbox_next": "\u0421\u043b\u0435\u0434\u0443\u044e\u0449\u0435\u0435 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435", "lightbox_prev": "\u041f\u0440\u0435\u0434\u044b\u0434\u0443\u0449\u0435\u0435 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435", "pause": "\u041f\u0430\u0443\u0437\u0430", "play": "\u0412\u043e\u0441\u043f\u0440\u043e\u0438\u0437\u0432\u0435\u0441\u0442\u0438", "pubs_corresponding": "\u0410\u0432\u0442\u043e\u0440 \u0434\u043b\u044f \u043f\u0435\u0440\u0435\u043f\u0438\u0441\u043a\u0438", "pubs_corrigendum": "\u0438\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435", "pubs_enlarged_figure": "\u0423\u0432\u0435\u043b\u0438\u0447\u0435\u043d\u043d\u044b\u0439 \u0440\u0438\u0441\u0443\u043d\u043e\u043a", "pubs_open_doi": "\u043e\u0442\u043a\u0440\u044b\u0442\u044c DOI", "pubs_patent": "\u043f\u0430\u0442\u0435\u043d\u0442", "pubs_read_online": "\u0447\u0438\u0442\u0430\u0442\u044c \u043e\u043d\u043b\u0430\u0439\u043d", "theme_dark": "\u0422\u0451\u043c\u043d\u0430\u044f \u0442\u0435\u043c\u0430", "theme_light": "\u0421\u0432\u0435\u0442\u043b\u0430\u044f \u0442\u0435\u043c\u0430"};</script>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>Арсений Кузьмин: конференции</title>
+    <link rel="canonical" href="https://arseniykuzmin.github.io/ru/conferences.html">
+    <link rel="alternate" href="https://queezz.github.io/ru/conferences.html">
+
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/conferences.html">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/conferences.html">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/conferences.html">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/conferences.html">
+
+    
+    <meta name="description" content="Доклады на конференциях о взаимодействии плазмы с поверхностью, о водороде и спектроскопии: международные — 22, национальные — 17, а также доклады студентов — 13.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Арсений Кузьмин">
+    <meta property="og:locale" content="ru_RU">
+
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:title" content="Арсений Кузьмин: конференции">
+    <meta property="og:description" content="Доклады на конференциях о взаимодействии плазмы с поверхностью, о водороде и спектроскопии: международные — 22, национальные — 17, а также доклады студентов — 13.">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/conferences.jpg?v=1797520572">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Арсений Кузьмин: бейдж участника конференции с портретом на фоне глобуса с точкой для каждой страны">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797520572">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <link rel="stylesheet" href="styles/rail.css?v=1797520572">
+    <link rel="stylesheet" href="styles/citations.css?v=1797520572">
+    <meta name="keywords" content="physics, fusion, hydrogen, oxygen, tokamak">
+    <meta name="viewport" content="width=device-width">
+
+</head>
+
+<body>
+<a class="skip-link" href="ru/conferences.html#content">Перейти к содержанию</a>
+
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/ru/index.html">Арсений Кузьмин</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top data-always>
+            Конференции
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Меню">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="Основная навигация">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/ru/projects.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Проекты</a></li>
+                <li><a href="/ru/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Публикации</a></li>
+                <li><a href="/ru/conferences.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Конференции</a></li>
+                <li><a href="/ru/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>Резюме</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="Язык"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9s1.2-6.5 3.6-9z"/></svg><span class="visually-hidden">Язык: </span><span class="lang-current-short" aria-hidden="true">RU</span><span class="lang-current-name">Русский</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/conferences.html" hreflang="en" lang="en">English</a></li>
+
+                            <li><a href="/ru/conferences.html" hreflang="ru" lang="ru" aria-current="page">Русский</a></li>
+
+                            <li><a href="/ja/conferences.html" hreflang="ja" lang="ja">日本語</a></li>
+
+                        </ul>
+                    </details>
+                </li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Переключить тему"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
+    if (toggleButton) {
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+    setupLanguageMenu();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797520572"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Наверх" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">Наверх</span>
+    </button>
+
+
+<main class="main-content" id="content" tabindex="-1">
+    
+
+        <div class="rail-page">
+
+            <h1 class="visually-hidden">Конференции</h1>
+            <aside class="page-rail" id="page-rail" aria-label="Поиск докладов" data-all="52 доклада" data-of="{shown} из 52 докладов" data-of-short="{shown} из 52" data-rest="всего докладов: 52">
+                <div class="rail-box">
+                    <label class="rail-label" for="conferenceFilter">Поиск</label>
+                    <input type="search" id="conferenceFilter" class="rail-find" placeholder="Название, конференция, город…" autocomplete="off">
+                    <div class="rail-state">
+                        <p class="rail-count is-rest" role="status" data-rail-count>всего докладов: 52</p>
+                        <button class="rail-clear is-idle" type="button" data-rail-clear>Очистить</button>
+                    </div>
+                </div>
+                <nav class="rail-box" aria-labelledby="rail-sets">
+                    <p class="rail-label" id="rail-sets">Показать</p>
+                    <ul class="rail-sets">
+                        <li>
+                            <a data-set="all" href="/ru/conferences.html" aria-current="true">Мои доклады <span>39</span></a>
+                            <ul>
+
+                                <li><a data-set="international" href="/ru/conferences.html?view=international">Международные <span>22</span></a></li>
+
+                                <li><a data-set="domestic" href="/ru/conferences.html?view=domestic">Национальные <span>17</span></a></li>
+
+                            </ul>
+                        </li>
+                        <li><a data-set="students" href="/ru/conferences.html?view=students">Доклады студентов <span>13</span></a></li>
+                    </ul>
+                </nav>
+
+                <nav class="rail-box rail-years" aria-labelledby="rail-years">
+                    <p class="rail-label" id="rail-years">Перейти к году</p>
+                    <div class="rail-years-grid" data-year-bar></div>
+                </nav>
+            </aside>
+
+
+        <div class="rail-scrim" id="railScrim"></div>
+        <button class="rail-pill" id="railPill" type="button" aria-expanded="false" aria-controls="page-rail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+            <span data-pill-text>Поиск</span>
+        </button>
+            <div class="rail-main">
+        <p class="rail-empty" data-rail-empty hidden>По этому запросу докладов не найдено.</p>
+
+        <div class="citations paper-grid" id="conference-list">
+
+
+            <article class="paper-card conference-card" data-scope="students" data-years="2026" style="--badge-hue: 107">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JPS-81</span>
+
+                        <span class="paper-role-pill">Доклад студента</span>
+
+                    </div>
+                    <span class="paper-year">2026</span>
+                </div>
+                <h2 class="paper-title">Oxygen concentration dependence of hydrogen permeation flux through Ni membrane with a surface free of metal impurities under hydrogen-oxygen plasma irradiation</h2>
+                <div class="authors"><span class="author-name">R. Kawabata</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>81st Annual Meeting of the Physical Society of Japan</span>
+                    <span>📍 Tokyo, Japan</span>
+                    <span>14-17 September 2026</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="students" data-years="2026" style="--badge-hue: 107">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JPS-81</span>
+
+                        <span class="paper-role-pill">Доклад студента</span>
+
+                    </div>
+                    <span class="paper-year">2026</span>
+                </div>
+                <h2 class="paper-title">Development of an integrated platform for in-situ fabrication, plasma exposure and evaluation of boron films</h2>
+                <div class="authors"><span class="author-name">N. Mizuno</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">J. Hayashi</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>81st Annual Meeting of the Physical Society of Japan</span>
+                    <span>📍 Tokyo, Japan</span>
+                    <span>14-17 September 2026</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2026" style="--badge-hue: 106">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">PSI-27</span>
+
+                    </div>
+                    <span class="paper-year">2026</span>
+                </div>
+                <h2 class="paper-title">BH molecular emission in the divertor region of LHD: dependence on magnetic axis, plasma parameters, and multi-view spectroscopy</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Goto</span>, <span class="author-name">T. Kawate</span>, <span class="author-name">S. Masuzaki</span>, <span class="author-name">M. Shoji</span>, <span class="author-name">F. Nespoli</span>, <span class="author-name">R. Lunsford</span>, <span class="author-name">E. Gilson</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>27th International Conference on Plasma Surface Interactions in Controlled Fusion Devices (PSI-27)</span>
+                    <span>📍 Regensburg, Germany</span>
+                    <span>17-22 May 2026</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2025" style="--badge-hue: 22">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">ICFRM 2025</span>
+
+                    </div>
+                    <span class="paper-year">2025</span>
+                </div>
+                <h2 class="paper-title">Formation, surface characterization, and stability of boron-containing films under plasma irradiation</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">J. Hayashi</span>, <span class="author-name">N. Mizuno</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>22nd International Conference on Fusion Reactor Materials</span>
+                    <span>📍 Shizuoka, Japan</span>
+                    <span>28 September - 3 October 2025</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="students" data-years="2025" style="--badge-hue: 106">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JPS-80</span>
+
+                        <span class="paper-role-pill">Доклад студента</span>
+
+                    </div>
+                    <span class="paper-year">2025</span>
+                </div>
+                <h2 class="paper-title">Time evolution analysis of hydrogen atom flux permeation probe measurements in short QUEST discharges</h2>
+                <div class="authors"><span class="author-name">K. Takahashi</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">K. Hanada</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">QUEST team</span></div>
+                <div class="paper-meta">
+                    <span>80th Annual Meeting of the Physical Society of Japan</span>
+                    <span>📍 Higashihiroshima, Japan</span>
+                    <span>16-19 September 2025</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="students" data-years="2025" style="--badge-hue: 106">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JPS-80</span>
+
+                        <span class="paper-role-pill">Доклад студента</span>
+
+                    </div>
+                    <span class="paper-year">2025</span>
+                </div>
+                <h2 class="paper-title">In-situ laser diagnostics of boron films after hydrogen-oxygen plasma irradiation</h2>
+                <div class="authors"><span class="author-name">J. Hayashi</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">N. Mizuno</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>80th Annual Meeting of the Physical Society of Japan</span>
+                    <span>📍 Higashihiroshima, Japan</span>
+                    <span>16-19 September 2025</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2025" style="--badge-hue: 283">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">APiP 2025</span>
+
+                    </div>
+                    <span class="paper-year">2025</span>
+                </div>
+                <h2 class="paper-title">BH molecular emission in the divertor region of LHD: Q-branch analysis and rotational temperature measurement</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">T. Shikama</span>, <span class="author-name">T. Kawate</span>, <span class="author-name">S. Masuzaki</span>, <span class="author-name">M. Shoji</span>, <span class="author-name">F. Nespoli</span>, <span class="author-name">R. Lunsford</span>, <span class="author-name">E. Gilson</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>22nd International Conference on Atomic Processes in Plasmas</span>
+                    <span>📍 Tokyo, Japan</span>
+                    <span>21-25 July 2025</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2024" style="--badge-hue: 105">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">ICMSET 2024</span>
+
+                    </div>
+                    <span class="paper-year">2024</span>
+                </div>
+                <h2 class="paper-title">Effect of oxide and tungsten films on plasma driven hydrogen permeation through Pd, Ni, and steel membranes</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">J. Hayashi</span>, <span class="author-name">T. Hashizuka</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>13th International Conference on Material Science and Engineering Technology</span>
+                    <span>📍 Nagoya, Japan</span>
+                    <span>22-24 November 2024</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2024" style="--badge-hue: 173">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JSPF-41</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2024</span>
+                </div>
+                <h2 class="paper-title">Investigation of plasma-deposited boron films using in-situ laser-based tools as a function of oxygen concentration</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">J. Hayashi</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>41st Annual Meeting of the Japan Society of Plasma Science and Nuclear Fusion Research</span>
+                    <span>📍 Tokyo, Japan</span>
+                    <span>17-20 November 2024</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="students" data-years="2024" style="--badge-hue: 114">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JPS-79</span>
+
+                        <span class="paper-role-pill">Доклад студента</span>
+
+                    </div>
+                    <span class="paper-year">2024</span>
+                </div>
+                <h2 class="paper-title">Oxygen concentration dependence of the rotational temperature of hydrogen molecules in hydrogen-oxygen plasma measured by emission spectroscopy</h2>
+                <div class="authors"><span class="author-name">T. Hashizuka</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>79th Annual Meeting of the Physical Society of Japan</span>
+                    <span>📍 Sapporo, Japan</span>
+                    <span>16-19 September 2024</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2023" style="--badge-hue: 215">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">MRM2023 / IUMRS-ICA2023</span>
+
+                    </div>
+                    <span class="paper-year">2023</span>
+                </div>
+                <h2 class="paper-title">Effect of oxygen on plasma driven permeation of hydrogen through metal membranes</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">K. Miura</span>, <span class="author-name">S. Kurokawa</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>International Conference on Materials Innovation for Sustainable Development Goals (MRM2023 / IUMRS-ICA2023)</span>
+                    <span>📍 Kyoto, Japan</span>
+                    <span>11-16 December 2023</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2023" style="--badge-hue: 113">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JPS-78</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2023</span>
+                </div>
+                <h2 class="paper-title">Effect of surface oxidation on transient plasma driven hydrogen permeation through Ni</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">K. Miura</span>, <span class="author-name">S. Kurokawa</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>78th Annual Meeting of the Physical Society of Japan</span>
+                    <span>📍 Sendai, Japan</span>
+                    <span>16-19 September 2023</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="students" data-years="2023" style="--badge-hue: 113">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JPS-78</span>
+
+                        <span class="paper-role-pill">Доклад студента</span>
+
+                    </div>
+                    <span class="paper-year">2023</span>
+                </div>
+                <h2 class="paper-title">Measurement of oxygen concentration dependence of hydrogen permeation flux through Ni membrane under hydrogen-oxygen plasma irradiation</h2>
+                <div class="authors"><span class="author-name">T. Hashizuka</span>, <span class="author-name">S. Kurokawa</span>, <span class="author-name">K. Miura</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>78th Annual Meeting of the Physical Society of Japan</span>
+                    <span>📍 Sendai, Japan</span>
+                    <span>16-19 September 2023</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="students" data-years="2023" style="--badge-hue: 48">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JPS spring</span>
+
+                        <span class="paper-role-pill">Доклад студента</span>
+
+                    </div>
+                    <span class="paper-year">2023</span>
+                </div>
+                <h2 class="paper-title">Development of CARS spectroscopy for measuring the rotational population distribution of ground state hydrogen molecules in plasma</h2>
+                <div class="authors"><span class="author-name">T. Oshioka</span>, <span class="author-name">M. Furuhara</span>, <span class="author-name">A. Niihama</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>2023 Spring Meeting of the Physical Society of Japan</span>
+                    <span>📍 Japan (online)</span>
+                    <span>22-25 March 2023</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="students" data-years="2023" style="--badge-hue: 170">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JSAP-70</span>
+
+                        <span class="paper-role-pill">Доклад студента</span>
+
+                    </div>
+                    <span class="paper-year">2023</span>
+                </div>
+                <h2 class="paper-title">Broadband high-resolution plasma spectroscopy of sugar crystal triboluminescence in hydrogen gas</h2>
+                <div class="authors"><span class="author-name">T. Taniguchi</span>, <span class="author-name">Y. Kitagawa</span>, <span class="author-name">M. Hisatomi</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>70th Spring Meeting of the Japan Society of Applied Physics</span>
+                    <span>📍 Tokyo, Japan</span>
+                    <span>15-18 March 2023</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="students" data-years="2022" style="--badge-hue: 55">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JPS autumn</span>
+
+                        <span class="paper-role-pill">Доклад студента</span>
+
+                    </div>
+                    <span class="paper-year">2022</span>
+                </div>
+                <h2 class="paper-title">Oxygen effect on hydrogen permeation through PdCu membrane under hydrogen-oxygen plasma exposure</h2>
+                <div class="authors"><span class="author-name">S. Kurokawa</span>, <span class="author-name">K. Miura</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>2022 Autumn Meeting of the Physical Society of Japan</span>
+                    <span>📍 Tokyo, Japan</span>
+                    <span>12-15 September 2022</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2022" style="--badge-hue: 104">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">PSI-25</span>
+
+                    </div>
+                    <span class="paper-year">2022</span>
+                </div>
+                <h2 class="paper-title">Atomic and ionic hydrogen flux probe for quantitative in-situ monitoring of hydrogen recycling</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">K. Miura</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>25th International Conference on Plasma Surface Interactions in Controlled Fusion Devices (PSI-25)</span>
+                    <span>📍 Jeju, Korea (online)</span>
+                    <span>13-17 June 2022</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2021" style="--badge-hue: 49">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">NIFS workshop</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2021</span>
+                </div>
+                <h2 class="paper-title">Investigation of oxide formation kinetics on PdCu alloy and its effect on hydrogen permeation during plasma irradiation</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">K. Miura</span>, <span class="author-name">N. Kageyama</span>, <span class="author-name">S. Kurokawa</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>Winter Joint Workshop of the National Institute for Fusion Science</span>
+                    <span>📍 Japan (online)</span>
+                    <span>23 December 2021</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2021" style="--badge-hue: 88">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">ITC-30</span>
+
+                    </div>
+                    <span class="paper-year">2021</span>
+                </div>
+                <h2 class="paper-title">Oxygen effect on hydrogen permeability through PdCu membrane under hydrogen plasma irradiation</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">K. Miura</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>30th International Toki Conference on Plasma and Fusion Research (ITC-30)</span>
+                    <span>📍 Toki, Japan (online)</span>
+                    <span>16-19 November 2021</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="students" data-years="2021" style="--badge-hue: 55">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JPS autumn</span>
+
+                        <span class="paper-role-pill">Доклад студента</span>
+
+                    </div>
+                    <span class="paper-year">2021</span>
+                </div>
+                <h2 class="paper-title">Development of an absolute calibration method for hydrogen permeation probes by evaluating the incident hydrogen atom flux with emission spectroscopy</h2>
+                <div class="authors"><span class="author-name">K. Miura</span>, <span class="author-name">H. Yun</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">S. Masuzaki</span>, <span class="author-name">H. Idei</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">T. Ido</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">R. Ikezoe</span>, <span class="author-name">S. Kado</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>2021 Autumn Meeting of the Physical Society of Japan</span>
+                    <span>📍 Japan (online)</span>
+                    <span>20-23 September 2021</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="students" data-years="2021" style="--badge-hue: 36">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">PSI school</span>
+
+                        <span class="paper-role-pill">Доклад студента</span>
+
+                    </div>
+                    <span class="paper-year">2021</span>
+                </div>
+                <h2 class="paper-title">Absolute calibration method for hydrogen permeation probe using emission spectroscopy</h2>
+                <div class="authors"><span class="author-name">K. Miura</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">H. Yun</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">S. Masuzaki</span>, <span class="author-name">H. Idei</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">T. Ido</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">R. Ikezoe</span>, <span class="author-name">S. Kado</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>5th International Summer School on the Physics of Plasma-Surface Interactions (V. Kurnaev Summer School)</span>
+                    <span>📍 Moscow, Russia (online)</span>
+                    <span>5-9 July 2021</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2021" style="--badge-hue: 103">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">PSI-24</span>
+
+                    </div>
+                    <span class="paper-year">2021</span>
+                </div>
+                <h2 class="paper-title">Investigation of radial distribution of atomic hydrogen flow to the plasma facing components in steady state tokamak operation</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">H. Idei</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">S. Mori</span>, <span class="author-name">N. Yoneda</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">T. Ido</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">R. Ikezoe</span>, <span class="author-name">M. Hasegawa</span>, <span class="author-name">K. Kuroda</span>, <span class="author-name">K. Kono</span>, <span class="author-name">S. Matsuo</span>, <span class="author-name">T. Nagata</span>, <span class="author-name">S. Shimabukuro</span>, <span class="author-name">A. Higashijima</span>, <span class="author-name">I. Niiya</span>, <span class="author-name">H. Zushi</span></div>
+                <div class="paper-meta">
+                    <span>24th International Conference on Plasma Surface Interactions in Controlled Fusion Devices (PSI-24)</span>
+                    <span>📍 Jeju, Korea (online)</span>
+                    <span>25-29 January 2021</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2020" style="--badge-hue: 178">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JSPF-37</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2020</span>
+                </div>
+                <h2 class="paper-title">Development of an in-situ calibration method for permeation probes for atomic hydrogen detection in fusion devices</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">S. Kado</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">K. Hanada</span></div>
+                <div class="paper-meta">
+                    <span>37th Annual Meeting of the Japan Society of Plasma Science and Nuclear Fusion Research</span>
+                    <span>📍 Japan (online)</span>
+                    <span>1-4 December 2020</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2020" style="--badge-hue: 96">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">ITC-29</span>
+
+                    </div>
+                    <span class="paper-year">2020</span>
+                </div>
+                <h2 class="paper-title">Ro-vibrational population distribution in the ground state of hydrogen and deuterium molecules in LHD peripheral plasma deduced from emission spectroscopy</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">T. Nakano</span>, <span class="author-name">G. Kawamura</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">T. Morisaki</span></div>
+                <div class="paper-meta">
+                    <span>29th International Toki Conference on Plasma and Fusion Research (ITC-29)</span>
+                    <span>📍 Toki, Japan</span>
+                    <span>27-30 October 2020</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="students" data-years="2020" style="--badge-hue: 55">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JPS autumn</span>
+
+                        <span class="paper-role-pill">Доклад студента</span>
+
+                    </div>
+                    <span class="paper-year">2020</span>
+                </div>
+                <h2 class="paper-title">Development of a calibration method for PdCu permeation probes for in-situ measurement of hydrogen atom flux</h2>
+                <div class="authors"><span class="author-name">H. Yun</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">S. Masuzaki</span>, <span class="author-name">H. Idei</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">T. Ido</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">R. Ikezoe</span>, <span class="author-name">S. Kado</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>2020 Autumn Meeting of the Physical Society of Japan</span>
+                    <span>📍 Japan (online)</span>
+                    <span>8-11 September 2020</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2019" style="--badge-hue: 177">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JSPF-36</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2019</span>
+                </div>
+                <h2 class="paper-title">Device for studying molecular and atomic hydrogen interaction with solids</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">S. Kado</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">K. Hanada</span></div>
+                <div class="paper-meta">
+                    <span>36th Annual Meeting of the Japan Society of Plasma Science and Nuclear Fusion Research</span>
+                    <span>📍 Kasugai, Japan</span>
+                    <span>29 November - 2 December 2019</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="students" data-years="2019" style="--badge-hue: 177">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JSPF-36</span>
+
+                        <span class="paper-role-pill">Доклад студента</span>
+
+                    </div>
+                    <span class="paper-year">2019</span>
+                </div>
+                <h2 class="paper-title">Ro-vibrational density distribution of the ground state hydrogen molecules in LHD peripheral plasmas deduced from Fulcher-α band spectroscopy</h2>
+                <div class="authors"><span class="author-name">H. Ishihara</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">K. Sawada</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">S. Saito</span>, <span class="author-name">H. Nakamura</span>, <span class="author-name">S. Kado</span></div>
+                <div class="paper-meta">
+                    <span>36th Annual Meeting of the Japan Society of Plasma Science and Nuclear Fusion Research</span>
+                    <span>📍 Kasugai, Japan</span>
+                    <span>29 November - 2 December 2019</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2018" style="--badge-hue: 176">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JSPF-35</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2018</span>
+                </div>
+                <h2 class="paper-title">Investigation of hydrogen molecules characteristics in the edge plasma of LHD</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">T. Nakano</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">T. Morisaki</span></div>
+                <div class="paper-meta">
+                    <span>35th Annual Meeting of the Japan Society of Plasma Science and Nuclear Fusion Research</span>
+                    <span>📍 Suita, Osaka, Japan</span>
+                    <span>3-6 December 2018</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2018" style="--badge-hue: 175">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">ITC-27 &amp; APPTC2018</span>
+
+                    </div>
+                    <span class="paper-year">2018</span>
+                </div>
+                <h2 class="paper-title">Helium and carbon collisional-radiative model for evaluation of plasma parameters in stochastic layer of LHD</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">T. Nakano</span>, <span class="author-name">G. Kawamura</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">T. Morisaki</span></div>
+                <div class="paper-meta">
+                    <span>27th International Toki Conference on Plasma and Fusion Research &amp; 13th Asia Pacific Plasma Theory Conference (ITC-27 &amp; APPTC2018)</span>
+                    <span>📍 Toki, Japan</span>
+                    <span>19-22 November 2018</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2018" style="--badge-hue: 144">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">JCFE-12</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2018</span>
+                </div>
+                <h2 class="paper-title">Collisional-radiative model applied to carbon impurity in the edge plasma of LHD</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">T. Nakano</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">M. Goto</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">T. Morisaki</span></div>
+                <div class="paper-meta">
+                    <span>12th Joint Conference on Fusion Energy</span>
+                    <span>📍 Otsu, Japan</span>
+                    <span>28-29 June 2018</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2018" style="--badge-hue: 102">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">PSI-23</span>
+
+                    </div>
+                    <span class="paper-year">2018</span>
+                </div>
+                <h2 class="paper-title">Measurements of the impurity flow velocity and temperature in a wide plasma parameter range for Deuterium and Hydrogen plasmas in the divertor legs of the stochastic layer in LHD</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">T. Nakano</span>, <span class="author-name">G. Kawamura</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">T. Morisaki</span></div>
+                <div class="paper-meta">
+                    <span>23rd International Conference on Plasma Surface Interactions in Controlled Fusion Devices (PSI-23)</span>
+                    <span>📍 Princeton, New Jersey, USA</span>
+                    <span>17-22 June 2018</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2017" style="--badge-hue: 318">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">ITC-26 &amp; APFA-11</span>
+
+                    </div>
+                    <span class="paper-year">2017</span>
+                </div>
+                <h2 class="paper-title">Investigation of the impurity flow velocity and temperature in the edge plasma of LHD: dependence on density and isotope effect</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">T. Nakano</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">M. Goto</span>, <span class="author-name">T. Morisaki</span></div>
+                <div class="paper-meta">
+                    <span>26th International Toki Conference on Plasma and Fusion Research &amp; 11th Asia Plasma and Fusion Association Conference (ITC-26 &amp; APFA-11)</span>
+                    <span>📍 Toki, Japan</span>
+                    <span>5-8 December 2017</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2017" style="--badge-hue: 68">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">PLASMA2017</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2017</span>
+                </div>
+                <h2 class="paper-title">Installation of Echelle type spectroscopy and investigation of the impurities and hydrogen molecule transports in the edge plasma of LHD</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">T. Nakano</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">T. Morisaki</span></div>
+                <div class="paper-meta">
+                    <span>Plasma Conference 2017</span>
+                    <span>📍 Himeji, Japan</span>
+                    <span>20-24 November 2017</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2016" style="--badge-hue: 101">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">PSI-22</span>
+
+                    </div>
+                    <span class="paper-year">2016</span>
+                </div>
+                <h2 class="paper-title">Spatial distribution of the hydrogen retention in long duration discharges</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">H. Zushi</span>, <span class="author-name">I. Takagi</span>, <span class="author-name">S. K. Sharma</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">Y. Hirooka</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">Y. Oyama</span>, <span class="author-name">N. Yoshida</span>, <span class="author-name">K. Nakamura</span>, <span class="author-name">A. Fujisawa</span>, <span class="author-name">H. Idei</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">M. Hasegawa</span>, <span class="author-name">T. Mutoh</span>, <span class="author-name">K. Mishra</span>, <span class="author-name">H. Ohwada</span></div>
+                <div class="paper-meta">
+                    <span>22nd International Conference on Plasma Surface Interactions in Controlled Fusion Devices (PSI-22)</span>
+                    <span>📍 Rome, Italy</span>
+                    <span>30 May - 3 June 2016</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2015" style="--badge-hue: 249">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">ISI</span>
+
+                    </div>
+                    <span class="paper-year">2015</span>
+                </div>
+                <h2 class="paper-title">Permeation probes for hydrogen retention measurements</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">H. Zushi</span>, <span class="author-name">I. Takagi</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">Y. Hirooka</span>, <span class="author-name">H. Zhou</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Sakamoto</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">Y. Oyama</span>, <span class="author-name">N. Yoshida</span>, <span class="author-name">K. Nakamura</span>, <span class="author-name">A. Fujisawa</span>, <span class="author-name">K. Matsuoka</span>, <span class="author-name">H. Idei</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">M. Hasegawa</span>, <span class="author-name">K. Mishra</span></div>
+                <div class="paper-meta">
+                    <span>22nd International Conference on Ion-Surface Interactions (ISI 2015)</span>
+                    <span>📍 Moscow, Russia</span>
+                    <span>20-24 August 2015</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2015" style="--badge-hue: 269">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">IAEA SSO</span>
+
+                    </div>
+                    <span class="paper-year">2015</span>
+                </div>
+                <h2 class="paper-title">Gas balance and permeation probes for hydrogen retention analysis in QUEST</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">H. Zushi</span>, <span class="author-name">I. Takagi</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">Y. Hirooka</span>, <span class="author-name">H. Zhou</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Sakamoto</span>, <span class="author-name">S. K. Sharma</span>, <span class="author-name">A. Rusinov</span>, <span class="author-name">N. Yoshida</span>, <span class="author-name">K. Nakamura</span>, <span class="author-name">A. Fujisawa</span>, <span class="author-name">K. Matsuoka</span>, <span class="author-name">H. Idei</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">M. Hasegawa</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">K. Mishra</span></div>
+                <div class="paper-meta">
+                    <span>8th IAEA Technical Meeting on “Steady State Operation of Magnetic Fusion Devices” (IAEA SSO 2015)</span>
+                    <span>📍 Nara, Japan</span>
+                    <span>26-29 May 2015</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2014" style="--badge-hue: 226">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">FEC</span>
+
+                    </div>
+                    <span class="paper-year">2014</span>
+                </div>
+                <h2 class="paper-title">Determination of the system function for the particle circulation process using perturbation technique in QUEST</h2>
+                <div class="authors"><span class="author-name">H. Zushi</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">I. Takagi</span>, <span class="author-name">S. K. Sharma</span>, <span class="author-name">M. Hasegawa</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">Y. Hirooka</span>, <span class="author-name">N. Yoshida</span>, <span class="author-name">A. Rusinov</span>, <span class="author-name">A. Inoue</span>, <span class="author-name">H. Zhou</span>, <span class="author-name">A. Fujisawa</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">H. Idei</span>, <span class="author-name">K. Nakamura</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">K. Matsuoka</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">S. Tashima</span>, <span class="author-name">S. Banerjee</span>, <span class="author-name">N. Sakaguchi</span>, <span class="author-name">E. Kalinnikova</span>, <span class="author-name">K. Mishra</span>, <span class="author-name">X. Liu</span>, <span class="author-name">S. Kubo</span>, <span class="author-name">Y. Ueda</span>, <span class="author-name">T. Fujita</span>, <span class="author-name">S. Ide</span>, <span class="author-name">N. Ohno</span>, <span class="author-name">A. Hatayama</span>, <span class="author-name">A. Ejiri</span>, <span class="author-name">T. Yamaguchi</span>, <span class="author-name">J. Hiratsuka</span>, <span class="author-name">H. Togashi</span>, <span class="author-name">Y. Takase</span>, <span class="author-name">A. Fukuyama</span>, <span class="author-name">O. Mitarai</span></div>
+                <div class="paper-meta">
+                    <span>25th IAEA Fusion Energy Conference (FEC 2014)</span>
+                    <span>📍 St. Petersburg, Russia</span>
+                    <span>13-18 October 2014</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2014" style="--badge-hue: 100">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">PSI-21</span>
+
+                    </div>
+                    <span class="paper-year">2014</span>
+                </div>
+                <h2 class="paper-title">Global gas balance and influence of atomic hydrogen irradiation on the wall inventory in steady-state operation of QUEST tokamak</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">H. Zushi</span>, <span class="author-name">I. Takagi</span>, <span class="author-name">S. K. Sharma</span>, <span class="author-name">Y. Hirooka</span>, <span class="author-name">H. Zhou</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Sakamoto</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">N. Yoshida</span>, <span class="author-name">K. Nakamura</span>, <span class="author-name">A. Fujisawa</span>, <span class="author-name">K. Matsuoka</span>, <span class="author-name">H. Idei</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">M. Hasegawa</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">S. Banerjee</span>, <span class="author-name">K. Mishra</span></div>
+                <div class="paper-meta">
+                    <span>21st International Conference on Plasma Surface Interactions in Controlled Fusion Devices (PSI-21)</span>
+                    <span>📍 Kanazawa, Japan</span>
+                    <span>26-30 May 2014</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2013" style="--badge-hue: 278">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">TRITIUM</span>
+
+                    </div>
+                    <span class="paper-year">2013</span>
+                </div>
+                <h2 class="paper-title">Atomic hydrogen flux measurement using permeation probes in steady state QUEST spherical tokamak plasma</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">H. Zushi</span>, <span class="author-name">I. Takagi</span>, <span class="author-name">S. K. Sharma</span>, <span class="author-name">A. Rusinov</span>, <span class="author-name">Y. Inoue</span>, <span class="author-name">Y. Hirooka</span>, <span class="author-name">H. Zhou</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Sakamoto</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">N. Yoshida</span>, <span class="author-name">K. Nakamura</span>, <span class="author-name">A. Fujisawa</span>, <span class="author-name">K. Matsuoka</span>, <span class="author-name">H. Idei</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">M. Hasegawa</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">S. Banerjee</span>, <span class="author-name">K. Mishra</span></div>
+                <div class="paper-meta">
+                    <span>10th International Conference on Tritium Science and Technology (TRITIUM 2013)</span>
+                    <span>📍 Nice, France</span>
+                    <span>21-25 October 2013</span>
+
+                    <span>📌 стендовый доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2012" style="--badge-hue: 91">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">PSI MEPhI</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2012</span>
+                </div>
+                <h2 class="paper-title">Dependence of hydrogen trapping in carbon films on the deposition rate</h2>
+                <div class="authors"><span class="author-name">L. Begrambekov</span>, <span class="author-name">V. Barsuk</span>, <span class="author-name">M. Dubrov</span>, <span class="author-name">A. Zhitlukhin</span>, <span class="author-name">A. Kaplevsky</span>, <span class="author-name">N. Klimov</span>, <span class="author-name">B. Klyus</span>, <span class="author-name">D. Kovalenko</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">A. Mishchenko</span>, <span class="author-name">V. Podkovyrov</span>, <span class="author-name">P. Shigin</span></div>
+                <div class="paper-meta">
+                    <span>15th Conference on Plasma-Surface Interaction, MEPhI</span>
+                    <span>📍 Moscow, Russia</span>
+                    <span>2-3 February 2012</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2011" style="--badge-hue: 32">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">VEIT</span>
+
+                    </div>
+                    <span class="paper-year">2011</span>
+                </div>
+                <h2 class="paper-title">Deposition of carbon and tungsten-carbon films in argon discharge with deuterium contaminant</h2>
+                <div class="authors"><span class="author-name">L. Begrambekov</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">A. Makarov</span>, <span class="author-name">Ya. Sadovsky</span>, <span class="author-name">P. Shigin</span></div>
+                <div class="paper-meta">
+                    <span>17th International Summer School on Vacuum, Electron and Ion Technologies (VEIT 2011)</span>
+                    <span>📍 Sunny Beach, Bulgaria</span>
+                    <span>19-23 September 2011</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2011" style="--badge-hue: 196">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">Nano school</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2011</span>
+                </div>
+                <h2 class="paper-title">Growth and hydrogen trapping of carbon and carbon-tungsten layers deposited in a gas discharge</h2>
+                <div class="authors"><span class="author-name">L. Begrambekov</span>, <span class="author-name">A. Kaplevsky</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">A. Makarov</span>, <span class="author-name">A. Mishchenko</span>, <span class="author-name">Ya. Sadovsky</span>, <span class="author-name">P. Shigin</span></div>
+                <div class="paper-meta">
+                    <span>2nd All-Russian School-Seminar “Functional Nanomaterials for Energy”</span>
+                    <span>📍 Moscow, Russia</span>
+                    <span>26-28 April 2011</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2010" style="--badge-hue: 196">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">Nano school</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2010</span>
+                </div>
+                <h2 class="paper-title">Formation of two-component W-C nanolayers during plasma deposition</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">A. Makarov</span>, <span class="author-name">A. Mishchenko</span></div>
+                <div class="paper-meta">
+                    <span>1st All-Russian School-Seminar “Functional Nanomaterials for Energy”</span>
+                    <span>📍 Moscow, Russia</span>
+                    <span>24-26 November 2010</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2010" style="--badge-hue: 206">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">IWSSPP</span>
+
+                    </div>
+                    <span class="paper-year">2010</span>
+                </div>
+                <h2 class="paper-title">Glow discharge cleaning of volumetric graphite and stainless steel implanted in deuterium plasma with oxygen impurity</h2>
+                <div class="authors"><span class="author-name">A. Airapetov</span>, <span class="author-name">L. Begrambekov</span>, <span class="author-name">S. Brémond</span>, <span class="author-name">D. Douai</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">Ya. Sadovsky</span>, <span class="author-name">P. Shigin</span>, <span class="author-name">S. Vergasov</span></div>
+                <div class="paper-meta">
+                    <span>4th International Workshop and Summer School on Plasma Physics</span>
+                    <span>📍 Kiten, Bulgaria</span>
+                    <span>5-10 July 2010</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2010" style="--badge-hue: 27">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">MEPhI session</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2010</span>
+                </div>
+                <h2 class="paper-title">Oxygen removal from the carbon fiber composite CFC N11 in deuterium plasma</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">L. Begrambekov</span></div>
+                <div class="paper-meta">
+                    <span>NRNU MEPhI Scientific Session 2010</span>
+                    <span>📍 Moscow, Russia</span>
+                    <span>25-31 January 2010</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2009" style="--badge-hue: 98">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">IHISM</span>
+
+                    </div>
+                    <span class="paper-year">2009</span>
+                </div>
+                <h2 class="paper-title">Oxygen depletion from carbon fiber composite in deuterium plasma with oxygen admixture</h2>
+                <div class="authors"><span class="author-name">A. Airapetov</span>, <span class="author-name">L. Begrambekov</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">P. Shigin</span></div>
+                <div class="paper-meta">
+                    <span>International Conference “Interaction of Hydrogen Isotopes with Structural Materials” (IHISM 2009)</span>
+                    <span>📍 Sarov, Russia</span>
+                    <span>6-9 July 2009</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2009" style="--badge-hue: 27">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">MEPhI session</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2009</span>
+                </div>
+                <h2 class="paper-title">Hydrogen trapping in pyrolytic graphite and carbon fiber composite</h2>
+                <div class="authors"><span class="author-name">A. Airapetov</span>, <span class="author-name">L. Begrambekov</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">Ya. Sadovsky</span>, <span class="author-name">P. Shigin</span></div>
+                <div class="paper-meta">
+                    <span>MEPhI Scientific Session 2009</span>
+                    <span>📍 Moscow, Russia</span>
+                    <span>27-29 January 2009</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2009" style="--badge-hue: 27">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">MEPhI session</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2009</span>
+                </div>
+                <h2 class="paper-title">Oxygen and deuterium trapping in graphite under plasma irradiation</h2>
+                <div class="authors"><span class="author-name">A. Airapetov</span>, <span class="author-name">L. Begrambekov</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">Ya. Sadovsky</span>, <span class="author-name">P. Shigin</span></div>
+                <div class="paper-meta">
+                    <span>MEPhI Scientific Session 2009</span>
+                    <span>📍 Moscow, Russia</span>
+                    <span>27-29 January 2009</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2009" style="--badge-hue: 27">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">MEPhI session</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2009</span>
+                </div>
+                <h2 class="paper-title">Patterns of oxygen removal from graphite and carbon fiber composite under deuterium plasma irradiation</h2>
+                <div class="authors"><span class="author-name">L. Begrambekov</span>, <span class="author-name">A. Airapetov</span>, <span class="author-name">A. Kaziev</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span></div>
+                <div class="paper-meta">
+                    <span>MEPhI Scientific Session 2009</span>
+                    <span>📍 Moscow, Russia</span>
+                    <span>27-29 January 2009</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2008" style="--badge-hue: 151">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">Kurchatov school</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2008</span>
+                </div>
+                <h2 class="paper-title">Thermal desorption study of hydrogen isotope trapping in the carbon fiber composite CFC N11</h2>
+                <div class="authors"><span class="author-name">A. Airapetov</span>, <span class="author-name">L. Begrambekov</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">P. Shigin</span></div>
+                <div class="paper-meta">
+                    <span>6th Kurchatov Youth Scientific School</span>
+                    <span>📍 Moscow, Russia</span>
+                    <span>17-19 November 2008</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2008" style="--badge-hue: 98">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">IHISM</span>
+
+                    </div>
+                    <span class="paper-year">2008</span>
+                </div>
+                <h2 class="paper-title">Investigation of hydrogen isotope trapping and retention in Tore Supra tiles</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">A. Ajrapetov</span>, <span class="author-name">L. Begrambekov</span>, <span class="author-name">P. Shigin</span></div>
+                <div class="paper-meta">
+                    <span>International Conference “Interaction of Hydrogen Isotopes with Structural Materials” (IHISM 2008)</span>
+                    <span>📍 Nizhnij Novgorod, Russia</span>
+                    <span>4-8 July 2008</span>
+
+                    <span>🎤 устный доклад</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="domestic" data-years="2008" style="--badge-hue: 27">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">MEPhI session</span>
+
+                        <span class="paper-role-pill">Национальная</span>
+
+                    </div>
+                    <span class="paper-year">2008</span>
+                </div>
+                <h2 class="paper-title">Hydrogen isotope trapping in Tore Supra tokamak tiles</h2>
+                <div class="authors"><span class="author-name">A. Airapetov</span>, <span class="author-name">L. Begrambekov</span>, <span class="author-name">S. Vergasov</span>, <span class="author-name">A. Zakharov</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">Ya. Sadovsky</span>, <span class="author-name">P. Shigin</span></div>
+                <div class="paper-meta">
+                    <span>MEPhI Scientific Session 2008</span>
+                    <span>📍 Moscow, Russia</span>
+                    <span>24-25 January 2008</span>
+
+                </div>
+            </article>
+
+
+        </div>
+            </div>
+            <nav class="year-bar" aria-label="Перейти к году" data-year-bar></nav>
+        </div>
+
+</main>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/ru/index.html">Арсений Кузьмин</a>, физик-экспериментатор</p>
+    <p class="site-footer-links">
+        <button class="site-footer-icon" type="button" data-copy-text="arseniy.a.kuzmin" data-copy-domain="gmail.com" data-copy-note="site-footer-note" aria-label="Скопировать адрес электронной почты" title="Скопировать адрес электронной почты"><img src="img/email.svg" alt="" width="30" height="30" loading="lazy"></button>
+        <a class="site-footer-icon" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="img/github.svg" alt="" width="30" height="30" loading="lazy"></a>
+        <a class="site-footer-icon" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img class="site-footer-scholar" src="img/google-scholar.svg" alt="" width="32" height="32" loading="lazy"></a>
+    </p>
+    <p class="site-footer-note" id="site-footer-note" aria-live="polite"></p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
+
+            function markCopied() {
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (note) note.textContent = text;
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(note || button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+    <script>
+// The rail of the list pages: its sheet on narrow screens, the count and Clear.
+// Each page tells it what is shown with PageRail.status(shown, total, active).
+var PageRail = (function () {
+    var root = document.documentElement;
+    var rail = document.getElementById('page-rail');
+    var pill = document.getElementById('railPill');
+    var scrim = document.getElementById('railScrim');
+    var pillText = pill.querySelector('[data-pill-text]');
+    var count = rail.querySelector('[data-rail-count]');
+    var clear = rail.querySelector('[data-rail-clear]');
+    var empty = document.querySelector('[data-rail-empty]');
+    // The page writes its counts out in its own language: "{shown} of 16 projects", "16 projects".
+    var ofText = rail.getAttribute('data-of');
+    var ofShort = rail.getAttribute('data-of-short');
+    var allText = rail.getAttribute('data-all');
+    var rest = rail.getAttribute('data-rest');
+    var restText = pillText.textContent;
+    var label = restText;
+    var open = false;
+
+    function paint() {
+        pillText.textContent = open ? (window.UI_TEXT && window.UI_TEXT.done) || 'Done' : label;
+        pill.setAttribute('aria-expanded', open ? 'true' : 'false');
+        root.classList.toggle('rail-open', open);
+    }
+
+    function setOpen(next) {
+        open = next;
+        paint();
+    }
+
+    pill.addEventListener('click', function () {
+        setOpen(!open);
+    });
+    scrim.addEventListener('click', function () {
+        setOpen(false);
+    });
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && open) {
+            setOpen(false);
+            pill.focus();
+        }
+    });
+    // The main menu and the sheet are never open together.
+    document.querySelector('.nav-toggle').addEventListener('click', function () {
+        setOpen(false);
+    });
+    rail.addEventListener('click', function (event) {
+        if (event.target.closest('a')) setOpen(false);
+    });
+    rail.querySelectorAll('input[type="search"]').forEach(function (input) {
+        input.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter') {
+                input.blur();
+                setOpen(false);
+            }
+        });
+    });
+    paint();
+
+    return {
+        // What is on the page now; `active` is true while a filter narrows it.
+        status: function (shown, total, active) {
+            count.textContent = active ? ofText.replace('{shown}', shown) : rest || allText;
+            count.classList.toggle('is-rest', !active && Boolean(rest));
+            clear.classList.toggle('is-idle', !active);
+            if (empty) empty.hidden = shown > 0;
+            label = active ? ofShort.replace('{shown}', shown) : restText;
+            paint();
+        },
+        close: function () {
+            setOpen(false);
+        },
+        markSet: function (set) {
+            rail.querySelectorAll('[data-set]').forEach(function (link) {
+                if (link.getAttribute('data-set') === set) link.setAttribute('aria-current', 'true');
+                else link.removeAttribute('aria-current');
+            });
+        },
+        onClear: function (reset) {
+            clear.addEventListener('click', reset);
+        },
+        // A changed list starts at its top, not at the old scroll depth.
+        toTop: function () {
+            if (window.scrollY > 0) window.scrollTo(0, 0);
+        }
+    };
+})();
+// The year bar: a map of the cards on the page, beside them on wide screens and
+// in the sheet below 1120px. It never moves or folds; scrolling only lights the
+// years on screen. A card says its years in data-years: "2018" or "2019 2026".
+// Call YearBar.draw() whenever other cards are shown.
+var YearBar = (function () {
+    var bars = document.querySelectorAll('[data-year-bar]');
+    var header = document.querySelector('.site-header');
+    var cards = [];
+    var waiting = false;
+    var markTimer;
+
+    function unmark() {
+        clearTimeout(markTimer);
+        cards.forEach(function (card) {
+            card.element.classList.remove('is-year-target');
+        });
+    }
+
+    // The first card of a section brings the section's heading with it.
+    function landing(element) {
+        var section = element.closest('[data-year-section]');
+        if (!section) return element;
+        var first = cards.filter(function (card) { return section.contains(card.element); })[0].element;
+        return first.offsetTop === element.offsetTop ? section : element;
+    }
+
+    function goTo(year) {
+        var ofYear = cards.filter(function (card) { return card.from <= year && year <= card.to; });
+        var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        unmark();
+        ofYear.forEach(function (card) {
+            card.element.classList.add('is-year-target');
+        });
+        markTimer = setTimeout(unmark, 3500);
+        landing(ofYear[0].element).scrollIntoView({ block: 'start', behavior: still ? 'auto' : 'smooth' });
+    }
+
+    function light() {
+        var top = header.getBoundingClientRect().bottom;
+        waiting = false;
+        var seen = cards.filter(function (card) {
+            var box = card.element.getBoundingClientRect();
+            return box.bottom - 60 > top && box.top + 60 < window.innerHeight;
+        });
+        bars.forEach(function (bar) {
+            bar.querySelectorAll('button').forEach(function (button) {
+                var year = Number(button.textContent);
+                button.toggleAttribute('data-on-screen', seen.some(function (card) {
+                    return card.from <= year && year <= card.to;
+                }));
+            });
+        });
+    }
+
+    function lightSoon() {
+        if (waiting) return;
+        waiting = true;
+        requestAnimationFrame(light);
+    }
+
+    bars.forEach(function (bar) {
+        bar.addEventListener('click', function (event) {
+            var button = event.target.closest('button');
+            if (!button) return;
+            PageRail.close();
+            goTo(Number(button.textContent));
+        });
+    });
+    window.addEventListener('scroll', lightSoon, { passive: true });
+    window.addEventListener('resize', lightSoon);
+
+    return {
+        draw: function () {
+            var years = [];
+            unmark();
+            cards = [];
+            document.querySelectorAll('.rail-main [data-years]').forEach(function (element) {
+                if (!element.getClientRects().length) return;
+                var span = element.getAttribute('data-years').split(' ').map(Number);
+                var card = { element: element, from: span[0], to: span[span.length - 1] };
+                cards.push(card);
+                for (var year = card.from; year <= card.to; year++) {
+                    if (years.indexOf(year) === -1) years.push(year);
+                }
+            });
+            years.sort(function (a, b) { return b - a; });
+            bars.forEach(function (bar) {
+                bar.textContent = '';
+                bar.style.setProperty('--years', years.length);
+                bar.closest('nav').classList.toggle('is-idle', years.length < 2);
+                years.forEach(function (year) {
+                    var button = document.createElement('button');
+                    button.type = 'button';
+                    button.textContent = year;
+                    bar.appendChild(button);
+                });
+            });
+            light();
+        }
+    };
+})();
+// Find and the sets on the Conferences page: the cards are in the page, newest
+// first. A search looks through all of them, whichever set it starts from.
+(function () {
+    var input = document.getElementById('conferenceFilter');
+    var cards = Array.prototype.map.call(document.querySelectorAll('.conference-card'), function (element) {
+        return {
+            element: element,
+            scope: element.getAttribute('data-scope'),
+            words: element.textContent.replace(/\s+/g, ' ').toLowerCase()
+        };
+    });
+    var currentSet;
+
+    function setInAddress() {
+        var view = new URLSearchParams(window.location.search).get('view');
+        return ['international', 'domestic', 'students'].indexOf(view) > -1 ? view : 'all';
+    }
+
+    // "All" is everything but the students' presentations.
+    function inSet(card, set) {
+        return set === 'all' ? card.scope !== 'students' : card.scope === set;
+    }
+
+    function refresh() {
+        var text = input.value.trim().toLowerCase();
+        var shown = cards.filter(function (card) {
+            card.element.hidden = text ? card.words.indexOf(text) === -1 : !inSet(card, currentSet);
+            return !card.element.hidden;
+        }).length;
+        PageRail.markSet(text ? '' : currentSet);
+        PageRail.status(shown, cards.length, text !== '');
+        YearBar.draw();
+    }
+
+    // Choosing a set ends a search.
+    function showSet(set) {
+        currentSet = set;
+        input.value = '';
+        refresh();
+    }
+
+    input.addEventListener('input', function () {
+        refresh();
+        PageRail.toTop();
+    });
+    PageRail.onClear(function () {
+        showSet(currentSet);
+        PageRail.toTop();
+    });
+    document.addEventListener('click', function (event) {
+        var link = event.target.closest('a[data-set]');
+        if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        var set = link.getAttribute('data-set');
+        event.preventDefault();
+        if (setInAddress() !== set) {
+            window.history.pushState(null, '', window.location.pathname + (set === 'all' ? '' : '?view=' + set));
+        }
+        showSet(set);
+        PageRail.toTop();
+    });
+    window.addEventListener('popstate', function () {
+        showSet(setInAddress());
+    });
+    showSet(setInAddress());
+})();
+    </script>
+
+</body>
+
+</html>

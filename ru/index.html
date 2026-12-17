@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "\u0417\u0430\u043a\u0440\u044b\u0442\u044c", "copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e: {text}", "done": "\u0413\u043e\u0442\u043e\u0432\u043e", "lightbox_label": "\u0423\u0432\u0435\u043b\u0438\u0447\u0435\u043d\u043d\u043e\u0435 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435", "lightbox_next": "\u0421\u043b\u0435\u0434\u0443\u044e\u0449\u0435\u0435 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435", "lightbox_prev": "\u041f\u0440\u0435\u0434\u044b\u0434\u0443\u0449\u0435\u0435 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435", "pause": "\u041f\u0430\u0443\u0437\u0430", "play": "\u0412\u043e\u0441\u043f\u0440\u043e\u0438\u0437\u0432\u0435\u0441\u0442\u0438", "pubs_corresponding": "\u0410\u0432\u0442\u043e\u0440 \u0434\u043b\u044f \u043f\u0435\u0440\u0435\u043f\u0438\u0441\u043a\u0438", "pubs_corrigendum": "\u0438\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435", "pubs_enlarged_figure": "\u0423\u0432\u0435\u043b\u0438\u0447\u0435\u043d\u043d\u044b\u0439 \u0440\u0438\u0441\u0443\u043d\u043e\u043a", "pubs_open_doi": "\u043e\u0442\u043a\u0440\u044b\u0442\u044c DOI", "pubs_patent": "\u043f\u0430\u0442\u0435\u043d\u0442", "pubs_read_online": "\u0447\u0438\u0442\u0430\u0442\u044c \u043e\u043d\u043b\u0430\u0439\u043d", "theme_dark": "\u0422\u0451\u043c\u043d\u0430\u044f \u0442\u0435\u043c\u0430", "theme_light": "\u0421\u0432\u0435\u0442\u043b\u0430\u044f \u0442\u0435\u043c\u0430"};</script>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>Арсений Кузьмин: физик-экспериментатор, Киотский университет</title>
+    <link rel="canonical" href="https://arseniykuzmin.github.io/ru/">
+    <link rel="alternate" href="https://queezz.github.io/ru/">
+
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/">
+
+    
+    <meta name="description" content="Я изучаю, как холодная и горячая плазма взаимодействует со стенкой. Физик-экспериментатор в Киотском университете (Япония).">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Арсений Кузьмин">
+    <meta property="og:locale" content="ru_RU">
+
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:title" content="Арсений Кузьмин">
+    <meta property="og:description" content="Я изучаю, как холодная и горячая плазма взаимодействует со стенкой. Физик-экспериментатор в Киотском университете (Япония).">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/about.jpg?v=1797520572">
+    <meta property="og:image:width" content="630">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Портрет: Арсений Кузьмин">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797520572">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <link rel="stylesheet" href="styles/home.css?v=1797520572">
+    <meta name="keywords" content="physics, fusion, plasma, hydrogen, spectroscopy, instruments">
+    <meta name="viewport" content="width=device-width">
+
+</head>
+
+<body>
+<a class="skip-link" href="ru/#content">Перейти к содержанию</a>
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/ru/index.html">Арсений Кузьмин</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top hidden>
+            
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Меню">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="Основная навигация">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/ru/projects.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Проекты</a></li>
+                <li><a href="/ru/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Публикации</a></li>
+                <li><a href="/ru/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Конференции</a></li>
+                <li><a href="/ru/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>Резюме</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="Язык"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9s1.2-6.5 3.6-9z"/></svg><span class="visually-hidden">Язык: </span><span class="lang-current-short" aria-hidden="true">RU</span><span class="lang-current-name">Русский</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/" hreflang="en" lang="en">English</a></li>
+
+                            <li><a href="/ru/" hreflang="ru" lang="ru" aria-current="page">Русский</a></li>
+
+                            <li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li>
+
+                        </ul>
+                    </details>
+                </li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Переключить тему"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
+    if (toggleButton) {
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+    setupLanguageMenu();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797520572"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Наверх" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">Наверх</span>
+    </button>
+
+
+<div class="main-content" id="content" tabindex="-1">
+    
+        <main class="home">
+        <section class="home-hero" aria-labelledby="home-title">
+            <div class="home-words">
+                <p class="home-kicker"><span class="home-name"><b>Арсений Кузьмин</b>, </span>физик-экспериментатор в Киотском университете (Япония)</p>
+                <h1 id="home-title">Я изучаю, как холодная и горячая плазма взаимодействует со стенкой.</h1>
+                <p class="home-lead">Термоядерный синтез — источник энергии Солнца. Чтобы использовать его на Земле, нужно понять стенку, которая окружает плазму: она впитывает водородное топливо, а выбитые из неё атомы охлаждают плазму. Я измеряю и то и другое, часто приборами, которые строю сам.</p>
+                <p class="home-actions">
+                    <a class="home-button is-main" href="ru/#work">Смотреть работы</a>
+                    <a class="home-button" href="/ru/cv.html">Резюме</a>
+                    <a class="home-button has-icon" href="https://github.com/queezz" title="GitHub" target="_blank" rel="noopener noreferrer"><img src="img/github.svg" alt="" width="24" height="24"><span>GitHub</span></a>
+                    <a class="home-button has-icon" title="Google Scholar" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"><img src="img/google-scholar.svg" alt="" width="24" height="24"><span>Google Scholar</span></a>
+                </p>
+            </div>
+            <img class="home-photo" src="generated/about/kaa-480.webp?v=1797520572" alt="Арсений Кузьмин" width="480" height="594" decoding="async" fetchpriority="high">
+        </section>
+
+        <section class="home-section" id="work" aria-labelledby="work-title">
+            <h2 id="work-title">Чем я занимаюсь <a class="home-more" href="/ru/projects.html">Все проекты: 16</a></h2>
+            <a class="home-card home-feature" href="/ru/projects/pihti-setup/">
+                <span class="home-feature-pictures">
+                    <img class="home-feature-photo" src="generated/landing/feature.webp?v=1797520572" alt="Стальное сердце PIHTI на лабораторном столе, с красными и зелёными каркасами, напечатанными на 3D-принтере." width="1120" height="840" decoding="async">
+                    <span class="home-card-picture">
+
+<img class="theme-light" src="generated/project-cards/pihti-setup.webp?v=1797520572" alt="CAD-модель установки PIHTI и крупным планом её сердцевина: водород из плазмы проходит сквозь горячую металлическую мембрану в вакуум, где его считает масс-спектрометр." width="960" height="600" loading="lazy" decoding="async"><img class="theme-dark" src="generated/project-cards/pihti-setup-dark.webp?v=1797520572" alt="CAD-модель установки PIHTI и крупным планом её сердцевина: водород из плазмы проходит сквозь горячую металлическую мембрану в вакуум, где его считает масс-спектрометр." width="960" height="600" loading="lazy" decoding="async">
+
+</span>
+                </span>
+                <span class="home-card-words">
+                    <strong>PIHTI — установка, которая растёт со мной с 2019 года</strong>
+                    <span>Тонкая горячая металлическая мембрана обращена к водородной плазме, а масс-спектрометр считает водород, прошедший сквозь неё. Теперь та же установка выращивает тонкие плёнки и анализирует их лазерами — и всё это без нарушения вакуума.</span>
+                </span>
+            </a>
+            <div class="home-cards">
+
+
+                <a class="home-card" href="/ru/projects/plasma-device-control-unit/">
+                    <span class="home-card-picture">
+
+<img class="theme-light" src="generated/project-cards/plasma-device-control-unit.webp?v=1797520572" alt="Блок управления — самодельный корпус с сенсорным экраном. Он считывает давление, температуру и ток плазмы и управляет расходом газа и плазмой." width="960" height="600" loading="lazy" decoding="async"><img class="theme-dark" src="generated/project-cards/plasma-device-control-unit-dark.webp?v=1797520572" alt="Блок управления — самодельный корпус с сенсорным экраном. Он считывает давление, температуру и ток плазмы и управляет расходом газа и плазмой." width="960" height="600" loading="lazy" decoding="async">
+
+</span>
+                    <span class="home-card-words">
+                        <strong>Приборы</strong>
+                        <span>Вакуумные системы, зонды, электроника и управляющие программы — от первого чертежа до работающей установки. Этот блок управляет установкой PIHTI.</span>
+                    </span>
+                </a>
+
+
+
+                <a class="home-card" href="/ru/projects/echelle-spectrometer-gui/">
+                    <span class="home-card-picture">
+
+<img class="theme-light" src="generated/project-cards/echelle-spectrometer-gui.webp?v=1797520572" alt="Кадр камеры с 28 изогнутыми радужными полосами и собранный из него единый спектр от 409 до 801 нм с яркой красной линией водорода." width="960" height="600" loading="lazy" decoding="async"><img class="theme-dark" src="generated/project-cards/echelle-spectrometer-gui-dark.webp?v=1797520572" alt="Кадр камеры с 28 изогнутыми радужными полосами и собранный из него единый спектр от 409 до 801 нм с яркой красной линией водорода." width="960" height="600" loading="lazy" decoding="async">
+
+</span>
+                    <span class="home-card-words">
+                        <strong>Свет</strong>
+                        <span>Свет плазмы говорит о том, из чего она состоит, насколько она горяча и как быстро движется. Я измеряю спектры и пишу открытые программы для их анализа.</span>
+                    </span>
+                </a>
+
+
+
+                <a class="home-card" href="/ru/projects/quest-permeation-experiments/">
+                    <span class="home-card-picture">
+
+<img class="theme-light" src="generated/project-cards/quest-permeation-experiments.webp?v=1797520572" alt="Автор внутри вакуумной камеры QUEST, токамак в разрезе с зондами в стенке и зонд, который считает атомы водорода, проходящие сквозь его мембрану." width="960" height="600" loading="lazy" decoding="async"><img class="theme-dark" src="generated/project-cards/quest-permeation-experiments-dark.webp?v=1797520572" alt="Автор внутри вакуумной камеры QUEST, токамак в разрезе с зондами в стенке и зонд, который считает атомы водорода, проходящие сквозь его мембрану." width="960" height="600" loading="lazy" decoding="async">
+
+</span>
+                    <span class="home-card-words">
+                        <strong>Большие термоядерные установки</strong>
+                        <span>С 2013 по 2017 год мои мембранные зонды работали в стенке токамака QUEST в Университете Кюсю. Они измеряли водород, который доходил до стенки, даже за защитными экранами.</span>
+                    </span>
+                </a>
+
+
+
+                
+                <div class="home-card has-links">
+                    <a class="home-card-picture" href="/ru/projects/x-ray-filter-inspection/" tabindex="-1" aria-hidden="true">
+
+<img class="theme-light" src="generated/project-cards/x-ray-filter-inspection.webp?v=1797520572" alt="Источник гамма-излучения внутри трубы просвечивает кольцевой сварной шов. Вращающийся фильтр пропускает прямые лучи и задерживает рассеянный; дефект шва виден на детекторе как яркое пятно." width="960" height="600" loading="lazy" decoding="async"><img class="theme-dark" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797520572" alt="Источник гамма-излучения внутри трубы просвечивает кольцевой сварной шов. Вращающийся фильтр пропускает прямые лучи и задерживает рассеянный; дефект шва виден на детекторе как яркое пятно." width="960" height="600" loading="lazy" decoding="async">
+
+</a>
+                    <span class="home-card-words">
+                        <strong>Не только термоядерный синтез</strong>
+                        <span>Запатентованный <a href="/ru/projects/x-ray-filter-inspection/">фильтр, выявляющий дефекты сварных швов</a>, <a href="/ru/projects/seawater-desalination-device/">солнечная установка, которая делает морскую воду питьевой</a>, и способ измерить, <a href="/ru/projects/cell-adhesion-study/">насколько прочно прикрепляются живые клетки</a>.</span>
+                    </span>
+                </div>
+
+
+            </div>
+            <p class="home-tools"><img src="img/github.svg" alt="" width="24" height="24"><span>В открытом доступе на GitHub:
+
+                <a href="/ru/projects/echelle-spectrometer-gui/">спектры эшелле</a>,
+
+                <a href="/ru/projects/fulcher-alpha-analizer/">температуры водорода по излучению</a>,
+
+                <a href="/ru/projects/plasma-device-control-unit/">блок управления плазмой</a>,
+
+                <a href="/ru/projects/pihti-setup/">3D CAD-модель PIHTI</a>.
+
+            </span></p>
+        </section>
+
+
+        <section class="home-section" aria-labelledby="newest-title">
+            <h2 id="newest-title">Избранные статьи в картинках <span class="home-mores"><a class="home-more" href="/ru/publications.html">Избранное</a><a class="home-more" href="/ru/publications.html?view=all">Все статьи: 51</a></span></h2>
+            <a class="home-paper" href="/ru/publications.html">
+                <span class="home-card-picture is-wide">
+
+<img class="theme-light" src="generated/paper-highlights/arxiv2026-bno-films.webp?v=1797520572" alt="Рисунок никелевой пластины: одна половина без покрытия, другая покрыта тонкой плёнкой. Газообразный водород проходит через покрытую половину не хуже, чем через чистый никель, но плазма добавляет за плёнкой в 56–75 раз меньше." width="960" height="420" loading="lazy" decoding="async"><img class="theme-dark" src="generated/paper-highlights/arxiv2026-bno-films-dark.webp?v=1797520572" alt="Рисунок никелевой пластины: одна половина без покрытия, другая покрыта тонкой плёнкой. Газообразный водород проходит через покрытую половину не хуже, чем через чистый никель, но плазма добавляет за плёнкой в 56–75 раз меньше." width="960" height="420" loading="lazy" decoding="async">
+
+</span>
+                <span class="home-card-picture is-tall">
+
+<img class="theme-light" src="generated/paper-highlights/arxiv2026-bno-films-tall.webp?v=1797520572" alt="Рисунок никелевой пластины: одна половина без покрытия, другая покрыта тонкой плёнкой. Газообразный водород проходит через покрытую половину не хуже, чем через чистый никель, но плазма добавляет за плёнкой в 56–75 раз меньше." width="720" height="450" loading="lazy" decoding="async"><img class="theme-dark" src="generated/paper-highlights/arxiv2026-bno-films-dark-tall.webp?v=1797520572" alt="Рисунок никелевой пластины: одна половина без покрытия, другая покрыта тонкой плёнкой. Газообразный водород проходит через покрытую половину не хуже, чем через чистый никель, но плазма добавляет за плёнкой в 56–75 раз меньше." width="720" height="450" loading="lazy" decoding="async">
+
+</span>
+                <span class="home-card-words">
+                    <span class="home-paper-venue"><b>Последняя статья:</b> arXiv 2026, измерения на PIHTI</span>
+                    <strong>Plasma-driven hydrogen permeation through pulsed-laser-deposited B-⁠N-⁠O films on nickel</strong>
+                    <span>Плёнка B-N-O микрометровой толщины на никеле по-прежнему пропускает газообразный водород, но уменьшает плазменно-стимулированную составляющую потока в 56–75 раз через 390 с и в 17–22 раза в максимуме. Это объяснили бы перекрывающиеся зёрна: газ проходит между ними, а частицы плазмы попадают на них.</span>
+                </span>
+            </a>
+            <div class="home-thumbs">
+
+                <a class="home-card" href="/ru/publications.html#card-paper-10-1016-j-nme-2018-11-009">
+                    <span class="home-card-picture">
+
+<img class="theme-light" src="generated/paper-highlights/nme2018-lhd-impurity-flow-tall.webp?v=1797520572" alt="Закрученная плазма LHD, разрезанная там, где прямая линия наблюдения спектрометра входит в её периферию. В расчёте углерод течёт от спектрометра в одной ветви дивертора и к нему — в другой, так что остаётся 2,8 км/с; измерение даёт 27 км/с." width="720" height="450" loading="lazy" decoding="async"><img class="theme-dark" src="generated/paper-highlights/nme2018-lhd-impurity-flow-dark-tall.webp?v=1797520572" alt="Закрученная плазма LHD, разрезанная там, где прямая линия наблюдения спектрометра входит в её периферию. В расчёте углерод течёт от спектрометра в одной ветви дивертора и к нему — в другой, так что остаётся 2,8 км/с; измерение даёт 27 км/с." width="720" height="450" loading="lazy" decoding="async">
+
+</span>
+                    <span class="home-card-words"><strong>LHD, 2018</strong></span>
+                </a>
+
+                <a class="home-card" href="/ru/publications.html#card-paper-10-1016-j-jnucmat-2014-12-092">
+                    <span class="home-card-picture">
+
+<img class="theme-light" src="generated/paper-highlights/jnm2015-quest-balance-tall.webp?v=1797520572" alt="Рисунок: пока горит плазма, металлическая стенка удерживает до 80 % напущенного водорода, а остальное откачивает насос. Когда плазма гаснет, водород выходит обратно всплеском." width="720" height="450" loading="lazy" decoding="async"><img class="theme-dark" src="generated/paper-highlights/jnm2015-quest-balance-dark-tall.webp?v=1797520572" alt="Рисунок: пока горит плазма, металлическая стенка удерживает до 80 % напущенного водорода, а остальное откачивает насос. Когда плазма гаснет, водород выходит обратно всплеском." width="720" height="450" loading="lazy" decoding="async">
+
+</span>
+                    <span class="home-card-words"><strong>QUEST, 2015</strong></span>
+                </a>
+
+                <a class="home-card" href="/ru/publications.html#card-paper-10-1016-j-jnucmat-2010-10-054">
+                    <span class="home-card-picture">
+
+<img class="theme-light" src="generated/paper-highlights/jnm2011-glow-discharge-tall.webp?v=1797520572" alt="Рисунок двух конкурирующих процессов: ионы дейтерия снимают слой углеродной стенки, и кислород уходит вместе с ним, а другие ионы вбивают кислород глубже. Ионы 100 эВ загоняют его неглубоко, и снятие 500 нм очищает стенку за 200 минут. Ионы 400 эВ загоняют его глубоко, и чистка снимает 1000 нм за 90 минут." width="720" height="450" loading="lazy" decoding="async"><img class="theme-dark" src="generated/paper-highlights/jnm2011-glow-discharge-dark-tall.webp?v=1797520572" alt="Рисунок двух конкурирующих процессов: ионы дейтерия снимают слой углеродной стенки, и кислород уходит вместе с ним, а другие ионы вбивают кислород глубже. Ионы 100 эВ загоняют его неглубоко, и снятие 500 нм очищает стенку за 200 минут. Ионы 400 эВ загоняют его глубоко, и чистка снимает 1000 нм за 90 минут." width="720" height="450" loading="lazy" decoding="async">
+
+</span>
+                    <span class="home-card-words"><strong>НИЯУ МИФИ · аспирантура, 2011</strong></span>
+                </a>
+
+            </div>
+        </section>
+
+
+        <nav class="home-section home-doors" aria-label="Все работы">
+
+            <a class="home-door" href="/ru/publications.html"><strong>51</strong> <span>публикация</span><small>с 2009 года</small></a>
+
+            <a class="home-door" href="/ru/conferences.html"><strong>39</strong> <span>докладов на конференциях</span><small>из них международных: 22</small></a>
+
+            <a class="home-door" href="/ru/projects.html"><strong>16</strong> <span>проектов</span><small>установки, эксперименты, программы</small></a>
+
+        </nav>
+
+        <section class="home-section" aria-labelledby="path-title">
+            <h2 id="path-title">Где я работал <a class="home-more" href="/ru/cv.html">Полное резюме</a></h2>
+            <ol class="home-path">
+
+                <li><span class="home-path-years">2006–2012</span><strong>НИЯУ МИФИ, аспирантура</strong><span>Москва</span></li>
+
+                <li><span class="home-path-years">2012–2013</span><strong>НИИТФА, отраслевая наука</strong><span>Москва</span></li>
+
+                <li><span class="home-path-years">2013–2017</span><strong>Университет Кюсю, токамак QUEST</strong><span>Касуга</span></li>
+
+                <li><span class="home-path-years">2017–2018</span><strong>NIFS, гелиотрон LHD</strong><span>Токи</span></li>
+
+                <li class="is-now"><span class="home-path-years">2018–н. в.</span><strong>Киотский университет</strong><span>Киото</span></li>
+
+            </ol>
+        </section>
+
+        <section class="home-section home-contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">Контакты</h2>
+            <p>Буду рад вопросам о работе, идеям и предложениям:
+                <span class="email-hint"><button class="email-user-copy" type="button" data-copy-text="arseniy.a.kuzmin" aria-label="Скопировать имя почтового ящика">arseniy.a.kuzmin</button> на gmail</span></p>
+        </section>
+        </main>
+
+</div>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
+
+            function markCopied() {
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (note) note.textContent = text;
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(note || button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+</body>
+
+</html>

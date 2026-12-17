@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "\u9589\u3058\u308b", "copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f\uff1a{text}", "done": "\u5b8c\u4e86", "lightbox_label": "\u62e1\u5927\u753b\u50cf", "lightbox_next": "\u6b21\u306e\u753b\u50cf", "lightbox_prev": "\u524d\u306e\u753b\u50cf", "pause": "\u4e00\u6642\u505c\u6b62", "play": "\u518d\u751f", "pubs_corresponding": "\u8cac\u4efb\u8457\u8005", "pubs_corrigendum": "\u6b63\u8aa4\u8868", "pubs_enlarged_figure": "\u62e1\u5927\u56f3", "pubs_open_doi": "DOI\u3092\u958b\u304f", "pubs_patent": "\u7279\u8a31", "pubs_read_online": "\u30aa\u30f3\u30e9\u30a4\u30f3\u3067\u8aad\u3080", "theme_dark": "\u30c0\u30fc\u30af\u30c6\u30fc\u30de", "theme_light": "\u30e9\u30a4\u30c8\u30c6\u30fc\u30de"};</script>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>プラズマ装置の制御ユニット｜クズミン　アルセニイ</title>
+    <link rel="canonical" href="https://arseniykuzmin.github.io/ja/projects/plasma-device-control-unit/">
+    <link rel="alternate" href="https://queezz.github.io/ja/projects/plasma-device-control-unit/">
+
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/projects/plasma-device-control-unit/">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/projects/plasma-device-control-unit/">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/projects/plasma-device-control-unit/">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/projects/plasma-device-control-unit/">
+
+    
+    <meta name="description" content="プラズマ実験用のRaspberry Pi制御・データ収集ユニット。現在はネットワークでつながるESP32計測ボックス群へと発展中。">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="クズミン　アルセニイ">
+    <meta property="og:locale" content="ja_JP">
+
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:title" content="プラズマ装置の制御ユニット">
+    <meta property="og:description" content="プラズマ実験用のRaspberry Pi制御・データ収集ユニット。現在はネットワークでつながるESP32計測ボックス群へと発展中。">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-plasma-device-control-unit.jpg?v=1797520572">
+    <meta property="og:image:width" content="1008">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="制御ユニット。タッチスクリーン付きの自作ボックスで、圧力、温度、プラズマ電流を読み取り、ガス流量とプラズマを制御する。">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797520572">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles/project.css?v=1797520572" />
+
+</head>
+
+<body>
+<a class="skip-link" href="ja/projects/plasma-device-control-unit/#content">本文へ移動</a>
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/ja/index.html">クズミン　アルセニイ</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top hidden>
+            プロジェクト
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="メニュー">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="メインナビゲーション">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/ja/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>プロジェクト</a></li>
+                <li><a href="/ja/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>論文</a></li>
+                <li><a href="/ja/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>学会発表</a></li>
+                <li><a href="/ja/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>経歴</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="言語"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9s1.2-6.5 3.6-9z"/></svg><span class="visually-hidden">言語: </span><span class="lang-current-short" aria-hidden="true">日本語</span><span class="lang-current-name">日本語</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/projects/plasma-device-control-unit/" hreflang="en" lang="en">English</a></li>
+
+                            <li><a href="/ru/projects/plasma-device-control-unit/" hreflang="ru" lang="ru">Русский</a></li>
+
+                            <li><a href="/ja/projects/plasma-device-control-unit/" hreflang="ja" lang="ja" aria-current="page">日本語</a></li>
+
+                        </ul>
+                    </details>
+                </li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="テーマの切り替え"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
+    if (toggleButton) {
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+    setupLanguageMenu();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797520572"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="ページの先頭へ" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">ページの先頭へ</span>
+    </button>
+
+
+<div class="main-content" id="content" tabindex="-1">
+    
+    <section class="project-detail-page">
+        <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">詳細</button>
+        <div class="project-shell">
+            <aside class="project-rail project-rail--left">
+                <a class="rail-back" href="/ja/projects.html#plasma-device-control-unit">← すべてのプロジェクト</a>
+                <nav aria-label="プロジェクト">
+                    <ul class="rail-project-list">
+
+                        <li><a href="/ja/projects/boron-powder-plasma-sputtering/">ホウ素粉末のプラズマスパッタリング</a></li>
+
+                        <li><a href="/ja/projects/fulcher-alpha-analizer/">Fulcher-α発光解析ツール</a></li>
+
+                        <li><a href="/ja/projects/pihti-setup/">PIHTI実験装置</a></li>
+
+                        <li><a href="/ja/projects/plasma-device-control-unit/" class="is-active" aria-current="page">プラズマ装置の制御ユニット</a></li>
+
+                        <li><a href="/ja/projects/hydrogen-molecule-spectroscopy/">水素分子分光</a></li>
+
+                        <li><a href="/ja/projects/cell-adhesion-study/">細胞接着力の測定</a></li>
+
+                        <li><a href="/ja/projects/echelle-spectrometer-gui/">エシェル分光器の画像処理</a></li>
+
+                        <li><a href="/ja/projects/carbon-impurity-flow-lhd/">LHDにおける炭素不純物の流れ</a></li>
+
+                        <li><a href="/ja/projects/quest-permeation-experiments/">QUESTにおける水素透過実験</a></li>
+
+                        <li><a href="/ja/projects/x-ray-filter-inspection/">非破壊検査用X線フィルタ</a></li>
+
+                        <li><a href="/ja/projects/deposition-device/">W–C膜の成膜装置</a></li>
+
+                        <li><a href="/ja/projects/wc-film-growth-model/">タングステン–炭素膜の成長モデル</a></li>
+
+                        <li><a href="/ja/projects/oxygen-effect-hydrogen-retention/">黒鉛の水素保持に及ぼす酸素の影響</a></li>
+
+                        <li><a href="/ja/projects/seawater-desalination-device/">海水淡水化装置</a></li>
+
+                        <li><a href="/ja/projects/oxygen-removal-graphite-wall/">黒鉛壁からの酸素除去</a></li>
+
+                        <li><a href="/ja/projects/hydrogen-retention-tore-supra/">Tore Supraのタイルにおける水素保持</a></li>
+
+                    </ul>
+                </nav>
+            </aside>
+
+            <main class="project-main">
+                <div class="project-mobile-actions">
+                    <a href="/ja/projects.html#plasma-device-control-unit" class="back-link back-link--mobile">← プロジェクト</a>
+                </div>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">装置制御</p><h1 class="project-title">プラズマ装置の制御ユニット</h1><p class="project-subtitle">プラズマ実験用のRaspberry Pi制御・データ収集ユニット。現在はネットワークでつながるESP32計測ボックス群へと発展中。</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="制御ユニット。タッチスクリーン付きの自作ボックスで、圧力、温度、プラズマ電流を読み取り、ガス流量とプラズマを制御する。" class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/plasma-device-control-unit.webp?v=1797520572" width="960"/><img alt="制御ユニット。タッチスクリーン付きの自作ボックスで、圧力、温度、プラズマ電流を読み取り、ガス流量とプラズマを制御する。" class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/plasma-device-control-unit-dark.webp?v=1797520572" width="960"/><figcaption>制御ユニットは圧力、温度、プラズマ電流を読み取り、ガス流量とプラズマを制御します。箱はCADモデル、画面の曲線は描いたもの、プラズマは2024年の写真です。
+</figcaption></figure><article class="project-body"><p>私のプラズマ照射・水素輸送実験（PIHTI）のための、オープンソースの制御・データ収集ユニットです。Raspberry Pi上でPython/PyQtのインターフェースで動き、真空とプラズマのパラメータを記録し、ガス流量を制御し、プラズマ電流をフィードバック制御します。それでいて安価で、手を入れやすく、ドキュメントもすべて揃っています。</p></article></section><section class="project-more"><h2 id="できること">できること</h2>
+<ul>
+<li>プラズマ運転を最初から最後まで取り仕切ります。長時間の定常運転の間、搭載したADCボードで容器の圧力とプラズマ電流・プローブ電流を記録します。</li>
+<li>プロセスガス（H₂とO₂）のマスフローコントローラを制御します。2026年4月からは、ガルバニック絶縁したDACを通してプラズマ電流のPID制御も行っています。</li>
+<li>同期信号を出力し、前面パネルのLEDを点灯させて、QMSなどの外部機器と時刻を合わせます。</li>
+<li>必要なときは、プラズマ電源の電圧と電流をLAN経由で記録します。</li>
+<li>ブラウザからも見られます。閲覧専用のWebページがあり、研究室ネットワーク上なら誰でも、装置に触れずに状態を確認できます。</li>
+<li>Raspberry Piに自作のPiHatとADCブレークアウト基板、ホール電流センサ、きちんとした電源を組み合わせ、接地とEMI対策も考えて作っています。</li>
+<li>ソフトウェアはPythonで、オープンソースでドキュメント付きです。装置につないでいなくても、同じプログラムをダミーのハードウェアでWindowsやmacOS上で起動できるので、開発や教育に使えます。</li>
+</ul>
+<h2 id="スパゲッティ配線から計測器へ">スパゲッティ配線から計測器へ</h2>
+<p>このユニットは2019年から改良を重ねてきました。始まりは、プラスチックの食品容器に入れたむき出しのRaspberry PiとHATで、実験装置に直接配線していました。やがてこの試作機は、きちんとしたケースに収まります。CADで設計してから組み立てたアルミ押出材の筐体で、基板、ブレッドボード、フィードスルーを本物の前面パネルの裏に配置しました。現在の世代では、きちんとしたMeanWell製の電源と自作のブレークアウト基板を加え、接地と信号の引き回しにも本気で気を配っています。「実験台では動く」ものと、信頼できる計測器との違いはそこにあります。</p>
+<h2 id="その続きネットワークでつながる小さなボックス">その続き：ネットワークでつながる小さなボックス</h2>
+<p>計画は、ひとつの箱を<strong>小さく、単体で完結したモジュール</strong>に置き換えることでした。3Dプリントのケースに入ったESP32が、それぞれネットワーク越しに通信します。距離はネットワークに任せ、高速でノイズの多いSPI/I²Cバスは各モジュールの中にとどめます。そうすれば、センサのアナログフロントエンドが研究室を横切る必要はありません。</p>
+<p>この計画は、いまでは実験台の上のハードウェアになっています。</p>
+<ul>
+<li><strong>TCロガー（2025年–）</strong>。最初のボックスです。MAX31855熱電対アンプ、リアルタイムクロック、SDカード、小さなOLEDを備えたESP32です。本体のSDカードに記録し、Wi-Fiで専用のWebページを配信し、スマートフォンから読めます。</li>
+<li><strong>一つのファームウェアで、さまざまなボックス</strong>。同じコードベースから、いまでは熱電対ロガー、気象ボックス（温度と湿度）、ホール効果トランスデューサを24ビットADCで読む電流ボックスを作れます。Wi-Fi、記録、Webページの修正は、すべてのボックスに一度に反映されます。</li>
+<li><strong>LabKeeper（2026年）</strong>。ネットワーク上のボックスを見つけてブラウザにリアルタイムで表示し、名前を付けた測定をボックスごとに1つのCSVに記録する、小さなPythonのWebサーバーです。ボックスはLabKeeperに依存しません。どのボックスも測定を続けてそれぞれのSDカードに書き込み、それが元の記録として残ります。</li>
+<li><strong>基板</strong>。Pythonのソースから生成するKiCadの自作基板です。電流ボックス用のヘッド（初版は2026年12月に製作し、測定できています）、ディスプレイ・ボタン・状態表示LEDを1本のケーブルにまとめた前面パネル、そして時計とSDカードを基板自体に載せた第2世代のロガー用マザーボードがあります。</li>
+</ul>
+<p>これは、National Instruments/LabVIEW流のやり方とはあえて違う道を選ぶ賭けです。より柔軟で、ずっと安く、そして正直に言えば、より魅力的です。プラズマはいまもRaspberry Piのユニットが動かしています。ボックスはそのまわりに、計測器ひとつずつ増えていきます。</p></section><h2 class="project-section-title" id="ギャラリー">ギャラリー</h2><div class="gallery"><figure><button aria-label="拡大：アルミフレームのユニットのCAD配置図。HATを重ねたRaspberry Pi、DACボード、そしてフィードスルー、熱電対ポート、電源インレットを並べた前面パネル。" class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-render.jpg" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-render.jpg.webp?v=1797520572" width="1600"/></button><figcaption>アルミフレームのユニットのCAD配置図。HATを重ねたRaspberry Pi、DACボード、そしてフィードスルー、熱電対ポート、電源インレットを並べた前面パネル。
+</figcaption></figure><figure><button aria-label="拡大：2019年：食品容器に入れたむき出しのRaspberry PiとHAT。プラズマ実験台に直接配線しています。" class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-spaghetti.jpg" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-spaghetti.jpg.webp?v=1797520572" width="1600"/></button><figcaption>2019年：食品容器に入れたむき出しのRaspberry PiとHAT。プラズマ実験台に直接配線しています。
+</figcaption></figure><figure><button aria-label="拡大：2020年：ブレッドボードの試作機と、そのCADレンダリング、最初のアルミ押出材の筐体。" class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-prototype.jpg" decoding="async" height="1088" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-prototype.jpg.webp?v=1797520572" width="1450"/></button><figcaption>2020年：ブレッドボードの試作機と、そのCADレンダリング、最初のアルミ押出材の筐体。
+</figcaption></figure><figure><button aria-label="拡大：2025年9月：BNCパネルの裏のaklab ADCブレークアウト基板（rev 1）。1本のリボンケーブルでアナログ入力を1枚の基板に集め、そこにコネクタ、フェライトとコンデンサのフィルタ、TVS保護をまとめました。パネルに取り付けたコネクタへ伸びていた配線の林は、これで不要になりました。" class="thumb" type="button"><img alt="" decoding="async" height="1300" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-pcb.jpg" width="975"/></button><figcaption>2025年9月：BNCパネルの裏のaklab ADCブレークアウト基板（rev 1）。1本のリボンケーブルでアナログ入力を1枚の基板に集め、そこにコネクタ、フェライトとコンデンサのフィルタ、TVS保護をまとめました。パネルに取り付けたコネクタへ伸びていた配線の林は、これで不要になりました。
+</figcaption></figure><figure><button aria-label="拡大：2026年：プラグまわりの整理。傷だらけで手書きラベルのパネル（下）が、キー付きコネクタ、ラベル付きのBNC、LAN用のRJ45を備えたパネル（上）に替わります。" class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-panel-2026.jpg" decoding="async" height="1400" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-panel-2026.jpg.webp?v=1797520572" width="1050"/></button><figcaption>2026年：プラグまわりの整理。傷だらけで手書きラベルのパネル（下）が、キー付きコネクタ、ラベル付きのBNC、LAN用のRJ45を備えたパネル（上）に替わります。
+</figcaption></figure><figure><button aria-label="拡大：3Dプリントで作った兄弟モジュール、プローブヒーター用ボックス。小さく、単体で完結し、差し込んで使えます。設計はこの方向に向かっています。" class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-heater.jpg" decoding="async" height="1400" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-heater.jpg.webp?v=1797520572" width="1050"/></button><figcaption>3Dプリントで作った兄弟モジュール、プローブヒーター用ボックス。小さく、単体で完結し、差し込んで使えます。設計はこの方向に向かっています。
+</figcaption></figure><figure><button aria-label="拡大：新しい方向性の実物。ネットワークにつながるESP32の熱電対ロガーで、3Dプリント製、OLED表示付き、Wi-Fi経由でスマートフォンから見られます。" class="thumb" type="button"><img alt="" decoding="async" height="1300" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-tclogger.jpg" width="975"/></button><figcaption>新しい方向性の実物。ネットワークにつながるESP32の熱電対ロガーで、3Dプリント製、OLED表示付き、Wi-Fi経由でスマートフォンから見られます。
+</figcaption></figure><figure><button aria-label="拡大：2026年12月：3Dプリントの台に載せた、電流ボックスのホールセンサヘッド（上）とESP32ロガーのブレークアウト基板。どちらもaklabの自作基板です。" class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-hall-head-breakout.jpg" decoding="async" height="1600" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-hall-head-breakout.jpg.webp?v=1797520572" width="1200"/></button><figcaption>2026年12月：3Dプリントの台に載せた、電流ボックスのホールセンサヘッド（上）とESP32ロガーのブレークアウト基板。どちらもaklabの自作基板です。
+</figcaption></figure><figure><button aria-label="拡大：ホールセンサヘッドの初版。LEM HO 6-Pトランスデューサの開口部に測定する電線を通し、24ビットのADS1220 ADCで読み取ります。" class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-hall-head.jpg" decoding="async" height="1600" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-hall-head.jpg.webp?v=1797520572" width="1200"/></button><figcaption>ホールセンサヘッドの初版。LEM HO 6-Pトランスデューサの開口部に測定する電線を通し、24ビットのADS1220 ADCで読み取ります。
+</figcaption></figure><figure><button aria-label="拡大：組み立てた電流ボックス。OLEDに測定値が出ています。ほかのボックスと同じく、それぞれのSDカードに記録し、専用のWi-Fiページを配信します。" class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-current-box.jpg" decoding="async" height="1600" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-current-box.jpg.webp?v=1797520572" width="1200"/></button><figcaption>組み立てた電流ボックス。OLEDに測定値が出ています。ほかのボックスと同じく、それぞれのSDカードに記録し、専用のWi-Fiページを配信します。</figcaption></figure></div></div>
+
+                
+                <section class="project-end" aria-labelledby="project-end-title">
+                    <h2 class="project-section-title" id="project-end-title">論文とリンク</h2>
+                    <ul>
+
+
+
+                        <li><a href="https://github.com/queezz/ControlUnit" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a></li>
+
+                        <li><a href="https://queezz.github.io/ControlUnit/" target="_blank" rel="noopener noreferrer">ドキュメント &#8599;</a></li>
+
+                    </ul>
+                </section>
+
+                <nav class="project-next" aria-label="ほかのプロジェクト">
+                    <a class="project-next-card" href="/ja/projects/hydrogen-molecule-spectroscopy/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/hydrogen-molecule-spectroscopy.webp?v=1797520572" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/hydrogen-molecule-spectroscopy-dark.webp?v=1797520572" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>次のプロジェクト</small>
+                            <strong>水素分子分光</strong>
+                            <span>Fulcher-αスペクトルから求めた、LHDダイバータにおけるH₂とD₂の回転振動準位の占有密度（2温度分布）。</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="/ja/projects.html#plasma-device-control-unit">全16件のプロジェクト</a>
+                </nav>
+            </main>
+
+            <aside class="project-rail project-rail--right">
+                <div class="rail-card">
+                    <p class="rail-card-label">分類</p>
+                    <p class="rail-card-value">装置制御</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">詳細</p>
+
+                    <p class="rail-card-label">期間</p>
+                    <p class="rail-card-value">2019–現在</p>
+
+
+
+                    <div class="rail-link-list">
+
+                        <a href="https://github.com/queezz/ControlUnit" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+
+                        <a href="https://queezz.github.io/ControlUnit/" target="_blank" rel="noopener noreferrer">ドキュメント &#8599;</a>
+
+                    </div>
+
+                </div>
+
+
+
+
+                <nav class="rail-outline" aria-label="このページの内容">
+                    <p class="rail-outline-title">このページの内容</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ja/projects/plasma-device-control-unit/#できること">できること</a></li>
+
+                        <li class="lvl-2"><a href="/ja/projects/plasma-device-control-unit/#スパゲッティ配線から計測器へ">スパゲッティ配線から計測器へ</a></li>
+
+                        <li class="lvl-2"><a href="/ja/projects/plasma-device-control-unit/#その続きネットワークでつながる小さなボックス">その続き：ネットワークでつながる小さなボックス</a></li>
+
+                        <li class="lvl-2"><a href="/ja/projects/plasma-device-control-unit/#ギャラリー">ギャラリー</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+
+        <div class="project-drawer" id="projectDetailsDrawer" aria-hidden="true">
+            <button class="project-drawer-backdrop" type="button" data-project-drawer-close aria-label="プロジェクトの詳細を閉じる"></button>
+            <aside class="project-drawer-sheet" role="dialog" aria-modal="true" aria-labelledby="projectDetailsTitle" tabindex="-1">
+                <div class="project-drawer-header">
+                    <h2 id="projectDetailsTitle">プロジェクトの詳細</h2>
+                    <button class="project-drawer-close" type="button" data-project-drawer-close aria-label="プロジェクトの詳細を閉じる">&times;</button>
+                </div>
+                <div class="rail-card">
+                    <p class="rail-card-label">分類</p>
+                    <p class="rail-card-value">装置制御</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">詳細</p>
+
+                    <p class="rail-card-label">期間</p>
+                    <p class="rail-card-value">2019–現在</p>
+
+
+
+                    <div class="rail-link-list">
+
+                        <a href="https://github.com/queezz/ControlUnit" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+
+                        <a href="https://queezz.github.io/ControlUnit/" target="_blank" rel="noopener noreferrer">ドキュメント &#8599;</a>
+
+                    </div>
+
+                </div>
+
+
+
+
+                <nav class="rail-outline project-drawer-outline" aria-label="このページの内容">
+                    <p class="rail-outline-title">このページの内容</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ja/projects/plasma-device-control-unit/#できること">できること</a></li>
+
+                        <li class="lvl-2"><a href="/ja/projects/plasma-device-control-unit/#スパゲッティ配線から計測器へ">スパゲッティ配線から計測器へ</a></li>
+
+                        <li class="lvl-2"><a href="/ja/projects/plasma-device-control-unit/#その続きネットワークでつながる小さなボックス">その続き：ネットワークでつながる小さなボックス</a></li>
+
+                        <li class="lvl-2"><a href="/ja/projects/plasma-device-control-unit/#ギャラリー">ギャラリー</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+    </section>
+
+</div>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/ja/index.html">クズミン　アルセニイ</a>、実験物理学者</p>
+    <p class="site-footer-links">
+        <button class="site-footer-icon" type="button" data-copy-text="arseniy.a.kuzmin" data-copy-domain="gmail.com" data-copy-note="site-footer-note" aria-label="メールアドレスをコピー" title="メールアドレスをコピー"><img src="img/email.svg" alt="" width="30" height="30" loading="lazy"></button>
+        <a class="site-footer-icon" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="img/github.svg" alt="" width="30" height="30" loading="lazy"></a>
+        <a class="site-footer-icon" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img class="site-footer-scholar" src="img/google-scholar.svg" alt="" width="32" height="32" loading="lazy"></a>
+    </p>
+    <p class="site-footer-note" id="site-footer-note" aria-live="polite"></p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
+
+            function markCopied() {
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (note) note.textContent = text;
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(note || button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797520572"></script>
+
+</body>
+
+</html>

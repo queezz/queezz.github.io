@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "\u9589\u3058\u308b", "copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f\uff1a{text}", "done": "\u5b8c\u4e86", "lightbox_label": "\u62e1\u5927\u753b\u50cf", "lightbox_next": "\u6b21\u306e\u753b\u50cf", "lightbox_prev": "\u524d\u306e\u753b\u50cf", "pause": "\u4e00\u6642\u505c\u6b62", "play": "\u518d\u751f", "pubs_corresponding": "\u8cac\u4efb\u8457\u8005", "pubs_corrigendum": "\u6b63\u8aa4\u8868", "pubs_enlarged_figure": "\u62e1\u5927\u56f3", "pubs_open_doi": "DOI\u3092\u958b\u304f", "pubs_patent": "\u7279\u8a31", "pubs_read_online": "\u30aa\u30f3\u30e9\u30a4\u30f3\u3067\u8aad\u3080", "theme_dark": "\u30c0\u30fc\u30af\u30c6\u30fc\u30de", "theme_light": "\u30e9\u30a4\u30c8\u30c6\u30fc\u30de"};</script>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>海水淡水化装置｜クズミン　アルセニイ</title>
+    <link rel="canonical" href="https://arseniykuzmin.github.io/ja/projects/seawater-desalination-device/">
+    <link rel="alternate" href="https://queezz.github.io/ja/projects/seawater-desalination-device/">
+
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/projects/seawater-desalination-device/">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/projects/seawater-desalination-device/">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/projects/seawater-desalination-device/">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/projects/seawater-desalination-device/">
+
+    
+    <meta name="description" content="太陽エネルギーで海水から淡水をつくり、同じ熱を12回使う装置。">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="クズミン　アルセニイ">
+    <meta property="og:locale" content="ja_JP">
+
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:title" content="海水淡水化装置">
+    <meta property="og:description" content="太陽エネルギーで海水から淡水をつくり、同じ熱を12回使う装置。">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-seawater-desalination-device.jpg?v=1797520572">
+    <meta property="og:image:width" content="1008">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="太陽が集熱器を温め、その蒸気が12個の容器の最初の1つで海水を沸騰させる。各容器の蒸気がより低い圧力で次の容器を沸騰させ、1日に850–910リットルの淡水が得られる。">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797520572">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles/project.css?v=1797520572" />
+
+</head>
+
+<body>
+<a class="skip-link" href="ja/projects/seawater-desalination-device/#content">本文へ移動</a>
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/ja/index.html">クズミン　アルセニイ</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top hidden>
+            プロジェクト
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="メニュー">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="メインナビゲーション">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/ja/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>プロジェクト</a></li>
+                <li><a href="/ja/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>論文</a></li>
+                <li><a href="/ja/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>学会発表</a></li>
+                <li><a href="/ja/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>経歴</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="言語"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9s1.2-6.5 3.6-9z"/></svg><span class="visually-hidden">言語: </span><span class="lang-current-short" aria-hidden="true">日本語</span><span class="lang-current-name">日本語</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/projects/seawater-desalination-device/" hreflang="en" lang="en">English</a></li>
+
+                            <li><a href="/ru/projects/seawater-desalination-device/" hreflang="ru" lang="ru">Русский</a></li>
+
+                            <li><a href="/ja/projects/seawater-desalination-device/" hreflang="ja" lang="ja" aria-current="page">日本語</a></li>
+
+                        </ul>
+                    </details>
+                </li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="テーマの切り替え"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
+    if (toggleButton) {
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+    setupLanguageMenu();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797520572"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="ページの先頭へ" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">ページの先頭へ</span>
+    </button>
+
+
+<div class="main-content" id="content" tabindex="-1">
+    
+    <section class="project-detail-page">
+        <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">詳細</button>
+        <div class="project-shell">
+            <aside class="project-rail project-rail--left">
+                <a class="rail-back" href="/ja/projects.html#seawater-desalination-device">← すべてのプロジェクト</a>
+                <nav aria-label="プロジェクト">
+                    <ul class="rail-project-list">
+
+                        <li><a href="/ja/projects/boron-powder-plasma-sputtering/">ホウ素粉末のプラズマスパッタリング</a></li>
+
+                        <li><a href="/ja/projects/fulcher-alpha-analizer/">Fulcher-α発光解析ツール</a></li>
+
+                        <li><a href="/ja/projects/pihti-setup/">PIHTI実験装置</a></li>
+
+                        <li><a href="/ja/projects/plasma-device-control-unit/">プラズマ装置の制御ユニット</a></li>
+
+                        <li><a href="/ja/projects/hydrogen-molecule-spectroscopy/">水素分子分光</a></li>
+
+                        <li><a href="/ja/projects/cell-adhesion-study/">細胞接着力の測定</a></li>
+
+                        <li><a href="/ja/projects/echelle-spectrometer-gui/">エシェル分光器の画像処理</a></li>
+
+                        <li><a href="/ja/projects/carbon-impurity-flow-lhd/">LHDにおける炭素不純物の流れ</a></li>
+
+                        <li><a href="/ja/projects/quest-permeation-experiments/">QUESTにおける水素透過実験</a></li>
+
+                        <li><a href="/ja/projects/x-ray-filter-inspection/">非破壊検査用X線フィルタ</a></li>
+
+                        <li><a href="/ja/projects/deposition-device/">W–C膜の成膜装置</a></li>
+
+                        <li><a href="/ja/projects/wc-film-growth-model/">タングステン–炭素膜の成長モデル</a></li>
+
+                        <li><a href="/ja/projects/oxygen-effect-hydrogen-retention/">黒鉛の水素保持に及ぼす酸素の影響</a></li>
+
+                        <li><a href="/ja/projects/seawater-desalination-device/" class="is-active" aria-current="page">海水淡水化装置</a></li>
+
+                        <li><a href="/ja/projects/oxygen-removal-graphite-wall/">黒鉛壁からの酸素除去</a></li>
+
+                        <li><a href="/ja/projects/hydrogen-retention-tore-supra/">Tore Supraのタイルにおける水素保持</a></li>
+
+                    </ul>
+                </nav>
+            </aside>
+
+            <main class="project-main">
+                <div class="project-mobile-actions">
+                    <a href="/ja/projects.html#seawater-desalination-device" class="back-link back-link--mobile">← プロジェクト</a>
+                </div>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">応用研究開発</p><h1 class="project-title">海水淡水化装置</h1><p class="project-subtitle">太陽エネルギーで海水から淡水をつくり、同じ熱を12回使う装置。</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="太陽が集熱器を温め、その蒸気が12個の容器の最初の1つで海水を沸騰させる。各容器の蒸気がより低い圧力で次の容器を沸騰させ、1日に850–910リットルの淡水が得られる。" class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/seawater-desalination-device.webp?v=1797520572" width="960"/><img alt="太陽が集熱器を温め、その蒸気が12個の容器の最初の1つで海水を沸騰させる。各容器の蒸気がより低い圧力で次の容器を沸騰させ、1日に850–910リットルの淡水が得られる。" class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/seawater-desalination-device-dark.webp?v=1797520572" width="960"/><figcaption>各容器の蒸気が、圧力のより低い次の容器で海水を沸騰させるので、同じ熱が12回使われます。オマーンの試験プラントでは、1日に850–910リットルの淡水を作りました。簡略化した図です。
+</figcaption></figure><article class="project-body"><p>私が学んだMEPhI（国立研究原子力大学）の研究室がこの装置を開発し、研究室の学生は全員が参加しました。私たちにとっては、リサーチアシスタントの仕事のようなものでした。それぞれ自分のプラズマ研究を持ちながら、プロジェクトに人手が要るときに装置づくりを手伝いました。</p></article></section><section class="project-more"><p>作業は、真空中での凝縮や塩水の沸騰から、太陽熱集熱器、ガラスと金属の接合、集熱管の黒色コーティングのプラズマ成膜まで多岐にわたりました。本業の傍らの仕事でしたが、ものづくりの実際的な面について多くを学びました。封止、加熱、凝縮、異種材料の接続、そして紙の上のきれいな設計を離れて、本物の試作機を実際に動かすことです。</p></section><h2 class="project-section-title" id="ギャラリー">ギャラリー</h2><div class="gallery"><figure><button aria-label="拡大：屋外に設置した、淡水化システムの太陽熱集熱器。" class="thumb" type="button"><img alt="" data-full="/projects/seawater-desalination-device/desalination-field-installation.png" decoding="async" height="414" loading="lazy" src="generated/pages/projects/seawater-desalination-device/desalination-field-installation.png.webp?v=1797520572" width="665"/></button><figcaption>屋外に設置した、淡水化システムの太陽熱集熱器。
+</figcaption></figure><figure><button aria-label="拡大：プラントの系統図。太陽熱集熱器（1）から12個の蒸発容器（5）を経て、淡水タンクまで。" class="thumb" type="button"><img alt="" data-full="/projects/seawater-desalination-device/desalination-flow-diagram.png" decoding="async" height="1156" loading="lazy" src="generated/pages/projects/seawater-desalination-device/desalination-flow-diagram.png.webp?v=1797520572" width="1981"/></button><figcaption>プラントの系統図。太陽熱集熱器（1）から12個の蒸発容器（5）を経て、淡水タンクまで。
+</figcaption></figure><figure><button aria-label="拡大：システム全体のモデル。淡水化ユニット、太陽熱モジュール、太陽電池、支持フレーム。" class="thumb" type="button"><img alt="" data-full="/projects/seawater-desalination-device/desalination-system-render.png" decoding="async" height="483" loading="lazy" src="generated/pages/projects/seawater-desalination-device/desalination-system-render.png.webp?v=1797520572" width="645"/></button><figcaption>システム全体のモデル。淡水化ユニット、太陽熱モジュール、太陽電池、支持フレーム。
+</figcaption></figure><figure><button aria-label="拡大：2011年、MEPhIの研究室で開発中の淡水化装置。真空、加熱、凝縮の各部が見えます。" class="thumb" type="button"><img alt="" data-full="/projects/seawater-desalination-device/2011-mephi-lbb-lab-06.jpg" decoding="async" height="2689" loading="lazy" src="generated/pages/projects/seawater-desalination-device/2011-mephi-lbb-lab-06.jpg.webp?v=1797520572" width="4034"/></button><figcaption>2011年、MEPhIの研究室で開発中の淡水化装置。真空、加熱、凝縮の各部が見えます。
+</figcaption></figure><figure><button aria-label="拡大：2011年のプラズマ成膜容器。集熱管の黒色コーティングの研究で使ったものです。" class="thumb" type="button"><img alt="" data-full="/projects/seawater-desalination-device/2011-mephi-lbb-lab-deposition-stand-01.jpg" decoding="async" height="1960" loading="lazy" src="generated/pages/projects/seawater-desalination-device/2011-mephi-lbb-lab-deposition-stand-01.jpg.webp?v=1797520572" width="1558"/></button><figcaption>2011年のプラズマ成膜容器。集熱管の黒色コーティングの研究で使ったものです。</figcaption></figure></div></div>
+
+                <nav class="project-next" aria-label="ほかのプロジェクト">
+                    <a class="project-next-card" href="/ja/projects/oxygen-removal-graphite-wall/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/oxygen-removal-graphite-wall.webp?v=1797520572" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/oxygen-removal-graphite-wall-dark.webp?v=1797520572" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>次のプロジェクト</small>
+                            <strong>黒鉛壁からの酸素除去</strong>
+                            <span>洗浄用イオンのエネルギーをどこまで上げると、除去するはずの酸素を逆に埋め込み始めるのか。博士研究の一部です。</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="/ja/projects.html#seawater-desalination-device">全16件のプロジェクト</a>
+                </nav>
+            </main>
+
+            <aside class="project-rail project-rail--right">
+                <div class="rail-card">
+                    <p class="rail-card-label">分類</p>
+                    <p class="rail-card-value">応用研究開発</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">詳細</p>
+
+                    <p class="rail-card-label">期間</p>
+                    <p class="rail-card-value">2006–2012</p>
+
+
+                    <p class="rail-card-label">所属</p>
+                    <p class="rail-card-value">MEPhI（国立研究原子力大学）ベグランベコフ教授研究室</p>
+
+
+                </div>
+
+
+
+
+                <nav class="rail-outline" aria-label="このページの内容">
+                    <p class="rail-outline-title">このページの内容</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ja/projects/seawater-desalination-device/#ギャラリー">ギャラリー</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+
+        <div class="project-drawer" id="projectDetailsDrawer" aria-hidden="true">
+            <button class="project-drawer-backdrop" type="button" data-project-drawer-close aria-label="プロジェクトの詳細を閉じる"></button>
+            <aside class="project-drawer-sheet" role="dialog" aria-modal="true" aria-labelledby="projectDetailsTitle" tabindex="-1">
+                <div class="project-drawer-header">
+                    <h2 id="projectDetailsTitle">プロジェクトの詳細</h2>
+                    <button class="project-drawer-close" type="button" data-project-drawer-close aria-label="プロジェクトの詳細を閉じる">&times;</button>
+                </div>
+                <div class="rail-card">
+                    <p class="rail-card-label">分類</p>
+                    <p class="rail-card-value">応用研究開発</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">詳細</p>
+
+                    <p class="rail-card-label">期間</p>
+                    <p class="rail-card-value">2006–2012</p>
+
+
+                    <p class="rail-card-label">所属</p>
+                    <p class="rail-card-value">MEPhI（国立研究原子力大学）ベグランベコフ教授研究室</p>
+
+
+                </div>
+
+
+
+
+                <nav class="rail-outline project-drawer-outline" aria-label="このページの内容">
+                    <p class="rail-outline-title">このページの内容</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ja/projects/seawater-desalination-device/#ギャラリー">ギャラリー</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+    </section>
+
+</div>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/ja/index.html">クズミン　アルセニイ</a>、実験物理学者</p>
+    <p class="site-footer-links">
+        <button class="site-footer-icon" type="button" data-copy-text="arseniy.a.kuzmin" data-copy-domain="gmail.com" data-copy-note="site-footer-note" aria-label="メールアドレスをコピー" title="メールアドレスをコピー"><img src="img/email.svg" alt="" width="30" height="30" loading="lazy"></button>
+        <a class="site-footer-icon" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="img/github.svg" alt="" width="30" height="30" loading="lazy"></a>
+        <a class="site-footer-icon" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img class="site-footer-scholar" src="img/google-scholar.svg" alt="" width="32" height="32" loading="lazy"></a>
+    </p>
+    <p class="site-footer-note" id="site-footer-note" aria-live="polite"></p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
+
+            function markCopied() {
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (note) note.textContent = text;
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(note || button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797520572"></script>
+
+</body>
+
+</html>

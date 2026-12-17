@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "\u9589\u3058\u308b", "copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f\uff1a{text}", "done": "\u5b8c\u4e86", "lightbox_label": "\u62e1\u5927\u753b\u50cf", "lightbox_next": "\u6b21\u306e\u753b\u50cf", "lightbox_prev": "\u524d\u306e\u753b\u50cf", "pause": "\u4e00\u6642\u505c\u6b62", "play": "\u518d\u751f", "pubs_corresponding": "\u8cac\u4efb\u8457\u8005", "pubs_corrigendum": "\u6b63\u8aa4\u8868", "pubs_enlarged_figure": "\u62e1\u5927\u56f3", "pubs_open_doi": "DOI\u3092\u958b\u304f", "pubs_patent": "\u7279\u8a31", "pubs_read_online": "\u30aa\u30f3\u30e9\u30a4\u30f3\u3067\u8aad\u3080", "theme_dark": "\u30c0\u30fc\u30af\u30c6\u30fc\u30de", "theme_light": "\u30e9\u30a4\u30c8\u30c6\u30fc\u30de"};</script>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>クズミン　アルセニイ：経歴</title>
+    <link rel="canonical" href="https://arseniykuzmin.github.io/ja/cv.html">
+    <link rel="alternate" href="https://queezz.github.io/ja/cv.html">
+
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/cv.html">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/cv.html">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/cv.html">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/cv.html">
+
+    
+    <meta name="description" content="私は実験物理学者です。プラズマと表面の相互作用を研究し、プラズマが発する光からプラズマを計測し、実験に必要な計測装置と制御システムを作っています。">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="クズミン　アルセニイ">
+    <meta property="og:locale" content="ja_JP">
+
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:title" content="クズミン　アルセニイ：経歴">
+    <meta property="og:description" content="私は実験物理学者です。プラズマと表面の相互作用を研究し、プラズマが発する光からプラズマを計測し、実験に必要な計測装置と制御システムを作っています。">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/about.jpg?v=1797520572">
+    <meta property="og:image:width" content="630">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="クズミン　アルセニイのポートレート">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797520572">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <link rel="stylesheet" href="styles/about.css?v=1797520572">
+    <meta name="keywords" content="physics, fusion, hydrogen, oxygen, tokamak">
+    <meta name="viewport" content="width=device-width">
+
+</head>
+
+<body>
+<a class="skip-link" href="ja/cv.html#content">本文へ移動</a>
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/ja/index.html">クズミン　アルセニイ</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top hidden>
+            経歴
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="メニュー">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="メインナビゲーション">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/ja/projects.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>プロジェクト</a></li>
+                <li><a href="/ja/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>論文</a></li>
+                <li><a href="/ja/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>学会発表</a></li>
+                <li><a href="/ja/cv.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>経歴</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="言語"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9s1.2-6.5 3.6-9z"/></svg><span class="visually-hidden">言語: </span><span class="lang-current-short" aria-hidden="true">日本語</span><span class="lang-current-name">日本語</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/cv.html" hreflang="en" lang="en">English</a></li>
+
+                            <li><a href="/ru/cv.html" hreflang="ru" lang="ru">Русский</a></li>
+
+                            <li><a href="/ja/cv.html" hreflang="ja" lang="ja" aria-current="page">日本語</a></li>
+
+                        </ul>
+                    </details>
+                </li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="テーマの切り替え"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
+    if (toggleButton) {
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+    setupLanguageMenu();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797520572"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="ページの先頭へ" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">ページの先頭へ</span>
+    </button>
+
+
+<div class="main-content" id="content" tabindex="-1">
+    
+        <main class="about-landing">
+        <section class="personal-info about-hero" aria-labelledby="title">
+            <div class="photo">
+                <div class="photo-frame">
+
+                    <picture>
+                        <source srcset="generated/about/kaa-480.webp?v=1797520572" type="image/webp">
+                        <img src="static/kaa.png" alt="クズミン　アルセニイ" width="480" height="594" decoding="async" fetchpriority="high">
+                    </picture>
+
+                </div>
+            </div>
+
+            <div class="info">
+                <p id="location" class="about-kicker">京都大学 / 日本、京都</p>
+                <h1 id="title">クズミン　アルセニイ</h1>
+                <p class="about-role">実験物理学者：プラズマ・表面相互作用と分光</p>
+                <p id="profile">私は実験物理学者です。プラズマと表面の相互作用を研究し、プラズマが発する光からプラズマを計測し、実験に必要な計測装置と制御システムを作っています。</p>
+                <div class="about-contact" aria-label="連絡先と使用言語">
+                    <a class="about-button" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer"><img src="img/github.svg" alt="" width="24" height="24">GitHub</a>
+                    <a class="about-button" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"><img src="img/google-scholar.svg" alt="" width="24" height="24">Google Scholar</a>
+                    <span class="email-hint">
+                        <button class="email-user-copy" type="button" data-copy-text="arseniy.a.kuzmin" aria-label="メールのユーザー名をコピー">arseniy.a.kuzmin</button>
+                        <span>（gmailのアドレス）</span>
+                    </span>
+                    <span>EN / JP</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="landing-section capabilities-section" aria-labelledby="capabilities-title">
+            <header class="landing-section-header">
+                <h2 id="capabilities-title">研究分野</h2>
+            </header>
+            <div class="capabilities-overview" id="skills">
+                <div class="capability-list">
+
+                    <article class="capability-item reveal-item">
+                        <span class="capability-index">01</span>
+                        <div class="capability-copy">
+                            <h3>プラズマ対向材料と核融合装置</h3>
+                            <p>QUEST、LHD、Tore Supraにおける水素保持、不純物輸送、壁との相互作用の研究、および昇温脱離（TDS）・分光計測。</p>
+                        </div>
+                    </article>
+
+                    <article class="capability-item reveal-item">
+                        <span class="capability-index">02</span>
+                        <div class="capability-copy">
+                            <h3>分光と分子計測</h3>
+                            <p>原子・分子分光（<a href='https://www.horiba.com/int/scientific/technologies/vacuum-ultra-violet-spectroscopy/vacuum-ultra-violet-spectroscopy/' target='_blank' rel='noopener noreferrer'>VUV</a>、<a href='https://en.wikipedia.org/wiki/Laser-induced_breakdown_spectroscopy' target='_blank' rel='noopener noreferrer'>LIBS</a>、ラマン）。BH、H<sub>2</sub>、Cの発光解析と、HとHeの衝突輻射（CR）モデルを含む。</p>
+                        </div>
+                    </article>
+
+                    <article class="capability-item reveal-item">
+                        <span class="capability-index">03</span>
+                        <div class="capability-copy">
+                            <h3>実験システムと計測</h3>
+                            <p>プラズマ、真空、光学、制御、計測の各システムの機械設計と統合。構想から実際に動く装置まで。</p>
+                        </div>
+                    </article>
+
+                    <article class="capability-item reveal-item">
+                        <span class="capability-index">04</span>
+                        <div class="capability-copy">
+                            <h3>教育と指導</h3>
+                            <p>学部の物理学教育、研究指導、学生による装置製作、京都大学の学生による学会発表。</p>
+                        </div>
+                    </article>
+
+                </div>
+                <details class="toolbox-disclosure reveal-item">
+                    <summary>ツール：コード/データ · モデリング · DAQ/制御 · CAD/機械設計</summary>
+                    <div class="toolbox-panel">
+
+                        <p class="toolbox-group">
+                            <span class="toolbox-group-label">コード/データ：</span>
+                            <span class="toolbox-items">
+
+                                <span>Python/Jupyter</span>
+
+                                <span>NumPy/SciPy</span>
+
+                                <span>pandas</span>
+
+                                <span>matplotlib</span>
+
+                                <span>xarray/NetCDF</span>
+
+                                <span>Git</span>
+
+                            </span>
+                        </p>
+
+                        <p class="toolbox-group">
+                            <span class="toolbox-group-label">モデリング：</span>
+                            <span class="toolbox-items">
+
+                                <span>TMAP7/8</span>
+
+                                <span>FESTIM</span>
+
+                                <span>MCNP</span>
+
+                                <span>SRIM/TRIM</span>
+
+                                <span>CRモデル</span>
+
+                            </span>
+                        </p>
+
+                        <p class="toolbox-group">
+                            <span class="toolbox-group-label">DAQ/制御：</span>
+                            <span class="toolbox-items">
+
+                                <span>Raspberry Pi</span>
+
+                                <span>ESP32</span>
+
+                                <span>NIツール</span>
+
+                                <span>PyQt/Flask UI</span>
+
+                                <span>KiCad</span>
+
+                            </span>
+                        </p>
+
+                        <p class="toolbox-group">
+                            <span class="toolbox-group-label">設計：</span>
+                            <span class="toolbox-items">
+
+                                <span>Inventor</span>
+
+                                <span>SolidWorks</span>
+
+                                <span>Fusion 360</span>
+
+                                <span>真空・プラズマ・分光ハードウェアの統合</span>
+
+                            </span>
+                        </p>
+
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <section class="landing-section education-section" aria-labelledby="education-title">
+            <header class="landing-section-header">
+                <h2 id="education-title">学歴</h2>
+                <p>MEPhI、モスクワ</p>
+            </header>
+            <div class="education-container" id="education">
+
+                <details class="education-item reveal-item">
+                    <summary>
+                        <span class="education-summary-main">
+                            <span class="education-item-degree">博士（プラズマ物理学、プラズマ・表面相互作用）</span>
+                            <span class="education-item-university">MEPhI（国立研究原子力大学）</span>
+                        </span>
+                        <span class="education-item-graduation">05/2008–01/2012</span>
+                    </summary>
+                    <div class="education-item-body">
+                        <p class="education-item-title">水素プラズマ処理によるプラズマ対向材料からの酸素除去の物理過程</p>
+                        <a href="https://en.wikipedia.org/wiki/National_Research_Nuclear_University_MEPhI_(Moscow_Engineering_Physics_Institute)" target="_blank" rel="noopener noreferrer">MEPhI（国立研究原子力大学）</a>
+                        <div class="education-item-location">ロシア、モスクワ</div>
+                    </div>
+                </details>
+
+                <details class="education-item reveal-item">
+                    <summary>
+                        <span class="education-summary-main">
+                            <span class="education-item-degree">修士（原子核・素粒子物理学、プラズマ物理学）</span>
+                            <span class="education-item-university">MEPhI（国立研究原子力大学）</span>
+                        </span>
+                        <span class="education-item-graduation">09/2002–04/2008</span>
+                    </summary>
+                    <div class="education-item-body">
+                        <p class="education-item-title">Tore Supraトカマクのタイルにおける水素同位体保持の解析</p>
+                        <a href="http://mephi.ru/" target="_blank" rel="noopener noreferrer">MEPhI（国立研究原子力大学）</a>
+                        <div class="education-item-location">ロシア、モスクワ</div>
+                    </div>
+                </details>
+
+            </div>
+        </section>
+
+        <section class="landing-section experience-section" aria-labelledby="experience-title">
+            <header class="landing-section-header">
+                <h2 id="experience-title">職歴</h2>
+                <p>2006–現在</p>
+            </header>
+            <div class="experience-container" id="experience">
+
+                <details class="experience-item reveal-item" open>
+                    <summary class="experience-summary">
+                        <span class="experience-summary-main">
+                            <span class="experience-title">講師</span>
+                            <span class="experience-employer">京都大学 / 日本、京都</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-dates">12/2018–現在</span>
+                        </span>
+                    </summary>
+                    <div class="experience-description">
+                        <p class="experience-affiliation"><a href="https://www.kyoto-u.ac.jp/en" target="_blank" rel="noopener noreferrer">京都大学</a> (日本、京都)</p>
+                        <p>水素と材料の相互作用、およびレーザー計測による表面分析の研究。学生の研究指導と学部の物理学の授業。<a href='https://www.triam.kyushu-u.ac.jp/QUEST_HP/indexen.html' target='_blank' rel='noopener noreferrer'>九州大学</a>および<a href='http://www.nifs.ac.jp/index.html' target='_blank' rel='noopener noreferrer'>核融合科学研究所（NIFS）</a>との共同研究。</p>
+                    </div>
+                </details>
+
+                <details class="experience-item reveal-item">
+                    <summary class="experience-summary">
+                        <span class="experience-summary-main">
+                            <span class="experience-title">研究員</span>
+                            <span class="experience-employer">核融合科学研究所 / 日本、岐阜県土岐市</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-dates">04/2017–11/2018</span>
+                        </span>
+                    </summary>
+                    <div class="experience-description">
+                        <p class="experience-affiliation"><a href="https://www.nifs.ac.jp/en/" target="_blank" rel="noopener noreferrer">核融合科学研究所</a> (日本、岐阜県土岐市)</p>
+                        <p>高分解能エシェル分光器を用いた、大型ヘリカル装置（LHD）の周辺プラズマにおける不純物の流れの研究。分光器の生画像を処理する独自のPythonツールの開発。水素分子の発光と、炭素輸送に対する同位体効果の解析。</p>
+                    </div>
+                </details>
+
+                <details class="experience-item reveal-item">
+                    <summary class="experience-summary">
+                        <span class="experience-summary-main">
+                            <span class="experience-title">研究員</span>
+                            <span class="experience-employer">九州大学応用力学研究所、QUESTトカマク / 日本、福岡県春日市</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-dates">06/2013–03/2017</span>
+                        </span>
+                    </summary>
+                    <div class="experience-description">
+                        <p class="experience-affiliation"><a href="https://www.triam.kyushu-u.ac.jp/QUEST_HP/indexen.html" target="_blank" rel="noopener noreferrer">九州大学応用力学研究所、QUESTトカマク</a> (日本、福岡県春日市)</p>
+                        <p>核融合装置の壁に入射する原子状水素の粒子束を測定する、新しい透過プローブの開発。QUESTトカマクでガスバランスの研究に用い、プラズマに直接さらされない、シールドの陰にある遠い壁の位置でも顕著な水素保持があることを発見。</p>
+                    </div>
+                </details>
+
+                <details class="experience-item reveal-item">
+                    <summary class="experience-summary">
+                        <span class="experience-summary-main">
+                            <span class="experience-title">主任研究員</span>
+                            <span class="experience-employer">技術物理・自動化研究所（NIITFA） / ロシア、モスクワ</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-dates">10/2012–05/2013</span>
+                        </span>
+                    </summary>
+                    <div class="experience-description">
+                        <p class="experience-affiliation"><a href="https://niitfa.ru/" target="_blank" rel="noopener noreferrer">技術物理・自動化研究所（NIITFA）</a> (ロシア、モスクワ)</p>
+                        <p>非破壊検査の分解能を高める新しい放射線透過撮影用フィルタの開発と特許取得。現在は原子炉燃料集合体の製造に導入済み。</p>
+                    </div>
+                </details>
+
+                <details class="experience-item reveal-item">
+                    <summary class="experience-summary">
+                        <span class="experience-summary-main">
+                            <span class="experience-title">研究員</span>
+                            <span class="experience-employer">MEPhI（国立研究原子力大学） / ロシア、モスクワ</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-dates">04/2008–09/2012</span>
+                        </span>
+                    </summary>
+                    <div class="experience-description">
+                        <p class="experience-affiliation"><a href="https://eng.mephi.ru/" target="_blank" rel="noopener noreferrer">MEPhI（国立研究原子力大学）</a> (ロシア、モスクワ)</p>
+                        <p>Tore Supraチームと共同で、トカマク運転のためのグロー放電洗浄の改善に従事。効率を大きく高め、洗浄時間を短縮する新しいシナリオを提案。タングステン–炭素薄膜のための多元成膜装置を設計し、のちにホウ素–炭素膜を安全に成膜できるよう改良。この試作機は、ITERプロジェクトのボロナイゼーション最適化に用いられる高度なシステムの開発に生かされた。</p>
+                    </div>
+                </details>
+
+                <details class="experience-item reveal-item">
+                    <summary class="experience-summary">
+                        <span class="experience-summary-main">
+                            <span class="experience-title">研究技術員</span>
+                            <span class="experience-employer">MEPhI（国立研究原子力大学） / ロシア、モスクワ</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-dates">03/2006–03/2008</span>
+                        </span>
+                    </summary>
+                    <div class="experience-description">
+                        <p class="experience-affiliation"><a href="https://eng.mephi.ru/" target="_blank" rel="noopener noreferrer">MEPhI（国立研究原子力大学）</a> (ロシア、モスクワ)</p>
+                        <p>この研究室で働きながら修士と博士の学位を取得し、真空・プラズマ装置の実地経験を積んだ。<a href='https://en.wikipedia.org/wiki/WEST_(formerly_Tore_Supra)' target='_blank' rel='noopener noreferrer'>Tore Supraトカマク</a>のプラズマ対向機器における水素保持の研究。真空容器内の黒鉛タイルでは実験室で照射した試料よりも保持量が大幅に多いことを見いだし、表面のアモルファス層が主な保持サイトであることを特定。のちの受託研究で、混合ガス中の微量の酸素が水素保持を劇的に増やすことを解明。</p>
+                    </div>
+                </details>
+
+            </div>
+        </section>
+
+        <nav class="about-onward" aria-label="成果一覧">
+
+            <a class="about-button" href="/ja/projects.html">16 プロジェクト</a>
+
+            <a class="about-button" href="/ja/conferences.html">39 学会発表（口頭・ポスター）</a>
+
+            <a class="about-button" href="/ja/publications.html">51 論文</a>
+
+        </nav>
+        </main>
+
+</div>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/ja/index.html">クズミン　アルセニイ</a>、実験物理学者</p>
+    <p class="site-footer-links">
+        <button class="site-footer-icon" type="button" data-copy-text="arseniy.a.kuzmin" data-copy-domain="gmail.com" data-copy-note="site-footer-note" aria-label="メールアドレスをコピー" title="メールアドレスをコピー"><img src="img/email.svg" alt="" width="30" height="30" loading="lazy"></button>
+        <a class="site-footer-icon" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="img/github.svg" alt="" width="30" height="30" loading="lazy"></a>
+        <a class="site-footer-icon" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img class="site-footer-scholar" src="img/google-scholar.svg" alt="" width="32" height="32" loading="lazy"></a>
+    </p>
+    <p class="site-footer-note" id="site-footer-note" aria-live="polite"></p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
+
+            function markCopied() {
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (note) note.textContent = text;
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(note || button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+    <script>
+(function () {
+    var educationItems = Array.prototype.slice.call(document.querySelectorAll('.education-item'));
+    if (educationItems.length < 2 || !window.matchMedia) return;
+
+    var desktopQuery = window.matchMedia('(min-width: 761px)');
+    var syncing = false;
+
+    function setSyncing(value) {
+        syncing = value;
+    }
+
+    function syncEducation(open) {
+        setSyncing(true);
+        educationItems.forEach(function (item) {
+            item.open = open;
+        });
+        window.requestAnimationFrame(function () {
+            setSyncing(false);
+        });
+    }
+
+    function normalizeDesktopState() {
+        if (!desktopQuery.matches) return;
+        var anyOpen = educationItems.some(function (item) {
+            return item.open;
+        });
+        syncEducation(anyOpen);
+    }
+
+    educationItems.forEach(function (item) {
+        item.addEventListener('toggle', function () {
+            if (syncing || !desktopQuery.matches) return;
+            syncEducation(item.open);
+        });
+    });
+
+    if (desktopQuery.addEventListener) {
+        desktopQuery.addEventListener('change', normalizeDesktopState);
+    } else if (desktopQuery.addListener) {
+        desktopQuery.addListener(normalizeDesktopState);
+    }
+
+    normalizeDesktopState();
+})();
+
+(function () {
+    var reduceMotion = false;
+    if (window.matchMedia) {
+        reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    }
+
+    if (reduceMotion || !('IntersectionObserver' in window)) return;
+
+    var items = document.querySelectorAll('.reveal-item');
+    if (!items.length) return;
+
+    document.documentElement.classList.add('about-reveal-ready');
+
+    var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+        });
+    }, {
+        rootMargin: '0px 0px -8% 0px',
+        threshold: 0.08
+    });
+
+    items.forEach(function (item) {
+        observer.observe(item);
+    });
+})();
+    </script>
+
+</body>
+
+</html>

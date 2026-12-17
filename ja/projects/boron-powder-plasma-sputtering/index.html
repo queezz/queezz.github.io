@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "\u9589\u3058\u308b", "copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f\uff1a{text}", "done": "\u5b8c\u4e86", "lightbox_label": "\u62e1\u5927\u753b\u50cf", "lightbox_next": "\u6b21\u306e\u753b\u50cf", "lightbox_prev": "\u524d\u306e\u753b\u50cf", "pause": "\u4e00\u6642\u505c\u6b62", "play": "\u518d\u751f", "pubs_corresponding": "\u8cac\u4efb\u8457\u8005", "pubs_corrigendum": "\u6b63\u8aa4\u8868", "pubs_enlarged_figure": "\u62e1\u5927\u56f3", "pubs_open_doi": "DOI\u3092\u958b\u304f", "pubs_patent": "\u7279\u8a31", "pubs_read_online": "\u30aa\u30f3\u30e9\u30a4\u30f3\u3067\u8aad\u3080", "theme_dark": "\u30c0\u30fc\u30af\u30c6\u30fc\u30de", "theme_light": "\u30e9\u30a4\u30c8\u30c6\u30fc\u30de"};</script>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>ホウ素粉末のプラズマスパッタリング｜クズミン　アルセニイ</title>
+    <link rel="canonical" href="https://arseniykuzmin.github.io/ja/projects/boron-powder-plasma-sputtering/">
+    <link rel="alternate" href="https://queezz.github.io/ja/projects/boron-powder-plasma-sputtering/">
+
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/projects/boron-powder-plasma-sputtering/">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/projects/boron-powder-plasma-sputtering/">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/projects/boron-powder-plasma-sputtering/">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/projects/boron-powder-plasma-sputtering/">
+
+    
+    <meta name="description" content="ホウ素膜の成膜とその場表面研究のためのプラズマスパッタリング源。">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="クズミン　アルセニイ">
+    <meta property="og:locale" content="ja_JP">
+
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:title" content="ホウ素粉末のプラズマスパッタリング">
+    <meta property="og:description" content="ホウ素膜の成膜とその場表面研究のためのプラズマスパッタリング源。">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-boron-powder-plasma-sputtering.jpg?v=1797520572">
+    <meta property="og:image:width" content="1008">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="金属皿に入ったホウ素粉末。プラズマのイオンがそこからホウ素原子をたたき出し、上にある試料に付着させる。そして干渉色を示す完成した膜。">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797520572">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles/project.css?v=1797520572" />
+
+</head>
+
+<body>
+<a class="skip-link" href="ja/projects/boron-powder-plasma-sputtering/#content">本文へ移動</a>
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/ja/index.html">クズミン　アルセニイ</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top hidden>
+            プロジェクト
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="メニュー">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="メインナビゲーション">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/ja/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>プロジェクト</a></li>
+                <li><a href="/ja/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>論文</a></li>
+                <li><a href="/ja/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>学会発表</a></li>
+                <li><a href="/ja/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>経歴</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="言語"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9s1.2-6.5 3.6-9z"/></svg><span class="visually-hidden">言語: </span><span class="lang-current-short" aria-hidden="true">日本語</span><span class="lang-current-name">日本語</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/projects/boron-powder-plasma-sputtering/" hreflang="en" lang="en">English</a></li>
+
+                            <li><a href="/ru/projects/boron-powder-plasma-sputtering/" hreflang="ru" lang="ru">Русский</a></li>
+
+                            <li><a href="/ja/projects/boron-powder-plasma-sputtering/" hreflang="ja" lang="ja" aria-current="page">日本語</a></li>
+
+                        </ul>
+                    </details>
+                </li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="テーマの切り替え"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
+    if (toggleButton) {
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+    setupLanguageMenu();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797520572"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="ページの先頭へ" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">ページの先頭へ</span>
+    </button>
+
+
+<div class="main-content" id="content" tabindex="-1">
+    
+    <section class="project-detail-page">
+        <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">詳細</button>
+        <div class="project-shell">
+            <aside class="project-rail project-rail--left">
+                <a class="rail-back" href="/ja/projects.html#boron-powder-plasma-sputtering">← すべてのプロジェクト</a>
+                <nav aria-label="プロジェクト">
+                    <ul class="rail-project-list">
+
+                        <li><a href="/ja/projects/boron-powder-plasma-sputtering/" class="is-active" aria-current="page">ホウ素粉末のプラズマスパッタリング</a></li>
+
+                        <li><a href="/ja/projects/fulcher-alpha-analizer/">Fulcher-α発光解析ツール</a></li>
+
+                        <li><a href="/ja/projects/pihti-setup/">PIHTI実験装置</a></li>
+
+                        <li><a href="/ja/projects/plasma-device-control-unit/">プラズマ装置の制御ユニット</a></li>
+
+                        <li><a href="/ja/projects/hydrogen-molecule-spectroscopy/">水素分子分光</a></li>
+
+                        <li><a href="/ja/projects/cell-adhesion-study/">細胞接着力の測定</a></li>
+
+                        <li><a href="/ja/projects/echelle-spectrometer-gui/">エシェル分光器の画像処理</a></li>
+
+                        <li><a href="/ja/projects/carbon-impurity-flow-lhd/">LHDにおける炭素不純物の流れ</a></li>
+
+                        <li><a href="/ja/projects/quest-permeation-experiments/">QUESTにおける水素透過実験</a></li>
+
+                        <li><a href="/ja/projects/x-ray-filter-inspection/">非破壊検査用X線フィルタ</a></li>
+
+                        <li><a href="/ja/projects/deposition-device/">W–C膜の成膜装置</a></li>
+
+                        <li><a href="/ja/projects/wc-film-growth-model/">タングステン–炭素膜の成長モデル</a></li>
+
+                        <li><a href="/ja/projects/oxygen-effect-hydrogen-retention/">黒鉛の水素保持に及ぼす酸素の影響</a></li>
+
+                        <li><a href="/ja/projects/seawater-desalination-device/">海水淡水化装置</a></li>
+
+                        <li><a href="/ja/projects/oxygen-removal-graphite-wall/">黒鉛壁からの酸素除去</a></li>
+
+                        <li><a href="/ja/projects/hydrogen-retention-tore-supra/">Tore Supraのタイルにおける水素保持</a></li>
+
+                    </ul>
+                </nav>
+            </aside>
+
+            <main class="project-main">
+                <div class="project-mobile-actions">
+                    <a href="/ja/projects.html#boron-powder-plasma-sputtering" class="back-link back-link--mobile">← プロジェクト</a>
+                </div>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">プラズマスパッタリング</p><h1 class="project-title">ホウ素粉末のプラズマスパッタリング</h1><p class="project-subtitle">ホウ素膜の成膜とその場表面研究のためのプラズマスパッタリング源。</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="金属皿に入ったホウ素粉末。プラズマのイオンがそこからホウ素原子をたたき出し、上にある試料に付着させる。そして干渉色を示す完成した膜。" class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/boron-powder-plasma-sputtering.webp?v=1797520572" width="960"/><img alt="金属皿に入ったホウ素粉末。プラズマのイオンがそこからホウ素原子をたたき出し、上にある試料に付着させる。そして干渉色を示す完成した膜。" class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/boron-powder-plasma-sputtering-dark.webp?v=1797520572" width="960"/><figcaption>粉末から膜へ。プラズマのイオンがターゲットのバイアスで粉末層に引き込まれてホウ素原子をたたき出し、その原子が上にある試料に付着します。
+</figcaption></figure><article class="project-body"><p>ホウ素膜は核融合装置の壁に使われています。私は、そうした表面にプラズマのもとで何が起きるのかを知りたいと考えています。実験室で膜を作るために、ホウ素粉末をスパッタリングします。プラズマからのイオンが粉末からホウ素原子をたたき出し、その原子が試料の上に積もります。</p>
+<p>最初の試みは、博士号を取った直後の2012年ごろにさかのぼります。そのころ私は、自分の<a href="/ja/projects/deposition-device/">タングステン–炭素膜の成膜装置</a>をホウ素用に改造し始めました。ねらいは、ホウ素を含むコーティングを実験室で実用的に作る方法でした。2か月ほど取り組んだあと、ほかのプロジェクトに移りました。以前の研究室はこの方向の研究を続け、のちにホウ素の照射について多くの研究を行いました。</p>
+<p>2024年ごろ、ITPA DivSOLの会合のあとで、私はこのテーマに戻りました。この会合では、ボロナイゼーション、ホウ素粉末、壁コンディショニング、プラズマ対向面と、ホウ素が再び中心的な話題でした。そのころには私自身の装置<a href="/ja/projects/pihti-setup/">PIHTI</a>も、真空系、プラズマ源、計測系がそろって成熟していました。ホウ素粉末を購入し、新しいプラズマ源を作り、再びホウ素膜の成膜を始めました。装置はいまも変わり続け、改良を重ねていますが、すでに役に立つ結果が出ています。</p>
+<p>私が関心を持っているのは、表面そのものです。核融合装置の中で、ホウ素は単なるコーティングではありません。酸素、水素、炭素、基板と反応し、プラズマにさらされると変化します。ホウ素がどれだけ役に立つかは、この化学で決まります。実験室の成膜源があれば、そうした表面を意図して作り、既知の条件で照射し、実際に何が起きたかを測ることができます。</p>
+<p>この研究からは、すでにいくつかの修士論文が生まれています。</p></article></section><h2 class="project-section-title" id="ギャラリー">ギャラリー</h2><div class="gallery"><figure><button aria-label="拡大：バイアスをかけたステンレス製スパッタリングターゲットに入れたホウ素粉末。プラズマのイオンがターゲットのバイアスで粉末層に引き込まれ、ターゲットの前に置いた試料に向けてホウ素をスパッタします。" class="thumb" type="button"><img alt="" data-full="/projects/boron-powder-plasma-sputtering/2024-11-11-Boron-Deposition-Installation-02.jpg" decoding="async" height="1600" loading="lazy" src="generated/pages/projects/boron-powder-plasma-sputtering/2024-11-11-Boron-Deposition-Installation-02.jpg.webp?v=1797520572" width="1600"/></button><figcaption>バイアスをかけたステンレス製スパッタリングターゲットに入れたホウ素粉末。プラズマのイオンがターゲットのバイアスで粉末層に引き込まれ、ターゲットの前に置いた試料に向けてホウ素をスパッタします。
+</figcaption></figure><figure><button aria-label="拡大：ステンレス製のシールドリングを付けたホウ素粉末ターゲット。リングがターゲットまわりの部品からイオンを遠ざけるので、プラズマはホウ素粉末をスパッタします。" class="thumb" type="button"><img alt="" data-full="/projects/boron-powder-plasma-sputtering/2024-11-11-Boron-Deposition-Installation-03.jpg" decoding="async" height="1600" loading="lazy" src="generated/pages/projects/boron-powder-plasma-sputtering/2024-11-11-Boron-Deposition-Installation-03.jpg.webp?v=1797520572" width="1600"/></button><figcaption>ステンレス製のシールドリングを付けたホウ素粉末ターゲット。リングがターゲットまわりの部品からイオンを遠ざけるので、プラズマはホウ素粉末をスパッタします。
+</figcaption></figure><figure><button aria-label="拡大：真空窓から見たホウ素ターゲットと、最初の簡易試験用サンプルホルダー。初期の成膜試験のため、ターゲットの前にステンレスの円板をつるしています。" class="thumb" type="button"><img alt="" data-full="/projects/boron-powder-plasma-sputtering/2024-11-11-Boron-Deposition-Installation-04.jpg" decoding="async" height="1280" loading="lazy" src="generated/pages/projects/boron-powder-plasma-sputtering/2024-11-11-Boron-Deposition-Installation-04.jpg.webp?v=1797520572" width="1600"/></button><figcaption>真空窓から見たホウ素ターゲットと、最初の簡易試験用サンプルホルダー。初期の成膜試験のため、ターゲットの前にステンレスの円板をつるしています。
+</figcaption></figure><figure><button aria-label="拡大：成膜中の同じターゲットと試料。露出を調整して、その間の水素・アルゴンプラズマが見えるようにしています。" class="thumb" type="button"><img alt="" decoding="async" height="1067" loading="lazy" src="/projects/boron-powder-plasma-sputtering/2024-11-15-Boron2-03.jpg" width="1600"/></button><figcaption>成膜中の同じターゲットと試料。露出を調整して、その間の水素・アルゴンプラズマが見えるようにしています。</figcaption></figure></div></div>
+
+                <nav class="project-next" aria-label="ほかのプロジェクト">
+                    <a class="project-next-card" href="/ja/projects/fulcher-alpha-analizer/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/fulcher-alpha-analizer.webp?v=1797520572" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/fulcher-alpha-analizer-dark.webp?v=1797520572" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>次のプロジェクト</small>
+                            <strong>Fulcher-α発光解析ツール</strong>
+                            <span>Fulcher-αスペクトルからH₂とD₂の回転温度と振動温度を求める公開Pythonパッケージ。</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="/ja/projects.html#boron-powder-plasma-sputtering">全16件のプロジェクト</a>
+                </nav>
+            </main>
+
+            <aside class="project-rail project-rail--right">
+                <div class="rail-card">
+                    <p class="rail-card-label">分類</p>
+                    <p class="rail-card-value">プラズマスパッタリング</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">詳細</p>
+
+                    <p class="rail-card-label">期間</p>
+                    <p class="rail-card-value">2024–現在</p>
+
+
+
+                </div>
+
+
+
+
+                <nav class="rail-outline" aria-label="このページの内容">
+                    <p class="rail-outline-title">このページの内容</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ja/projects/boron-powder-plasma-sputtering/#ギャラリー">ギャラリー</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+
+        <div class="project-drawer" id="projectDetailsDrawer" aria-hidden="true">
+            <button class="project-drawer-backdrop" type="button" data-project-drawer-close aria-label="プロジェクトの詳細を閉じる"></button>
+            <aside class="project-drawer-sheet" role="dialog" aria-modal="true" aria-labelledby="projectDetailsTitle" tabindex="-1">
+                <div class="project-drawer-header">
+                    <h2 id="projectDetailsTitle">プロジェクトの詳細</h2>
+                    <button class="project-drawer-close" type="button" data-project-drawer-close aria-label="プロジェクトの詳細を閉じる">&times;</button>
+                </div>
+                <div class="rail-card">
+                    <p class="rail-card-label">分類</p>
+                    <p class="rail-card-value">プラズマスパッタリング</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">詳細</p>
+
+                    <p class="rail-card-label">期間</p>
+                    <p class="rail-card-value">2024–現在</p>
+
+
+
+                </div>
+
+
+
+
+                <nav class="rail-outline project-drawer-outline" aria-label="このページの内容">
+                    <p class="rail-outline-title">このページの内容</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ja/projects/boron-powder-plasma-sputtering/#ギャラリー">ギャラリー</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+    </section>
+
+</div>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/ja/index.html">クズミン　アルセニイ</a>、実験物理学者</p>
+    <p class="site-footer-links">
+        <button class="site-footer-icon" type="button" data-copy-text="arseniy.a.kuzmin" data-copy-domain="gmail.com" data-copy-note="site-footer-note" aria-label="メールアドレスをコピー" title="メールアドレスをコピー"><img src="img/email.svg" alt="" width="30" height="30" loading="lazy"></button>
+        <a class="site-footer-icon" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="img/github.svg" alt="" width="30" height="30" loading="lazy"></a>
+        <a class="site-footer-icon" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img class="site-footer-scholar" src="img/google-scholar.svg" alt="" width="32" height="32" loading="lazy"></a>
+    </p>
+    <p class="site-footer-note" id="site-footer-note" aria-live="polite"></p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
+
+            function markCopied() {
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (note) note.textContent = text;
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(note || button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797520572"></script>
+
+</body>
+
+</html>

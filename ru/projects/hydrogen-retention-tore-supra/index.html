@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "\u0417\u0430\u043a\u0440\u044b\u0442\u044c", "copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e: {text}", "done": "\u0413\u043e\u0442\u043e\u0432\u043e", "lightbox_label": "\u0423\u0432\u0435\u043b\u0438\u0447\u0435\u043d\u043d\u043e\u0435 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435", "lightbox_next": "\u0421\u043b\u0435\u0434\u0443\u044e\u0449\u0435\u0435 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435", "lightbox_prev": "\u041f\u0440\u0435\u0434\u044b\u0434\u0443\u0449\u0435\u0435 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435", "pause": "\u041f\u0430\u0443\u0437\u0430", "play": "\u0412\u043e\u0441\u043f\u0440\u043e\u0438\u0437\u0432\u0435\u0441\u0442\u0438", "pubs_corresponding": "\u0410\u0432\u0442\u043e\u0440 \u0434\u043b\u044f \u043f\u0435\u0440\u0435\u043f\u0438\u0441\u043a\u0438", "pubs_corrigendum": "\u0438\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435", "pubs_enlarged_figure": "\u0423\u0432\u0435\u043b\u0438\u0447\u0435\u043d\u043d\u044b\u0439 \u0440\u0438\u0441\u0443\u043d\u043e\u043a", "pubs_open_doi": "\u043e\u0442\u043a\u0440\u044b\u0442\u044c DOI", "pubs_patent": "\u043f\u0430\u0442\u0435\u043d\u0442", "pubs_read_online": "\u0447\u0438\u0442\u0430\u0442\u044c \u043e\u043d\u043b\u0430\u0439\u043d", "theme_dark": "\u0422\u0451\u043c\u043d\u0430\u044f \u0442\u0435\u043c\u0430", "theme_light": "\u0421\u0432\u0435\u0442\u043b\u0430\u044f \u0442\u0435\u043c\u0430"};</script>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>Накопление водорода в плитках Tore Supra | Арсений Кузьмин</title>
+    <link rel="canonical" href="https://arseniykuzmin.github.io/ru/projects/hydrogen-retention-tore-supra/">
+    <link rel="alternate" href="https://queezz.github.io/ru/projects/hydrogen-retention-tore-supra/">
+
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/projects/hydrogen-retention-tore-supra/">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/projects/hydrogen-retention-tore-supra/">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/projects/hydrogen-retention-tore-supra/">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/projects/hydrogen-retention-tore-supra/">
+
+    
+    <meta name="description" content="Сколько водорода осталось в двух плитках стенки токамака Tore Supra и как глубоко он проник.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Арсений Кузьмин">
+    <meta property="og:locale" content="ru_RU">
+
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:title" content="Накопление водорода в плитках Tore Supra">
+    <meta property="og:description" content="Сколько водорода осталось в двух плитках стенки токамака Tore Supra и как глубоко он проник.">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-hydrogen-retention-tore-supra.jpg?v=1797520572">
+    <meta property="og:image:width" content="1008">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Плитка с внутренней стенки токамака Tore Supra в разрезе, со шкалой глубины: 95 % захваченного топлива сосредоточено в поверхностном слое, а 5 % распределено по плитке на глубину до 9 мм.">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797520572">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles/project.css?v=1797520572" />
+
+</head>
+
+<body>
+<a class="skip-link" href="ru/projects/hydrogen-retention-tore-supra/#content">Перейти к содержанию</a>
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/ru/index.html">Арсений Кузьмин</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top hidden>
+            Проекты
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Меню">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="Основная навигация">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/ru/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Проекты</a></li>
+                <li><a href="/ru/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Публикации</a></li>
+                <li><a href="/ru/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Конференции</a></li>
+                <li><a href="/ru/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>Резюме</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="Язык"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9s1.2-6.5 3.6-9z"/></svg><span class="visually-hidden">Язык: </span><span class="lang-current-short" aria-hidden="true">RU</span><span class="lang-current-name">Русский</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/projects/hydrogen-retention-tore-supra/" hreflang="en" lang="en">English</a></li>
+
+                            <li><a href="/ru/projects/hydrogen-retention-tore-supra/" hreflang="ru" lang="ru" aria-current="page">Русский</a></li>
+
+                            <li><a href="/ja/projects/hydrogen-retention-tore-supra/" hreflang="ja" lang="ja">日本語</a></li>
+
+                        </ul>
+                    </details>
+                </li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Переключить тему"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
+    if (toggleButton) {
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+    setupLanguageMenu();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797520572"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Наверх" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">Наверх</span>
+    </button>
+
+
+<div class="main-content" id="content" tabindex="-1">
+    
+    <section class="project-detail-page">
+        <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Подробнее</button>
+        <div class="project-shell">
+            <aside class="project-rail project-rail--left">
+                <a class="rail-back" href="/ru/projects.html#hydrogen-retention-tore-supra">← Все проекты</a>
+                <nav aria-label="Проекты">
+                    <ul class="rail-project-list">
+
+                        <li><a href="/ru/projects/boron-powder-plasma-sputtering/">Плазменное распыление порошка бора</a></li>
+
+                        <li><a href="/ru/projects/fulcher-alpha-analizer/">Анализатор излучения полосы Фулчера-α</a></li>
+
+                        <li><a href="/ru/projects/pihti-setup/">Экспериментальная установка PIHTI</a></li>
+
+                        <li><a href="/ru/projects/plasma-device-control-unit/">Блок управления плазменной установкой</a></li>
+
+                        <li><a href="/ru/projects/hydrogen-molecule-spectroscopy/">Спектроскопия молекул водорода</a></li>
+
+                        <li><a href="/ru/projects/cell-adhesion-study/">Измерение адгезии клеток</a></li>
+
+                        <li><a href="/ru/projects/echelle-spectrometer-gui/">Обработка изображений эшелле-спектрометра</a></li>
+
+                        <li><a href="/ru/projects/carbon-impurity-flow-lhd/">Потоки углеродной примеси в LHD</a></li>
+
+                        <li><a href="/ru/projects/quest-permeation-experiments/">Эксперименты по проникновению водорода на QUEST</a></li>
+
+                        <li><a href="/ru/projects/x-ray-filter-inspection/">Рентгеновский фильтр для неразрушающего контроля</a></li>
+
+                        <li><a href="/ru/projects/deposition-device/">Установка для осаждения плёнок W–C</a></li>
+
+                        <li><a href="/ru/projects/wc-film-growth-model/">Модель роста плёнок вольфрам–углерод</a></li>
+
+                        <li><a href="/ru/projects/oxygen-effect-hydrogen-retention/">Влияние кислорода на накопление водорода в графитах</a></li>
+
+                        <li><a href="/ru/projects/seawater-desalination-device/">Опреснитель морской воды</a></li>
+
+                        <li><a href="/ru/projects/oxygen-removal-graphite-wall/">Удаление кислорода с графитовой стенки</a></li>
+
+                        <li><a href="/ru/projects/hydrogen-retention-tore-supra/" class="is-active" aria-current="page">Накопление водорода в плитках Tore Supra</a></li>
+
+                    </ul>
+                </nav>
+            </aside>
+
+            <main class="project-main">
+                <div class="project-mobile-actions">
+                    <a href="/ru/projects.html#hydrogen-retention-tore-supra" class="back-link back-link--mobile">← Проекты</a>
+                </div>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Анализ материалов</p><h1 class="project-title">Накопление водорода в плитках Tore Supra</h1><p class="project-subtitle">Сколько водорода осталось в двух плитках стенки токамака Tore Supra и как глубоко он проник.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Плитка с внутренней стенки токамака Tore Supra в разрезе, со шкалой глубины: 95 % захваченного топлива сосредоточено в поверхностном слое, а 5 % распределено по плитке на глубину до 9 мм." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797520572" width="960"/><img alt="Плитка с внутренней стенки токамака Tore Supra в разрезе, со шкалой глубины: 95 % захваченного топлива сосредоточено в поверхностном слое, а 5 % распределено по плитке на глубину до 9 мм." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-retention-tore-supra-dark.webp?v=1797520572" width="960"/><figcaption>Срезы, взятые с разной глубины плиток стенки, нагревали, чтобы выгнать захваченный газ. Большая часть дейтерия — термоядерного топлива — находилась у поверхности, но около 5 % было в объёме, и даже срез с глубины 7,5–9 мм содержал его. Сами ионы плазмы с энергией около 100 эВ тормозятся на глубине нескольких нанометров. Глубина показана в масштабе, атомы — схематично.
+</figcaption></figure><article class="project-body"><p>Стенка термоядерной установки удерживает часть водородного топлива. Для
+магистерской диссертации я искал его в двух графитовых плитках токамака Tore
+Supra. Большая часть дейтерия находилась в отложениях на плитках и в верхнем
+поверхностном слое. Но часть его продиффундировала в графит на миллиметры:
+даже в самых глубоких срезах, взятых на 7,5–9 мм ниже поверхности, ещё был
+дейтерий.</p></article></section><section class="project-more"><p>Плитки № 14 и № 20 были взяты с бампера на внутреннем обводе тора и простояли в установке
+несколько плазменных кампаний, с 1995 по 1999 год.</p>
+<p>Взгляд со стороны плазмы — в работе <a href="https://doi.org/10.1016/j.jnucmat.2004.10.160">Tsitrone et al., J. Nucl. Mater. 337–339 (2005) 539</a>: в разрядах длительностью до шести минут стенка продолжала поглощать дейтерий без признаков насыщения.</p>
+<h2 id="условия-облучения">Условия облучения</h2>
+<p>Чему подвергались плитки:</p>
+<table>
+<thead>
+<tr>
+<th>Величина</th>
+<th>Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Поток ионов</td>
+<td>(1–2) × 10¹⁹ м⁻² с⁻¹</td>
+</tr>
+<tr>
+<td>Энергия ионов</td>
+<td>около 100 эВ</td>
+</tr>
+<tr>
+<td>Температура плиток</td>
+<td>500–600 К</td>
+</tr>
+</tbody>
+</table>
+<h3 id="кондиционирование-тлеющим-разрядом-в-he">Кондиционирование тлеющим разрядом в He</h3>
+<p>Внутренняя стенка также облучалась ионами гелия более чем в 20 тлеющих
+разрядах:</p>
+<table>
+<thead>
+<tr>
+<th>Величина</th>
+<th>Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Энергия He⁺</td>
+<td>около 200 эВ</td>
+</tr>
+<tr>
+<td>Поток He⁺</td>
+<td>6 × 10¹⁷ м⁻² с⁻¹</td>
+</tr>
+</tbody>
+</table></section><h2 class="project-section-title" id="галерея">Галерея</h2><div class="gallery"><figure><button aria-label="Увеличить: Первая стенка Tore Supra (CEA Cadarache) и две изученные нами плитки — так, как они показаны в моей магистерской диссертации 2008 года." class="thumb" type="button"><img alt="" data-full="/projects/hydrogen-retention-tore-supra/ToreSupra.png" decoding="async" height="534" loading="lazy" src="generated/pages/projects/hydrogen-retention-tore-supra/ToreSupra.png.webp?v=1797520572" width="673"/></button><figcaption>Первая стенка Tore Supra (CEA Cadarache) и две изученные нами плитки — так, как они показаны в моей магистерской диссертации 2008 года.
+</figcaption></figure><figure><button aria-label="Увеличить: Фрагмент покрытия на плитке в сканирующем электронном микроскопе." class="thumb" type="button"><img alt="" decoding="async" height="675" loading="lazy" src="/projects/hydrogen-retention-tore-supra/sem_1.jpg" width="483"/></button><figcaption>Фрагмент покрытия на плитке в сканирующем электронном микроскопе.
+</figcaption></figure><figure><button aria-label="Увеличить: Водород (закрашенные символы) и дейтерий (пустые символы) в двух плитках в зависимости от глубины среза. Под поверхностью дейтерия примерно в сто раз меньше, но он есть в каждом срезе." class="thumb" type="button"><img alt="" decoding="async" height="344" loading="lazy" src="/projects/hydrogen-retention-tore-supra/tds_summary.jpg" width="408"/></button><figcaption>Водород (закрашенные символы) и дейтерий (пустые символы) в двух плитках в зависимости от глубины среза. Под поверхностью дейтерия примерно в сто раз меньше, но он есть в каждом срезе.</figcaption></figure></div></div>
+
+                
+                <section class="project-end" aria-labelledby="project-end-title">
+                    <h2 class="project-section-title" id="project-end-title">Статьи и ссылки</h2>
+                    <ul>
+
+                        <li><a href="/ru/publications.html#paper-10-1016-j-jnucmat-2009-01-118">Deuterium trapping in carbon fiber composites exposed to D plasma</a> <small>JNM 2009</small></li>
+
+                        <li><a href="/ru/publications.html#paper-10-1088-1742-6596-516-1-012026">Hydrogen retention in volumetric CFC structure</a> <small>JPConf 2014</small></li>
+
+                        <li><a href="/ru/publications.html#paper-10-21517-0202-3822-2009-32-3-30-34">Study of hydrogen isotope capture and retention in the first wall tiles of Tore Supra tokamak</a> <small>VANT 2009</small></li>
+
+
+
+                    </ul>
+                </section>
+
+                <nav class="project-next" aria-label="Другие проекты">
+                    <a class="project-next-card" href="/ru/projects/boron-powder-plasma-sputtering/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/boron-powder-plasma-sputtering.webp?v=1797520572" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/boron-powder-plasma-sputtering-dark.webp?v=1797520572" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>Следующий проект</small>
+                            <strong>Плазменное распыление порошка бора</strong>
+                            <span>Источник плазменного распыления для осаждения плёнок бора и исследования поверхности in situ.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="/ru/projects.html#hydrogen-retention-tore-supra">Все проекты: 16</a>
+                </nav>
+            </main>
+
+            <aside class="project-rail project-rail--right">
+                <div class="rail-card">
+                    <p class="rail-card-label">Категория</p>
+                    <p class="rail-card-value">Анализ материалов</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Сведения</p>
+
+                    <p class="rail-card-label">Период</p>
+                    <p class="rail-card-value">2007–2009</p>
+
+
+
+                </div>
+
+
+
+                <div class="rail-card rail-card--papers">
+                    <p class="rail-card-label">Публикации</p>
+                    <div class="rail-paper-list">
+
+                        <div class="rail-paper-item">
+                            <a href="/ru/publications.html#paper-10-1016-j-jnucmat-2009-01-118" title="Deuterium trapping in carbon fiber composites exposed to D plasma">JNM 2009</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="/ru/publications.html#paper-10-1088-1742-6596-516-1-012026" title="Hydrogen retention in volumetric CFC structure">JPConf 2014</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="/ru/publications.html#paper-10-21517-0202-3822-2009-32-3-30-34" title="Study of hydrogen isotope capture and retention in the first wall tiles of Tore Supra tokamak">VANT 2009</a>
+
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <nav class="rail-outline" aria-label="На этой странице">
+                    <p class="rail-outline-title">На этой странице</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ru/projects/hydrogen-retention-tore-supra/#условия-облучения">Условия облучения</a></li>
+
+                        <li class="lvl-3"><a href="/ru/projects/hydrogen-retention-tore-supra/#кондиционирование-тлеющим-разрядом-в-he">Кондиционирование тлеющим разрядом в He</a></li>
+
+                        <li class="lvl-2"><a href="/ru/projects/hydrogen-retention-tore-supra/#галерея">Галерея</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+
+        <div class="project-drawer" id="projectDetailsDrawer" aria-hidden="true">
+            <button class="project-drawer-backdrop" type="button" data-project-drawer-close aria-label="Закрыть сведения о проекте"></button>
+            <aside class="project-drawer-sheet" role="dialog" aria-modal="true" aria-labelledby="projectDetailsTitle" tabindex="-1">
+                <div class="project-drawer-header">
+                    <h2 id="projectDetailsTitle">О проекте</h2>
+                    <button class="project-drawer-close" type="button" data-project-drawer-close aria-label="Закрыть сведения о проекте">&times;</button>
+                </div>
+                <div class="rail-card">
+                    <p class="rail-card-label">Категория</p>
+                    <p class="rail-card-value">Анализ материалов</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Сведения</p>
+
+                    <p class="rail-card-label">Период</p>
+                    <p class="rail-card-value">2007–2009</p>
+
+
+
+                </div>
+
+
+
+                <div class="rail-card rail-card--papers">
+                    <p class="rail-card-label">Публикации</p>
+                    <div class="rail-paper-list">
+
+                        <div class="rail-paper-item">
+                            <a href="/ru/publications.html#paper-10-1016-j-jnucmat-2009-01-118" title="Deuterium trapping in carbon fiber composites exposed to D plasma">JNM 2009</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="/ru/publications.html#paper-10-1088-1742-6596-516-1-012026" title="Hydrogen retention in volumetric CFC structure">JPConf 2014</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="/ru/publications.html#paper-10-21517-0202-3822-2009-32-3-30-34" title="Study of hydrogen isotope capture and retention in the first wall tiles of Tore Supra tokamak">VANT 2009</a>
+
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <nav class="rail-outline project-drawer-outline" aria-label="На этой странице">
+                    <p class="rail-outline-title">На этой странице</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ru/projects/hydrogen-retention-tore-supra/#условия-облучения">Условия облучения</a></li>
+
+                        <li class="lvl-3"><a href="/ru/projects/hydrogen-retention-tore-supra/#кондиционирование-тлеющим-разрядом-в-he">Кондиционирование тлеющим разрядом в He</a></li>
+
+                        <li class="lvl-2"><a href="/ru/projects/hydrogen-retention-tore-supra/#галерея">Галерея</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+    </section>
+
+</div>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/ru/index.html">Арсений Кузьмин</a>, физик-экспериментатор</p>
+    <p class="site-footer-links">
+        <button class="site-footer-icon" type="button" data-copy-text="arseniy.a.kuzmin" data-copy-domain="gmail.com" data-copy-note="site-footer-note" aria-label="Скопировать адрес электронной почты" title="Скопировать адрес электронной почты"><img src="img/email.svg" alt="" width="30" height="30" loading="lazy"></button>
+        <a class="site-footer-icon" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="img/github.svg" alt="" width="30" height="30" loading="lazy"></a>
+        <a class="site-footer-icon" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img class="site-footer-scholar" src="img/google-scholar.svg" alt="" width="32" height="32" loading="lazy"></a>
+    </p>
+    <p class="site-footer-note" id="site-footer-note" aria-live="polite"></p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
+
+            function markCopied() {
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (note) note.textContent = text;
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(note || button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797520572"></script>
+
+</body>
+
+</html>

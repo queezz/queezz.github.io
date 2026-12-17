@@ -18,32 +18,42 @@
         })();
     </script>
     <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "Close", "copied": "Copied: {text}", "done": "Done", "lightbox_label": "Enlarged picture", "lightbox_next": "Next image", "lightbox_prev": "Previous image", "pause": "Pause", "play": "Play", "pubs_corresponding": "Corresponding", "pubs_corrigendum": "corrigendum", "pubs_enlarged_figure": "Enlarged figure", "pubs_open_doi": "open DOI", "pubs_patent": "patent", "pubs_read_online": "read online", "theme_dark": "Dark theme", "theme_light": "Light theme"};</script>
     <base href="/">
     <meta charset="UTF-8">
     <title>Echelle Spectrometer Image Processing | Arseniy Kuzmin</title>
     <link rel="canonical" href="https://arseniykuzmin.github.io/projects/echelle-spectrometer-gui/">
     <link rel="alternate" href="https://queezz.github.io/projects/echelle-spectrometer-gui/">
 
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/projects/echelle-spectrometer-gui/">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/projects/echelle-spectrometer-gui/">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/projects/echelle-spectrometer-gui/">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/projects/echelle-spectrometer-gui/">
+
     
     <meta name="description" content="Open PyQt toolchain that turns 2D echelle images into calibrated LHD spectra.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Arseniy Kuzmin">
+    <meta property="og:locale" content="en_US">
+
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Echelle Spectrometer Image Processing">
     <meta property="og:description" content="Open PyQt toolchain that turns 2D echelle images into calibrated LHD spectra.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-echelle-spectrometer-gui.jpg?v=1797502381">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-echelle-spectrometer-gui.jpg?v=1797520572">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797502381">
+    <link rel="stylesheet" href="styles/styles.css?v=1797520572">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797502381" />
+    <link rel="stylesheet" href="styles/project.css?v=1797520572" />
 
 </head>
 
@@ -67,6 +77,22 @@
                 <li><a href="/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Publications</a></li>
                 <li><a href="/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Conferences</a></li>
                 <li><a href="/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="Language"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9s1.2-6.5 3.6-9z"/></svg><span class="visually-hidden">Language: </span><span class="lang-current-short" aria-hidden="true">EN</span><span class="lang-current-name">English</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/projects/echelle-spectrometer-gui/" hreflang="en" lang="en" aria-current="page">English</a></li>
+
+                            <li><a href="/ru/projects/echelle-spectrometer-gui/" hreflang="ru" lang="ru">Русский</a></li>
+
+                            <li><a href="/ja/projects/echelle-spectrometer-gui/" hreflang="ja" lang="ja">日本語</a></li>
+
+                        </ul>
+                    </details>
+                </li>
                 <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Switch theme"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
             </ul>
         </nav>
@@ -107,8 +133,9 @@ function applyStoredOrSystemTheme() {
 function updateToggleIcon() {
     const toggleButton = document.getElementById('darkModeToggle');
     const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
     if (toggleButton) {
-        const action = isDark ? 'Light theme' : 'Dark theme';
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
         toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
         toggleButton.querySelector('.theme-label').textContent = action;
         toggleButton.setAttribute('aria-label', action);
@@ -204,10 +231,26 @@ function setupHeaderScrollTitle() {
     window.addEventListener('resize', updateHeaderHeight);
 }
 
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
 function initNavbarChrome() {
     setupDarkModeToggle();
     setupPrimaryNav();
     setupHeaderScrollTitle();
+    setupLanguageMenu();
 }
 
 if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
@@ -216,7 +259,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797502381"></script>
+    <script src="scripts/scroltotop.js?v=1797520572"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -231,7 +274,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
         <div class="project-shell">
             <aside class="project-rail project-rail--left">
-                <a class="rail-back" href="projects.html#echelle-spectrometer-gui">&larr; All projects</a>
+                <a class="rail-back" href="projects.html#echelle-spectrometer-gui">← All projects</a>
                 <nav aria-label="Projects">
                     <ul class="rail-project-list">
 
@@ -273,9 +316,9 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
             <main class="project-main">
                 <div class="project-mobile-actions">
-                    <a href="projects.html#echelle-spectrometer-gui" class="back-link back-link--mobile">&larr; Projects</a>
+                    <a href="projects.html#echelle-spectrometer-gui" class="back-link back-link--mobile">← Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Analysis software</p><h1 class="project-title">Echelle Spectrometer Image Processing</h1><p class="project-subtitle">From raw 2D echelle frames to calibrated spectra, for the LHD divertor spectrometer.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/echelle-spectrometer-gui.webp?v=1797502381" width="960"/><img alt="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/echelle-spectrometer-gui-dark.webp?v=1797502381" width="960"/><figcaption>A real frame from the LHD spectrometer with its 28 curved orders, colored by wavelength, and the single spectrum the software makes of it. The intensity scale is logarithmic.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Analysis software</p><h1 class="project-title">Echelle Spectrometer Image Processing</h1><p class="project-subtitle">From raw 2D echelle frames to calibrated spectra, for the LHD divertor spectrometer.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/echelle-spectrometer-gui.webp?v=1797520572" width="960"/><img alt="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/echelle-spectrometer-gui-dark.webp?v=1797520572" width="960"/><figcaption>A real frame from the LHD spectrometer with its 28 curved orders, colored by wavelength, and the single spectrum the software makes of it. The intensity scale is logarithmic.
 </figcaption></figure><article class="project-body"><p>An echelle spectrometer packs a wide, high-resolution spectrum into a 2D
 image of curved diffraction orders. Getting calibrated spectra out of it means
 finding the orders, calibrating wavelength, and extracting every order
@@ -298,7 +341,7 @@ for processing raw spectrometer images, and has grown into an open package.</p><
 </ul>
 <p>Its output feeds the downstream analysis, including the
 <a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a>. Released
-versions are archived on Zenodo with a DOI.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: The single-frame viewer with a raw LHD frame and the spectra extracted from it." class="thumb" type="button"><img alt="" data-full="/img/echellegui.png" decoding="async" height="929" loading="lazy" src="generated/pages/img/echellegui.png.webp?v=1797502381" width="999"/></button><figcaption>The single-frame viewer with a raw LHD frame and the spectra extracted from it.</figcaption></figure></div></div>
+versions are archived on Zenodo with a DOI.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: The single-frame viewer with a raw LHD frame and the spectra extracted from it." class="thumb" type="button"><img alt="" data-full="/img/echellegui.png" decoding="async" height="929" loading="lazy" src="generated/pages/img/echellegui.png.webp?v=1797520572" width="999"/></button><figcaption>The single-frame viewer with a raw LHD frame and the spectra extracted from it.</figcaption></figure></div></div>
 
                 
                 <section class="project-end" aria-labelledby="project-end-title">
@@ -320,9 +363,9 @@ versions are archived on Zenodo with a DOI.</p></section><h2 class="project-sect
                     <a class="project-next-card" href="projects/carbon-impurity-flow-lhd/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/carbon-impurity-flow-lhd.webp?v=1797502381" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/carbon-impurity-flow-lhd.webp?v=1797520572" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/carbon-impurity-flow-lhd-dark.webp?v=1797502381" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/carbon-impurity-flow-lhd-dark.webp?v=1797520572" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -460,7 +503,7 @@ versions are archived on Zenodo with a DOI.</p></section><h2 class="project-sect
             var note = document.getElementById(button.getAttribute('data-copy-note') || '');
 
             function markCopied() {
-                if (note) note.textContent = 'Copied: ' + text;
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
                 button.dataset.copied = 'true';
                 window.setTimeout(function () {
                     delete button.dataset.copied;
@@ -510,7 +553,7 @@ versions are archived on Zenodo with a DOI.</p></section><h2 class="project-sect
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797502381"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797520572"></script>
 
 </body>
 
