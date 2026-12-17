@@ -20,7 +20,7 @@
     <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
     <base href="/">
     <meta charset="UTF-8">
-    <title>Hydrogen Molecule Spectroscopy</title>
+    <title>Hydrogen Molecule Spectroscopy | Arseniy Kuzmin</title>
     <link rel="canonical" href="https://arseniykuzmin.github.io/projects/hydrogen-molecule-spectroscopy/">
     <link rel="alternate" href="https://queezz.github.io/projects/hydrogen-molecule-spectroscopy/">
 
@@ -30,24 +30,25 @@
     <meta property="og:site_name" content="Arseniy Kuzmin">
     <meta property="og:title" content="Hydrogen Molecule Spectroscopy">
     <meta property="og:description" content="Two-temperature ro-vibrational populations of H₂ and D₂ in the LHD divertor, from Fulcher-α spectra.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-hydrogen-molecule-spectroscopy.jpg?v=1797472552">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-hydrogen-molecule-spectroscopy.jpg?v=1797483758">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Slowly spinning cold hydrogen molecules give few red lines, fast spinning hot ones give many. Both are present at once, at 750 K and 4170 K.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797472552">
+    <link rel="stylesheet" href="styles/styles.css?v=1797483758">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797472552" />
+    <link rel="stylesheet" href="styles/project.css?v=1797483758" />
 
 </head>
 
 <body>
+<a class="skip-link" href="projects/hydrogen-molecule-spectroscopy/#content">Skip to content</a>
 
 
 <header class="site-header">
@@ -62,11 +63,11 @@
         </button>
         <nav class="primary-nav" aria-label="Primary">
             <ul class="nav-menu" id="primary-menu">
-                <li><a href="/index.html">About</a></li>
-                <li><a href="/conferences.html">Conferences</a></li>
-                <li><a href="/publications.html">Publications</a></li>
-                <li><a href="/projects.html" class="is-active" aria-current="page">Projects</a></li>
-                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Toggle dark mode">🌙</button></li>
+                <li><a href="/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Projects</a></li>
+                <li><a href="/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Publications</a></li>
+                <li><a href="/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Conferences</a></li>
+                <li><a href="/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Switch theme"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
             </ul>
         </nav>
     </div>
@@ -107,7 +108,11 @@ function updateToggleIcon() {
     const toggleButton = document.getElementById('darkModeToggle');
     const isDark = document.documentElement.classList.contains('dark-mode');
     if (toggleButton) {
-        toggleButton.textContent = isDark ? '🌝' : '🌚';
+        const action = isDark ? 'Light theme' : 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
     }
 }
 
@@ -211,7 +216,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797472552"></script>
+    <script src="scripts/scroltotop.js?v=1797483758"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -219,7 +224,8 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
         <span class="scroll-to-top-label">Back to top</span>
     </button>
 
-<div class="main-content">
+
+<div class="main-content" id="content" tabindex="-1">
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
@@ -229,7 +235,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <nav aria-label="Projects">
                     <ul class="rail-project-list">
 
-                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron powder plasma sputtering</a></li>
+                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
 
                         <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
 
@@ -249,17 +255,17 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
                         <li><a href="projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
 
-                        <li><a href="projects/deposition-device/">W-C Deposition Device</a></li>
+                        <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
 
-                        <li><a href="projects/wc-film-growth-model/">Tungsten-Carbon Film Growth Model</a></li>
+                        <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
 
                         <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
 
-                        <li><a href="projects/seawater-desalination-device/">Sea Water Desalination Device</a></li>
+                        <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
 
                         <li><a href="projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
 
-                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore-Supra Tiles</a></li>
+                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
 
                     </ul>
                 </nav>
@@ -269,7 +275,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="project-mobile-actions">
                     <a href="projects.html#hydrogen-molecule-spectroscopy" class="back-link back-link--mobile">&larr; Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Molecular spectroscopy</p><h1 class="project-title">Hydrogen Molecule Spectroscopy</h1><p class="project-subtitle">Ro-vibrational populations of H₂ and D₂ in the LHD divertor from Fulcher-α emission.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Slowly spinning cold hydrogen molecules give few red lines, fast spinning hot ones give many. Both are present at once, at 750 K and 4170 K." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-molecule-spectroscopy.webp?v=1797472552" width="960"/><img alt="Slowly spinning cold hydrogen molecules give few red lines, fast spinning hot ones give many. Both are present at once, at 750 K and 4170 K." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-molecule-spectroscopy-dark.webp?v=1797472552" width="960"/><figcaption>Cold molecules spin slowly and give few lines; hot ones spin fast and give many. Both glow at once in the LHD divertor: 750 K and 4170 K for H₂, from the 2022 corrigendum. The line patterns are calculated.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Molecular spectroscopy</p><h1 class="project-title">Hydrogen Molecule Spectroscopy</h1><p class="project-subtitle">Ro-vibrational populations of H₂ and D₂ in the LHD divertor from Fulcher-α emission.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Slowly spinning cold hydrogen molecules give few red lines, fast spinning hot ones give many. Both are present at once, at 750 K and 4170 K." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-molecule-spectroscopy.webp?v=1797483758" width="960"/><img alt="Slowly spinning cold hydrogen molecules give few red lines, fast spinning hot ones give many. Both are present at once, at 750 K and 4170 K." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-molecule-spectroscopy-dark.webp?v=1797483758" width="960"/><figcaption>Cold molecules spin slowly and give few lines; hot ones spin fast and give many. Both glow at once in the LHD divertor: 750 K and 4170 K for H₂, from the 2022 corrigendum. The line patterns are calculated.
 </figcaption></figure><article class="project-body"><p>Molecular hydrogen in the edge of a fusion plasma is far from thermal
 equilibrium, and its emission carries the record of how it got there. With
 colleagues at Kyoto University and NIFS I study the population distribution
@@ -287,10 +293,10 @@ high rotational quantum numbers.</p>
 <h2 id="how-the-populations-follow-the-plasma">How the populations follow the plasma</h2>
 <p>A thousand divertor spectra, analyzed with a coronal model and Bayesian
 inference, show how the two-temperature picture moves with plasma
-parameters. The lower rotational temperature rises nearly linearly with
-electron density; the higher temperatures and the mixing fraction barely
-change. With higher density, all the temperatures and the share of the hot
-component increase together.</p>
+parameters. The lower rotational temperature responds most: it rises nearly
+linearly with electron density. The higher temperatures and the share of the
+hot component change only slightly, but in the same direction: with higher
+density they all increase together.</p>
 <h2 id="testing-the-atomic-data">Testing the atomic data</h2>
 <p>Quantitative molecular spectroscopy is only as good as its rate data, and
 the available datasets are sparse and not always consistent. Building a
@@ -298,7 +304,41 @@ collisional-radiative model for H₂ and comparing its vibronic populations
 with measured ones across many levels turns the LHD data into an
 experimental check on such a dataset.</p>
 <p>The Boltzmann-plot and coronal-model analysis is available as an open
-package: see the <a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a>.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><div class="thumb"><img alt="" decoding="async" height="2542" loading="lazy" src="/img/fulcheralpha.png" width="2649"/></div><figcaption>Fulcher-α spectra of H₂ and D₂ measured in LHD, with the Q-branch lines labelled.</figcaption></figure></div></div>
+package: see the <a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a>.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: Fulcher-α spectra of H₂ and D₂ measured in LHD, with the Q-branch lines labeled." class="thumb" type="button"><img alt="" data-full="/img/fulcheralpha.png" decoding="async" height="2542" loading="lazy" src="generated/pages/img/fulcheralpha.png.webp?v=1797483758" width="2649"/></button><figcaption>Fulcher-α spectra of H₂ and D₂ measured in LHD, with the Q-branch lines labeled.</figcaption></figure></div></div>
+
+                
+                <section class="project-end" aria-labelledby="project-end-title">
+                    <h2 class="project-section-title" id="project-end-title">Papers and links</h2>
+                    <ul>
+
+                        <li><a href="publications.html#paper-10-1016-j-jqsrt-2021-107592">Ro-vibrational population distribution in the ground state of hydrogen isotopologues in LHD peripheral plasmas deduced from emission spectroscopy</a> <small>JQSRT 2021</small></li>
+
+                        <li><a href="publications.html#paper-10-1016-j-jqsrt-2023-108751">Plasma-parameter dependence of ro-vibrational temperatures for H₂ in LHD divertor</a> <small>JQSRT 2023</small></li>
+
+                        <li><a href="publications.html#paper-10-1063-5-0220933">Experimental validation of a collision-radiation dataset for molecular hydrogen in plasmas</a> <small>PoP 2024</small></li>
+
+
+
+                    </ul>
+                </section>
+
+                <nav class="project-next" aria-label="More projects">
+                    <a class="project-next-card" href="projects/cell-adhesion-study/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/cell-adhesion-study.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/cell-adhesion-study-dark.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>Next project</small>
+                            <strong>Cell Adhesion Study</strong>
+                            <span>Shaking a dish of cells under a microscope to estimate how strongly each one adheres.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="projects.html#hydrogen-molecule-spectroscopy">All 16 projects</a>
+                </nav>
             </main>
 
             <aside class="project-rail project-rail--right">
@@ -434,10 +474,73 @@ package: see the <a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission 
 
 </div>
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"></script>
-  <script defer src="scripts/project_detail_ui.js?v=1797472552"></script>
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/index.html">Arseniy Kuzmin</a>, experimental physicist</p>
+    <p class="site-footer-links">
+        <span class="email-hint"><button class="email-user-copy" type="button" data-copy-text="arseniy.a.kuzmin" aria-label="Copy email username">arseniy.a.kuzmin</button> at gmail</span>
+        <a href="https://github.com/queezz" target="_blank" rel="noopener noreferrer"><img src="img/github.svg" alt="" width="22" height="22" loading="lazy">GitHub</a>
+        <a href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><img src="img/google-scholar.svg" alt="" width="22" height="22" loading="lazy">Google Scholar</a>
+    </p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('.email-user-copy[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+
+            function markCopied() {
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797483758"></script>
 
 </body>
 

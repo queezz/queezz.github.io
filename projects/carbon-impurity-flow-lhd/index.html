@@ -20,7 +20,7 @@
     <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
     <base href="/">
     <meta charset="UTF-8">
-    <title>Carbon Impurity Flow in LHD</title>
+    <title>Carbon Impurity Flow in LHD | Arseniy Kuzmin</title>
     <link rel="canonical" href="https://arseniykuzmin.github.io/projects/carbon-impurity-flow-lhd/">
     <link rel="alternate" href="https://queezz.github.io/projects/carbon-impurity-flow-lhd/">
 
@@ -30,24 +30,25 @@
     <meta property="og:site_name" content="Arseniy Kuzmin">
     <meta property="og:title" content="Carbon Impurity Flow in LHD">
     <meta property="og:description" content="Doppler-shift measurements of carbon ion flows in the stochastic edge and divertor legs of LHD.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-carbon-impurity-flow-lhd.jpg?v=1797472552">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-carbon-impurity-flow-lhd.jpg?v=1797483758">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="A carbon ion in the edge of the twisted LHD plasma runs away from a spectrometer. Its blue light arrives slightly redder, and the shift gives 27 km/s.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797472552">
+    <link rel="stylesheet" href="styles/styles.css?v=1797483758">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797472552" />
+    <link rel="stylesheet" href="styles/project.css?v=1797483758" />
 
 </head>
 
 <body>
+<a class="skip-link" href="projects/carbon-impurity-flow-lhd/#content">Skip to content</a>
 
 
 <header class="site-header">
@@ -62,11 +63,11 @@
         </button>
         <nav class="primary-nav" aria-label="Primary">
             <ul class="nav-menu" id="primary-menu">
-                <li><a href="/index.html">About</a></li>
-                <li><a href="/conferences.html">Conferences</a></li>
-                <li><a href="/publications.html">Publications</a></li>
-                <li><a href="/projects.html" class="is-active" aria-current="page">Projects</a></li>
-                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Toggle dark mode">🌙</button></li>
+                <li><a href="/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Projects</a></li>
+                <li><a href="/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Publications</a></li>
+                <li><a href="/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Conferences</a></li>
+                <li><a href="/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Switch theme"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
             </ul>
         </nav>
     </div>
@@ -107,7 +108,11 @@ function updateToggleIcon() {
     const toggleButton = document.getElementById('darkModeToggle');
     const isDark = document.documentElement.classList.contains('dark-mode');
     if (toggleButton) {
-        toggleButton.textContent = isDark ? '🌝' : '🌚';
+        const action = isDark ? 'Light theme' : 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
     }
 }
 
@@ -211,7 +216,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797472552"></script>
+    <script src="scripts/scroltotop.js?v=1797483758"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -219,7 +224,8 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
         <span class="scroll-to-top-label">Back to top</span>
     </button>
 
-<div class="main-content">
+
+<div class="main-content" id="content" tabindex="-1">
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
@@ -229,7 +235,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <nav aria-label="Projects">
                     <ul class="rail-project-list">
 
-                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron powder plasma sputtering</a></li>
+                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
 
                         <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
 
@@ -249,17 +255,17 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
                         <li><a href="projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
 
-                        <li><a href="projects/deposition-device/">W-C Deposition Device</a></li>
+                        <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
 
-                        <li><a href="projects/wc-film-growth-model/">Tungsten-Carbon Film Growth Model</a></li>
+                        <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
 
                         <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
 
-                        <li><a href="projects/seawater-desalination-device/">Sea Water Desalination Device</a></li>
+                        <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
 
                         <li><a href="projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
 
-                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore-Supra Tiles</a></li>
+                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
 
                     </ul>
                 </nav>
@@ -269,7 +275,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="project-mobile-actions">
                     <a href="projects.html#carbon-impurity-flow-lhd" class="back-link back-link--mobile">&larr; Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Spectroscopy analysis</p><h1 class="project-title">Carbon Impurity Flow in LHD</h1><p class="project-subtitle">Doppler-shift measurements of carbon ion flows in the stochastic edge of the Large Helical Device.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A carbon ion in the edge of the twisted LHD plasma runs away from a spectrometer. Its blue light arrives slightly redder, and the shift gives 27 km/s." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/carbon-impurity-flow-lhd.webp?v=1797472552" width="960"/><img alt="A carbon ion in the edge of the twisted LHD plasma runs away from a spectrometer. Its blue light arrives slightly redder, and the shift gives 27 km/s." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/carbon-impurity-flow-lhd-dark.webp?v=1797472552" width="960"/><figcaption>Carbon ions stream away from the observer toward the divertor, so their light shifts to the red. The shift of a C²⁺ line, 0.04 nm, gives about 27 km/s; line width and shift are drawn to scale. The plasma shape and the line of sight are computed for LHD.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Spectroscopy analysis</p><h1 class="project-title">Carbon Impurity Flow in LHD</h1><p class="project-subtitle">Doppler-shift measurements of carbon ion flows in the stochastic edge of the Large Helical Device.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A carbon ion in the edge of the twisted LHD plasma runs away from a spectrometer. Its blue light arrives slightly redder, and the shift gives 27 km/s." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/carbon-impurity-flow-lhd.webp?v=1797483758" width="960"/><img alt="A carbon ion in the edge of the twisted LHD plasma runs away from a spectrometer. Its blue light arrives slightly redder, and the shift gives 27 km/s." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/carbon-impurity-flow-lhd-dark.webp?v=1797483758" width="960"/><figcaption>Carbon ions stream away from the observer toward the divertor, so their light shifts to the red. The shift of a C²⁺ line, 0.04 nm, gives about 27 km/s; line width and shift are drawn to scale. The plasma shape and the line of sight are computed for LHD.
 </figcaption></figure><article class="project-body"><p>As a research fellow at the National Institute for Fusion Science I measured
 how carbon impurity ions move in the edge of the Large Helical Device
 (<a href="https://en.wikipedia.org/wiki/Large_Helical_Device" rel="noopener noreferrer" target="_blank">LHD</a>):
@@ -304,7 +310,7 @@ one. In the simulation carbon runs away from the spectrometer in the left leg
 and toward it in the right leg, so the two Doppler shifts nearly cancel. That
 is only part of the answer: the left leg alone would give 6 km/s, against the
 measured 27.</p>
-<figure class="md-figure"><img alt="Left: three cuts of the twisted LHD plasma, crossed by the spectrometer's straight line of sight at points 1, 2 and 3. Right: with the cuts turned upright, the same points lie on a curve from the left divertor leg to the right one." class="theme-light" decoding="async" height="1000" loading="lazy" src="/projects/carbon-impurity-flow-lhd/line-of-sight.jpg" width="1600"/><img alt="Left: three cuts of the twisted LHD plasma, crossed by the spectrometer's straight line of sight at points 1, 2 and 3. Right: with the cuts turned upright, the same points lie on a curve from the left divertor leg to the right one." class="theme-dark" decoding="async" height="1000" loading="lazy" src="/projects/carbon-impurity-flow-lhd/line-of-sight-dark.jpg" width="1600"/><figcaption>The plasma turns by 5° for every degree around the machine. With all cuts turned upright, as in the 2018 paper, the straight line becomes a curve. Right: the lower end of the plasma, enlarged. In the simulation carbon runs away from the spectrometer at 1 and toward it at 3.</figcaption></figure>
+<figure class="md-figure"><img alt="Left: three cuts of the twisted LHD plasma, crossed by the spectrometer's straight line of sight at points 1, 2 and 3. Right: with the cuts turned upright, the same points lie on a curve from the left divertor leg to the right one." class="theme-light" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/carbon-impurity-flow-lhd/line-of-sight.jpg.webp?v=1797483758" width="1600"/><img alt="Left: three cuts of the twisted LHD plasma, crossed by the spectrometer's straight line of sight at points 1, 2 and 3. Right: with the cuts turned upright, the same points lie on a curve from the left divertor leg to the right one." class="theme-dark" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/carbon-impurity-flow-lhd/line-of-sight-dark.jpg.webp?v=1797483758" width="1600"/><figcaption>The plasma turns by 5° for every degree around the machine. With all cuts turned upright, as in the 2018 paper, the straight line becomes a curve. Right: the lower end of the plasma, enlarged. In the simulation carbon runs away from the spectrometer at 1 and toward it at 3.</figcaption></figure>
 <h2 id="seeing-the-edge-in-3d">Seeing the edge in 3D</h2>
 <p>In parallel, colleagues at NIFS built a multi-channel fiber-array
 spectrometer that views the whole edge layer of LHD at once, from the divertor
@@ -312,7 +318,45 @@ plates to the last closed flux surface. A single-view tomography scheme,
 which assumes the emission is smooth along magnetic field lines because
 parallel transport is so much faster than cross-field transport, turns that
 2D image into a 3D emission distribution for different carbon charge states.
-I contributed to this work as a co-author.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><div class="thumb"><img alt="" decoding="async" height="928" loading="lazy" src="/img/carbonflow.png" width="706"/></div><figcaption>Parallel flow velocity of C⁺, C²⁺ and C³⁺ in the LHD divertor legs against electron density, in hydrogen and deuterium discharges and two magnetic-axis positions. Negative velocity is flow toward the divertor.</figcaption></figure></div></div>
+I contributed to this work as a co-author.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: Parallel flow velocity of C⁺, C²⁺ and C³⁺ in the LHD divertor legs against electron density, in hydrogen and deuterium discharges and two magnetic-axis positions. Negative velocity is flow toward the divertor." class="thumb" type="button"><img alt="" data-full="/img/carbonflow.png" decoding="async" height="928" loading="lazy" src="generated/pages/img/carbonflow.png.webp?v=1797483758" width="706"/></button><figcaption>Parallel flow velocity of C⁺, C²⁺ and C³⁺ in the LHD divertor legs against electron density, in hydrogen and deuterium discharges and two magnetic-axis positions. Negative velocity is flow toward the divertor.</figcaption></figure></div></div>
+
+                
+                <section class="project-end" aria-labelledby="project-end-title">
+                    <h2 class="project-section-title" id="project-end-title">Papers and links</h2>
+                    <ul>
+
+                        <li><a href="publications.html#paper-10-1585-pfr-13-3402058">Measurements of the Impurity Flow Velocity and Temperature in Deuterium and Hydrogen Plasmas in the Divertor Legs of the Stochastic Layer in LHD</a> <small>PFR 2018</small></li>
+
+                        <li><a href="publications.html#paper-10-1016-j-nme-2018-11-009">Analysis of the impurity flow velocity in a wide plasma parameter range for deuterium and hydrogen plasmas in the divertor legs of the stochastic layer in LHD</a> <small>NME 2018</small></li>
+
+                        <li><a href="publications.html#paper-10-1585-pfr-13-3402030">Measurement of Impurity Emission Intensity Distribution in the Edge Region of LHD and Its Relation with Magnetic Field Structure</a> <small>PFR 2018</small></li>
+
+                        <li><a href="publications.html#paper-10-1063-1-5048218">Single field-of-view tomographic imaging of 3D impurity emission distribution in magnetized edge plasma of LHD</a> <small>RSI 2018</small></li>
+
+                        <li><a href="publications.html#paper-10-1016-j-nme-2019-02-015">Three dimensional distribution of impurity emission in the edge region of LHD obtained by single field-of-view tomography</a> <small>NME 2019</small></li>
+
+
+
+                    </ul>
+                </section>
+
+                <nav class="project-next" aria-label="More projects">
+                    <a class="project-next-card" href="projects/quest-permeation-experiments/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/quest-permeation-experiments.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/quest-permeation-experiments-dark.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>Next project</small>
+                            <strong>Permeation Experiments in QUEST</strong>
+                            <span>Hydrogen flux measurements with membrane probes in the QUEST tokamak.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="projects.html#carbon-impurity-flow-lhd">All 16 projects</a>
+                </nav>
             </main>
 
             <aside class="project-rail project-rail--right">
@@ -468,10 +512,73 @@ I contributed to this work as a co-author.</p></section><h2 class="project-secti
 
 </div>
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"></script>
-  <script defer src="scripts/project_detail_ui.js?v=1797472552"></script>
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/index.html">Arseniy Kuzmin</a>, experimental physicist</p>
+    <p class="site-footer-links">
+        <span class="email-hint"><button class="email-user-copy" type="button" data-copy-text="arseniy.a.kuzmin" aria-label="Copy email username">arseniy.a.kuzmin</button> at gmail</span>
+        <a href="https://github.com/queezz" target="_blank" rel="noopener noreferrer"><img src="img/github.svg" alt="" width="22" height="22" loading="lazy">GitHub</a>
+        <a href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><img src="img/google-scholar.svg" alt="" width="22" height="22" loading="lazy">Google Scholar</a>
+    </p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('.email-user-copy[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+
+            function markCopied() {
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797483758"></script>
 
 </body>
 

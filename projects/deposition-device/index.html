@@ -20,34 +20,35 @@
     <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
     <base href="/">
     <meta charset="UTF-8">
-    <title>W-C Deposition Device</title>
+    <title>W–C Deposition Device | Arseniy Kuzmin</title>
     <link rel="canonical" href="https://arseniykuzmin.github.io/projects/deposition-device/">
     <link rel="alternate" href="https://queezz.github.io/projects/deposition-device/">
 
     
-    <meta name="description" content="Device for simultaneous tungsten-carbon film deposition.">
+    <meta name="description" content="A device that deposits tungsten and carbon together as one thin film.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Arseniy Kuzmin">
-    <meta property="og:title" content="W-C Deposition Device">
-    <meta property="og:description" content="Device for simultaneous tungsten-carbon film deposition.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-deposition-device.jpg?v=1797472552">
+    <meta property="og:title" content="W–C Deposition Device">
+    <meta property="og:description" content="A device that deposits tungsten and carbon together as one thin film.">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-deposition-device.jpg?v=1797483758">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="The deposition device running, with a glowing red heater, beside a drawing of plasma ions knocking atoms off a graphite disc and a tungsten ring onto heated samples.">
+    <meta property="og:image:alt" content="The deposition device running, with a glowing red heater, beside a drawing of plasma ions knocking atoms off a graphite disk and a tungsten ring onto heated samples.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797472552">
+    <link rel="stylesheet" href="styles/styles.css?v=1797483758">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797472552" />
+    <link rel="stylesheet" href="styles/project.css?v=1797483758" />
 
 </head>
 
 <body>
+<a class="skip-link" href="projects/deposition-device/#content">Skip to content</a>
 
 
 <header class="site-header">
@@ -62,11 +63,11 @@
         </button>
         <nav class="primary-nav" aria-label="Primary">
             <ul class="nav-menu" id="primary-menu">
-                <li><a href="/index.html">About</a></li>
-                <li><a href="/conferences.html">Conferences</a></li>
-                <li><a href="/publications.html">Publications</a></li>
-                <li><a href="/projects.html" class="is-active" aria-current="page">Projects</a></li>
-                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Toggle dark mode">🌙</button></li>
+                <li><a href="/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Projects</a></li>
+                <li><a href="/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Publications</a></li>
+                <li><a href="/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Conferences</a></li>
+                <li><a href="/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Switch theme"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
             </ul>
         </nav>
     </div>
@@ -107,7 +108,11 @@ function updateToggleIcon() {
     const toggleButton = document.getElementById('darkModeToggle');
     const isDark = document.documentElement.classList.contains('dark-mode');
     if (toggleButton) {
-        toggleButton.textContent = isDark ? '🌝' : '🌚';
+        const action = isDark ? 'Light theme' : 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
     }
 }
 
@@ -211,7 +216,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797472552"></script>
+    <script src="scripts/scroltotop.js?v=1797483758"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -219,7 +224,8 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
         <span class="scroll-to-top-label">Back to top</span>
     </button>
 
-<div class="main-content">
+
+<div class="main-content" id="content" tabindex="-1">
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
@@ -229,7 +235,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <nav aria-label="Projects">
                     <ul class="rail-project-list">
 
-                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron powder plasma sputtering</a></li>
+                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
 
                         <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
 
@@ -249,17 +255,17 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
                         <li><a href="projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
 
-                        <li><a href="projects/deposition-device/" class="is-active" aria-current="page">W-C Deposition Device</a></li>
+                        <li><a href="projects/deposition-device/" class="is-active" aria-current="page">W–C Deposition Device</a></li>
 
-                        <li><a href="projects/wc-film-growth-model/">Tungsten-Carbon Film Growth Model</a></li>
+                        <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
 
                         <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
 
-                        <li><a href="projects/seawater-desalination-device/">Sea Water Desalination Device</a></li>
+                        <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
 
                         <li><a href="projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
 
-                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore-Supra Tiles</a></li>
+                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
 
                     </ul>
                 </nav>
@@ -269,60 +275,84 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="project-mobile-actions">
                     <a href="projects.html#deposition-device" class="back-link back-link--mobile">&larr; Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Experimental device</p><h1 class="project-title">W-C Deposition Device</h1><p class="project-subtitle">Device for simultaneous tungsten-carbon film deposition.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="The deposition device running, with a glowing red heater, beside a drawing of plasma ions knocking atoms off a graphite disc and a tungsten ring onto heated samples." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/deposition-device.webp?v=1797472552" width="960"/><img alt="The deposition device running, with a glowing red heater, beside a drawing of plasma ions knocking atoms off a graphite disc and a tungsten ring onto heated samples." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/deposition-device-dark.webp?v=1797472552" width="960"/><figcaption>The device running in 2011, and what happens inside. Plasma ions knock atoms off a graphite disc and the tungsten ring around it, and both land on the heated samples as one film.
-</figcaption></figure><article class="project-body"><p>A multi-material deposition device was developed to investigate tungsten–carbon (W–C) film growth during simultaneous deposition, motivated by fusion research context. ITER and other tokamaks have moved from graphite to tungsten and beryllium plasma-facing components, yet graphite divertors remain in some machines, and even in ITER the tungsten strike-point placement remains under discussion. This prompted a closer examination of W–C film formation and its interaction with hydrogen and oxygen under controlled plasma conditions.</p>
-<p>Built in 2010–2011 in Russia, the setup features coaxial disk–ring graphite (C) and tungsten (W) sputter targets with independent biasing, a minimal yet stable target–sample distance, and a slide-in heated cassette for four 10 mm square substrates. These and other results were included in my doctoral thesis, with the main published result in <a href="publications.html#paper-10-1016-j-jnucmat-2013-01-211">Begrambekov JNM 2013</a>.</p></article></section><section class="project-more"><h3 id="parameters">Parameters</h3>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Experimental device</p><h1 class="project-title">W–C Deposition Device</h1><p class="project-subtitle">A device that deposits tungsten and carbon together as one thin film.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="The deposition device running, with a glowing red heater, beside a drawing of plasma ions knocking atoms off a graphite disk and a tungsten ring onto heated samples." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/deposition-device.webp?v=1797483758" width="960"/><img alt="The deposition device running, with a glowing red heater, beside a drawing of plasma ions knocking atoms off a graphite disk and a tungsten ring onto heated samples." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/deposition-device-dark.webp?v=1797483758" width="960"/><figcaption>The device running in 2011, and what happens inside. Plasma ions knock atoms off a graphite disk and the tungsten ring around it, and both land on the heated samples as one film.
+</figcaption></figure><article class="project-body"><p>I designed this device to grow mixed films of tungsten and carbon on purpose.
+Fusion devices were moving from graphite walls to tungsten and beryllium, but
+some kept graphite in the divertor, so both materials could end up in the same
+film. I wanted to see how such tungsten–carbon (W–C) films grow, and how they
+take up hydrogen and oxygen in a controlled plasma.</p>
+<p>It was built and used at MEPhI in Moscow in 2010–2012. The target is a graphite
+disk inside a tungsten ring, each with its own bias voltage. Close to it, a
+heated cassette that slides in holds four square samples, 10 mm wide. The
+results went into my doctoral thesis. The main published one, on how carbon
+films trap hydrogen, is in
+<a href="publications.html#paper-10-1016-j-jnucmat-2013-01-211">Begrambekov et al., J. Nucl. Mater. 2013</a>.</p></article></section><section class="project-more"><h2 id="parameters">Parameters</h2>
 <ul>
-<li>
-<p><strong>Vacuum System</strong><br/>
-Forepump + diffusion pump with N₂ cold trap; base pressure $7\times 10^{-6}$ Torr; oil-vapor partial pressure $\le 4\times 10^{-7}$ Torr.</p>
+<li><strong>Vacuum.</strong> The chamber is based on the VUP-2 deposition stand, with a
+  forepump, a diffusion pump and a nitrogen cold trap. The base pressure is
+  7 × 10⁻⁶ Torr, with at most 4 × 10⁻⁷ Torr of oil vapor. At 8 × 10⁻⁶ Torr the
+  residual gas is mostly water (about 85 %).</li>
+<li><strong>Working gas.</strong> Argon with hydrogen and a trace of oxygen, mixed through a
+  three-channel gas inlet. Typical partial pressures:<ul>
+<li>Ar: about 10⁻³ Torr</li>
+<li>H₂: 10⁻⁶–10⁻³ Torr</li>
+<li>O₂: about 2 × 10⁻⁶ Torr</li>
+</ul>
 </li>
-<li>
-<p><strong>Plasma</strong><br/>
-  Thermionic glow-discharge configuration with heated cathode producing abundant thermo-electrons.<br/>
-  The discharge is not self-sustained; instead, thermionic emission enables higher plasma currents approaching arc levels while maintaining low working pressures.<br/>
-  DC discharge between anode and W cathode; anode at +100 V; discharge current 1.8–2.3 A.<br/>
-  Electron temperature ≈ 12.5 eV; $n_e \approx 4.5\times 10^{10}\ \mathrm{cm^{-3}}$.<br/>
-  Substrates float (~15 V); ion energy at substrates ≈ 15 eV.</p>
+<li><strong>Plasma.</strong> A DC discharge of 1.8–2.3 A between a heated tungsten cathode and
+  an anode at +100 V. The discharge does not sustain itself: electrons from the
+  hot cathode keep it going, so the current comes close to that of an arc while
+  the gas pressure stays low. The electron temperature is about 12.5 eV and the
+  density about 4.5 × 10¹⁶ m⁻³.</li>
+<li><strong>Cathode.</strong> It sits in a water-cooled copper housing, insulated with mica
+  and ceramics. The cooling keeps the heat of the filament away from the rest
+  of the device.</li>
+<li><strong>Fluxes near the target.</strong><ul>
+<li>H⁺: 2 × 10¹⁸ to 4.2 × 10¹⁹ H m⁻² s⁻¹</li>
+<li>Ar⁺: 2 × 10¹⁹ to 8 × 10¹⁹ Ar m⁻² s⁻¹</li>
+<li>H atoms: up to about 1.4 × 10²³ H m⁻² s⁻¹</li>
+</ul>
 </li>
-<li>
-<p><strong>Working Gas</strong><br/>
-  Ar + H₂ + trace O₂. Typical partial pressures:  </p>
-</li>
-<li>Ar $\approx 10^{-3}$ Torr  </li>
-<li>H₂ $= 10^{-6}\text{–}10^{-3}$ Torr  </li>
-<li>
-<p>O₂ $\approx 2\times 10^{-6}$ Torr<br/>
-  Residual gas at $8\times 10^{-6}$ Torr is dominated by H₂O (~85%).</p>
-</li>
-<li>
-<p><strong>Deposition</strong><br/>
-  Hydrogen flux near target:<br/>
-  $\mathrm{H^+} \approx 2\times 10^{14}\text{–}4.2\times 10^{15}\ \mathrm{cm^{-2}\,s^{-1}}$<br/>
-  $\mathrm{Ar^+} \approx 2\times 10^{15}\text{–}8\times 10^{15}\ \mathrm{cm^{-2}\,s^{-1}}$<br/>
-  H-atom flux up to $\sim 1.4\times 10^{19}\ \mathrm{cm^{-2}\,s^{-1}}$<br/>
-  Mean energies of arriving C and W atoms ≈ 0.18 eV.</p>
-</li>
-<li>
-<p><strong>Substrates &amp; Temperature</strong><br/>
-  Stainless steel (AISI 321), C/C composite (CFCN11), and W.<br/>
-  Typical deposition at 450 K; post-anneal up to 1200 K.</p>
-</li>
-<li>
-<p><strong>Deposition Window</strong><br/>
-  Co-sputtering rate 0.04–0.7 nm s⁻¹ for 20–200 min, giving 20 nm–2.5 µm films.<br/>
-  Three-channel gas inlet for controlled Ar/H₂/O₂ ratios.</p>
-</li>
-<li>
-<p><strong>Chamber &amp; Cooling</strong><br/>
-  Vacuum chamber based on the VUP-2 (Вакуумный Универсальный Пост-2) deposition stand, with a plasma box containing a tungsten cathode inside a water-cooled copper housing. Mica and ceramic insulation separate the cathode from the housing, and the cooling design prevents filament heat from overheating the assembly. </p>
-</li>
-<li>
-<p><strong>Purpose</strong><br/>
-  Study W–C film growth and concurrent H/O uptake under controlled low-energy plasma irradiation.</p>
-</li>
-</ul></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><div class="thumb"><img alt="" decoding="async" height="710" loading="lazy" src="/projects/deposition-device/wc_maker_cad.png" width="608"/></div><figcaption>CAD model of the deposition device.
-</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" height="608" loading="lazy" src="/projects/deposition-device/samples_heated.jpg" width="913"/></div><figcaption>Sample heater at work</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" height="1709" loading="lazy" src="/projects/deposition-device/vup2-metal.jpg" width="1709"/></div><figcaption>Two-material sputtering target</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" height="878" loading="lazy" src="/projects/deposition-device/wc-film.jpg" width="1081"/></div><figcaption>W–C film example SEM image</figcaption></figure></div></div>
+<li><strong>Samples.</strong> Stainless steel (AISI 321), carbon-fiber composite (CFC N11) and
+  tungsten. They float at about 15 V, so ions reach them with about 15 eV. The
+  carbon and tungsten atoms arrive with about 0.18 eV on average.</li>
+<li><strong>Films.</strong> They grow at 0.04–0.7 nm s⁻¹ for 20–200 min, to a thickness of
+  20 nm to 2.5 µm. The samples are typically at 450 K during the deposition and
+  can be annealed afterwards at up to 1200 K.</li>
+</ul></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: CAD model of the device, cut open. The graphite disk (1) and the tungsten ring (2) face the heated samples (3). The hot cathode (12) sits in the water-cooled copper box below." class="thumb" type="button"><img alt="" data-full="/projects/deposition-device/wc_maker_cad.png" decoding="async" height="710" loading="lazy" src="generated/pages/projects/deposition-device/wc_maker_cad.png.webp?v=1797483758" width="608"/></button><figcaption>CAD model of the device, cut open. The graphite disk (1) and the tungsten ring (2) face the heated samples (3). The hot cathode (12) sits in the water-cooled copper box below.
+</figcaption></figure><figure><button aria-label="Enlarge: The device at work. The sample heater glows red, the plasma violet." class="thumb" type="button"><img alt="" decoding="async" height="608" loading="lazy" src="/projects/deposition-device/samples_heated.jpg" width="913"/></button><figcaption>The device at work. The sample heater glows red, the plasma violet.
+</figcaption></figure><figure><button aria-label="Enlarge: The device with the vacuum chamber open. The target is the black graphite disk inside the polished tungsten ring." class="thumb" type="button"><img alt="" data-full="/projects/deposition-device/vup2-metal.jpg" decoding="async" height="1709" loading="lazy" src="generated/pages/projects/deposition-device/vup2-metal.jpg.webp?v=1797483758" width="1709"/></button><figcaption>The device with the vacuum chamber open. The target is the black graphite disk inside the polished tungsten ring.
+</figcaption></figure><figure><button aria-label="Enlarge: Surface of a W–C film in the scanning electron microscope, October 2010. The scale bar is 50 µm." class="thumb" type="button"><img alt="" data-full="/projects/deposition-device/wc-film.jpg" decoding="async" height="878" loading="lazy" src="generated/pages/projects/deposition-device/wc-film.jpg.webp?v=1797483758" width="1081"/></button><figcaption>Surface of a W–C film in the scanning electron microscope, October 2010. The scale bar is 50 µm.</figcaption></figure></div></div>
+
+                
+                <section class="project-end" aria-labelledby="project-end-title">
+                    <h2 class="project-section-title" id="project-end-title">Papers and links</h2>
+                    <ul>
+
+                        <li><a href="publications.html#paper-10-1016-j-jnucmat-2013-01-211">Deuterium trapping in carbon films formed in different deposition conditions</a> <small>JNM 2013</small></li>
+
+
+
+                    </ul>
+                </section>
+
+                <nav class="project-next" aria-label="More projects">
+                    <a class="project-next-card" href="projects/wc-film-growth-model/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/wc-film-growth-model.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/wc-film-growth-model-dark.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>Next project</small>
+                            <strong>Tungsten–Carbon Film Growth Model</strong>
+                            <span>How a mixed film of tungsten and carbon grows: smooth and even at first, then in columns and globules.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="projects.html#deposition-device">All 16 projects</a>
+                </nav>
             </main>
 
             <aside class="project-rail project-rail--right">
@@ -335,7 +365,7 @@ Forepump + diffusion pump with N₂ cold trap; base pressure $7\times 10^{-6}$ T
                     <p class="rail-card-label">Details</p>
 
                     <p class="rail-card-label">Period</p>
-                    <p class="rail-card-value">2011–2012</p>
+                    <p class="rail-card-value">2010–2012</p>
 
 
 
@@ -360,7 +390,7 @@ Forepump + diffusion pump with N₂ cold trap; base pressure $7\times 10^{-6}$ T
                     <p class="rail-outline-title">On this page</p>
                     <ul>
 
-                        <li class="lvl-3"><a href="projects/deposition-device/#parameters">Parameters</a></li>
+                        <li class="lvl-2"><a href="projects/deposition-device/#parameters">Parameters</a></li>
 
                         <li class="lvl-2"><a href="projects/deposition-device/#gallery">Gallery</a></li>
 
@@ -386,7 +416,7 @@ Forepump + diffusion pump with N₂ cold trap; base pressure $7\times 10^{-6}$ T
                     <p class="rail-card-label">Details</p>
 
                     <p class="rail-card-label">Period</p>
-                    <p class="rail-card-value">2011–2012</p>
+                    <p class="rail-card-value">2010–2012</p>
 
 
 
@@ -411,7 +441,7 @@ Forepump + diffusion pump with N₂ cold trap; base pressure $7\times 10^{-6}$ T
                     <p class="rail-outline-title">On this page</p>
                     <ul>
 
-                        <li class="lvl-3"><a href="projects/deposition-device/#parameters">Parameters</a></li>
+                        <li class="lvl-2"><a href="projects/deposition-device/#parameters">Parameters</a></li>
 
                         <li class="lvl-2"><a href="projects/deposition-device/#gallery">Gallery</a></li>
 
@@ -424,10 +454,73 @@ Forepump + diffusion pump with N₂ cold trap; base pressure $7\times 10^{-6}$ T
 
 </div>
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"></script>
-  <script defer src="scripts/project_detail_ui.js?v=1797472552"></script>
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/index.html">Arseniy Kuzmin</a>, experimental physicist</p>
+    <p class="site-footer-links">
+        <span class="email-hint"><button class="email-user-copy" type="button" data-copy-text="arseniy.a.kuzmin" aria-label="Copy email username">arseniy.a.kuzmin</button> at gmail</span>
+        <a href="https://github.com/queezz" target="_blank" rel="noopener noreferrer"><img src="img/github.svg" alt="" width="22" height="22" loading="lazy">GitHub</a>
+        <a href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><img src="img/google-scholar.svg" alt="" width="22" height="22" loading="lazy">Google Scholar</a>
+    </p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('.email-user-copy[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+
+            function markCopied() {
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797483758"></script>
 
 </body>
 

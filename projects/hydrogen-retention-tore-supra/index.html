@@ -20,34 +20,35 @@
     <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
     <base href="/">
     <meta charset="UTF-8">
-    <title>Hydrogen Retention in Tore-Supra Tiles</title>
+    <title>Hydrogen Retention in Tore Supra Tiles | Arseniy Kuzmin</title>
     <link rel="canonical" href="https://arseniykuzmin.github.io/projects/hydrogen-retention-tore-supra/">
     <link rel="alternate" href="https://queezz.github.io/projects/hydrogen-retention-tore-supra/">
 
     
-    <meta name="description" content="Study of hydrogen retention in Tore-Supra tokamak tiles.">
+    <meta name="description" content="How much hydrogen stayed in two wall tiles of the Tore Supra tokamak, and how deep it went.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Arseniy Kuzmin">
-    <meta property="og:title" content="Hydrogen Retention in Tore-Supra Tiles">
-    <meta property="og:description" content="Study of hydrogen retention in Tore-Supra tokamak tiles.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-hydrogen-retention-tore-supra.jpg?v=1797472552">
+    <meta property="og:title" content="Hydrogen Retention in Tore Supra Tiles">
+    <meta property="og:description" content="How much hydrogen stayed in two wall tiles of the Tore Supra tokamak, and how deep it went.">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-hydrogen-retention-tore-supra.jpg?v=1797483758">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="A tile from the inner wall of the Tore Supra tokamak in section, with a depth scale: 95 % of the trapped fuel is packed in the skin, and 5 % is spread through the tile down to 9 mm.">
+    <meta property="og:image:alt" content="A tile from the inner wall of the Tore Supra tokamak in section, with a depth scale: 95 % of the trapped fuel is packed in the skin, and 5 % is spread through the tile down to 9 mm.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797472552">
+    <link rel="stylesheet" href="styles/styles.css?v=1797483758">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797472552" />
+    <link rel="stylesheet" href="styles/project.css?v=1797483758" />
 
 </head>
 
 <body>
+<a class="skip-link" href="projects/hydrogen-retention-tore-supra/#content">Skip to content</a>
 
 
 <header class="site-header">
@@ -62,11 +63,11 @@
         </button>
         <nav class="primary-nav" aria-label="Primary">
             <ul class="nav-menu" id="primary-menu">
-                <li><a href="/index.html">About</a></li>
-                <li><a href="/conferences.html">Conferences</a></li>
-                <li><a href="/publications.html">Publications</a></li>
-                <li><a href="/projects.html" class="is-active" aria-current="page">Projects</a></li>
-                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Toggle dark mode">🌙</button></li>
+                <li><a href="/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Projects</a></li>
+                <li><a href="/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Publications</a></li>
+                <li><a href="/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Conferences</a></li>
+                <li><a href="/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Switch theme"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
             </ul>
         </nav>
     </div>
@@ -107,7 +108,11 @@ function updateToggleIcon() {
     const toggleButton = document.getElementById('darkModeToggle');
     const isDark = document.documentElement.classList.contains('dark-mode');
     if (toggleButton) {
-        toggleButton.textContent = isDark ? '🌝' : '🌚';
+        const action = isDark ? 'Light theme' : 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
     }
 }
 
@@ -211,7 +216,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797472552"></script>
+    <script src="scripts/scroltotop.js?v=1797483758"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -219,7 +224,8 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
         <span class="scroll-to-top-label">Back to top</span>
     </button>
 
-<div class="main-content">
+
+<div class="main-content" id="content" tabindex="-1">
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
@@ -229,7 +235,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <nav aria-label="Projects">
                     <ul class="rail-project-list">
 
-                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron powder plasma sputtering</a></li>
+                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
 
                         <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
 
@@ -249,17 +255,17 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
                         <li><a href="projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
 
-                        <li><a href="projects/deposition-device/">W-C Deposition Device</a></li>
+                        <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
 
-                        <li><a href="projects/wc-film-growth-model/">Tungsten-Carbon Film Growth Model</a></li>
+                        <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
 
                         <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
 
-                        <li><a href="projects/seawater-desalination-device/">Sea Water Desalination Device</a></li>
+                        <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
 
                         <li><a href="projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
 
-                        <li><a href="projects/hydrogen-retention-tore-supra/" class="is-active" aria-current="page">Hydrogen Retention in Tore-Supra Tiles</a></li>
+                        <li><a href="projects/hydrogen-retention-tore-supra/" class="is-active" aria-current="page">Hydrogen Retention in Tore Supra Tiles</a></li>
 
                     </ul>
                 </nav>
@@ -269,9 +275,16 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="project-mobile-actions">
                     <a href="projects.html#hydrogen-retention-tore-supra" class="back-link back-link--mobile">&larr; Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Materials analysis</p><h1 class="project-title">Hydrogen Retention in Tore-Supra Tiles</h1><p class="project-subtitle">Study of hydrogen retention in Tore-Supra tokamak tiles.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A tile from the inner wall of the Tore Supra tokamak in section, with a depth scale: 95 % of the trapped fuel is packed in the skin, and 5 % is spread through the tile down to 9 mm." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797472552" width="960"/><img alt="A tile from the inner wall of the Tore Supra tokamak in section, with a depth scale: 95 % of the trapped fuel is packed in the skin, and 5 % is spread through the tile down to 9 mm." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-retention-tore-supra-dark.webp?v=1797472552" width="960"/><figcaption>Slices cut from different depths of the wall tiles were heated to drive the trapped gas out. Most of the deuterium, the fusion fuel, sat at the surface, but about 5% was in the bulk, and even the slice from 7.5–9 mm deep held some. The plasma ions themselves, at about 100 eV, stop within nanometres. Depth is to scale; the atoms are a sketch.
-</figcaption></figure><article class="project-body"><p>We investigated hydrogen retention in Tore-Supra tokamak tiles after several plasma campaigns (tiles <strong>#14</strong> and <strong>#20</strong> from the inboard bumper, 1995–1999). It was found that most deuterium is retained in deposited and top surface layers; moreover, it diffuses into the graphite bulk, millimetres deep: the deepest slices, cut 7.5–9 mm below the surface, still held deuterium. </p></article></section><section class="project-more"><p>For the view from the plasma side, see <a href="https://doi.org/10.1016/j.jnucmat.2004.10.160">Tsitrone et al., J. Nucl. Mater. 337–339 (2005) 539</a>: in discharges of up to six minutes, the wall kept taking in deuterium, with no sign of filling up.</p>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Materials analysis</p><h1 class="project-title">Hydrogen Retention in Tore Supra Tiles</h1><p class="project-subtitle">How much hydrogen stayed in two wall tiles of the Tore Supra tokamak, and how deep it went.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A tile from the inner wall of the Tore Supra tokamak in section, with a depth scale: 95 % of the trapped fuel is packed in the skin, and 5 % is spread through the tile down to 9 mm." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797483758" width="960"/><img alt="A tile from the inner wall of the Tore Supra tokamak in section, with a depth scale: 95 % of the trapped fuel is packed in the skin, and 5 % is spread through the tile down to 9 mm." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-retention-tore-supra-dark.webp?v=1797483758" width="960"/><figcaption>Slices cut from different depths of the wall tiles were heated to drive the trapped gas out. Most of the deuterium, the fusion fuel, sat at the surface, but about 5 % was in the bulk, and even the slice from 7.5–9 mm deep held some. The plasma ions themselves, at about 100 eV, stop within nanometers. Depth is to scale; the atoms are a sketch.
+</figcaption></figure><article class="project-body"><p>The wall of a fusion device keeps part of the hydrogen fuel. For my master's
+thesis I looked for it in two graphite tiles from the Tore Supra tokamak. Most
+of the deuterium was in the deposits on the tiles and in the top surface layer.
+But some had diffused millimeters deep into the graphite: the deepest slices,
+cut 7.5–9 mm below the surface, still held deuterium.</p></article></section><section class="project-more"><p>The tiles, numbers 14 and 20, came from the inboard bumper and had been in the
+machine for several plasma campaigns, from 1995 to 1999.</p>
+<p>For the view from the plasma side, see <a href="https://doi.org/10.1016/j.jnucmat.2004.10.160">Tsitrone et al., J. Nucl. Mater. 337–339 (2005) 539</a>: in discharges of up to six minutes, the wall kept taking in deuterium, with no sign of filling up.</p>
 <h2 id="irradiation-summary">Irradiation summary</h2>
+<p>What the tiles were exposed to:</p>
 <table>
 <thead>
 <tr>
@@ -281,21 +294,22 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 </thead>
 <tbody>
 <tr>
-<td>Ion flux density $j$</td>
-<td>$(1\text{–}2)\times10^{19}\ \mathrm{at\,s^{-1}\,m^{-2}}$</td>
+<td>Ion flux</td>
+<td>(1–2) × 10¹⁹ m⁻² s⁻¹</td>
 </tr>
 <tr>
-<td>Ion energy $E_i$</td>
-<td>$\sim 100\ \mathrm{eV}$</td>
+<td>Ion energy</td>
+<td>about 100 eV</td>
 </tr>
 <tr>
 <td>Tile temperature</td>
-<td>$500\text{–}600\ \mathrm{K}$</td>
+<td>500–600 K</td>
 </tr>
 </tbody>
 </table>
 <h3 id="he-glow-conditioning">He glow conditioning</h3>
-<p>$&gt; 20$ discharges; He$^{+}$ bombardment of inner wall.</p>
+<p>The inner wall was also bombarded with helium ions, in more than 20 glow
+discharges:</p>
 <table>
 <thead>
 <tr>
@@ -305,17 +319,51 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 </thead>
 <tbody>
 <tr>
-<td>He$^{+}$ energy</td>
-<td>$\sim 200\ \mathrm{eV}$</td>
+<td>He⁺ energy</td>
+<td>about 200 eV</td>
 </tr>
 <tr>
-<td>He$^{+}$ flux density</td>
-<td>$6\times10^{17}\ \mathrm{at\,s^{-1}\,m^{-2}}$</td>
+<td>He⁺ flux</td>
+<td>6 × 10¹⁷ m⁻² s⁻¹</td>
 </tr>
 </tbody>
-</table>
-<!-- ![Optical micrograph](/projects/hydrogen-retention-tore-supra/optical.jpg "Optical micrograph of the surface") --></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><div class="thumb"><img alt="" decoding="async" height="534" loading="lazy" src="/projects/hydrogen-retention-tore-supra/ToreSupra.png" width="673"/></div><figcaption>The first wall of Tore Supra (CEA Cadarache) and the two tiles we studied, as shown in my 2008 master's thesis.
-</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" height="675" loading="lazy" src="/projects/hydrogen-retention-tore-supra/sem_1.jpg" width="483"/></div><figcaption>Coating detail</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" height="344" loading="lazy" src="/projects/hydrogen-retention-tore-supra/tds_summary.jpg" width="408"/></div><figcaption>H/D retention summary</figcaption></figure></div></div>
+</table></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: The first wall of Tore Supra (CEA Cadarache) and the two tiles we studied, as shown in my 2008 master's thesis." class="thumb" type="button"><img alt="" data-full="/projects/hydrogen-retention-tore-supra/ToreSupra.png" decoding="async" height="534" loading="lazy" src="generated/pages/projects/hydrogen-retention-tore-supra/ToreSupra.png.webp?v=1797483758" width="673"/></button><figcaption>The first wall of Tore Supra (CEA Cadarache) and the two tiles we studied, as shown in my 2008 master's thesis.
+</figcaption></figure><figure><button aria-label="Enlarge: Detail of the coating on a tile, in the scanning electron microscope." class="thumb" type="button"><img alt="" decoding="async" height="675" loading="lazy" src="/projects/hydrogen-retention-tore-supra/sem_1.jpg" width="483"/></button><figcaption>Detail of the coating on a tile, in the scanning electron microscope.
+</figcaption></figure><figure><button aria-label="Enlarge: Hydrogen (filled symbols) and deuterium (open symbols) in the two tiles, against the depth of the slice. Below the surface there is about a hundred times less deuterium, but every slice still holds some." class="thumb" type="button"><img alt="" decoding="async" height="344" loading="lazy" src="/projects/hydrogen-retention-tore-supra/tds_summary.jpg" width="408"/></button><figcaption>Hydrogen (filled symbols) and deuterium (open symbols) in the two tiles, against the depth of the slice. Below the surface there is about a hundred times less deuterium, but every slice still holds some.</figcaption></figure></div></div>
+
+                
+                <section class="project-end" aria-labelledby="project-end-title">
+                    <h2 class="project-section-title" id="project-end-title">Papers and links</h2>
+                    <ul>
+
+                        <li><a href="publications.html#paper-10-1016-j-jnucmat-2009-01-118">Deuterium trapping in carbon fiber composites exposed to D plasma</a> <small>JNM 2009</small></li>
+
+                        <li><a href="publications.html#paper-10-1088-1742-6596-516-1-012026">Hydrogen retention in volumetric CFC structure</a> <small>JPConf 2014</small></li>
+
+                        <li><a href="publications.html#paper-10-21517-0202-3822-2009-32-3-30-34">Study of hydrogen isotope capture and retention in the first wall tiles of Tore Supra tokamak</a> <small>VANT 2009</small></li>
+
+
+
+                    </ul>
+                </section>
+
+                <nav class="project-next" aria-label="More projects">
+                    <a class="project-next-card" href="projects/boron-powder-plasma-sputtering/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/boron-powder-plasma-sputtering.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/boron-powder-plasma-sputtering-dark.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>Next project</small>
+                            <strong>Boron Powder Plasma Sputtering</strong>
+                            <span>Plasma sputtering source for boron-film deposition and in-situ surface studies.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="projects.html#hydrogen-retention-tore-supra">All 16 projects</a>
+                </nav>
             </main>
 
             <aside class="project-rail project-rail--right">
@@ -441,10 +489,73 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 </div>
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"></script>
-  <script defer src="scripts/project_detail_ui.js?v=1797472552"></script>
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/index.html">Arseniy Kuzmin</a>, experimental physicist</p>
+    <p class="site-footer-links">
+        <span class="email-hint"><button class="email-user-copy" type="button" data-copy-text="arseniy.a.kuzmin" aria-label="Copy email username">arseniy.a.kuzmin</button> at gmail</span>
+        <a href="https://github.com/queezz" target="_blank" rel="noopener noreferrer"><img src="img/github.svg" alt="" width="22" height="22" loading="lazy">GitHub</a>
+        <a href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><img src="img/google-scholar.svg" alt="" width="22" height="22" loading="lazy">Google Scholar</a>
+    </p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('.email-user-copy[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+
+            function markCopied() {
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797483758"></script>
 
 </body>
 

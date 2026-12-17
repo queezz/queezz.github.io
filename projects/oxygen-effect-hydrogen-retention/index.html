@@ -20,7 +20,7 @@
     <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
     <base href="/">
     <meta charset="UTF-8">
-    <title>Oxygen Effect on Hydrogen Retention in Graphites</title>
+    <title>Oxygen Effect on Hydrogen Retention in Graphites | Arseniy Kuzmin</title>
     <link rel="canonical" href="https://arseniykuzmin.github.io/projects/oxygen-effect-hydrogen-retention/">
     <link rel="alternate" href="https://queezz.github.io/projects/oxygen-effect-hydrogen-retention/">
 
@@ -30,24 +30,25 @@
     <meta property="og:site_name" content="Arseniy Kuzmin">
     <meta property="og:title" content="Oxygen Effect on Hydrogen Retention in Graphites">
     <meta property="og:description" content="Small oxygen additions make graphite retain much more hydrogen.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-oxygen-effect-hydrogen-retention.jpg?v=1797472552">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-oxygen-effect-hydrogen-retention.jpg?v=1797483758">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers.">
+    <meta property="og:image:alt" content="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797472552">
+    <link rel="stylesheet" href="styles/styles.css?v=1797483758">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797472552" />
+    <link rel="stylesheet" href="styles/project.css?v=1797483758" />
 
 </head>
 
 <body>
+<a class="skip-link" href="projects/oxygen-effect-hydrogen-retention/#content">Skip to content</a>
 
 
 <header class="site-header">
@@ -62,11 +63,11 @@
         </button>
         <nav class="primary-nav" aria-label="Primary">
             <ul class="nav-menu" id="primary-menu">
-                <li><a href="/index.html">About</a></li>
-                <li><a href="/conferences.html">Conferences</a></li>
-                <li><a href="/publications.html">Publications</a></li>
-                <li><a href="/projects.html" class="is-active" aria-current="page">Projects</a></li>
-                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Toggle dark mode">🌙</button></li>
+                <li><a href="/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Projects</a></li>
+                <li><a href="/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Publications</a></li>
+                <li><a href="/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Conferences</a></li>
+                <li><a href="/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Switch theme"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
             </ul>
         </nav>
     </div>
@@ -107,7 +108,11 @@ function updateToggleIcon() {
     const toggleButton = document.getElementById('darkModeToggle');
     const isDark = document.documentElement.classList.contains('dark-mode');
     if (toggleButton) {
-        toggleButton.textContent = isDark ? '🌝' : '🌚';
+        const action = isDark ? 'Light theme' : 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
     }
 }
 
@@ -211,7 +216,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797472552"></script>
+    <script src="scripts/scroltotop.js?v=1797483758"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -219,7 +224,8 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
         <span class="scroll-to-top-label">Back to top</span>
     </button>
 
-<div class="main-content">
+
+<div class="main-content" id="content" tabindex="-1">
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
@@ -229,7 +235,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <nav aria-label="Projects">
                     <ul class="rail-project-list">
 
-                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron powder plasma sputtering</a></li>
+                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
 
                         <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
 
@@ -249,17 +255,17 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
                         <li><a href="projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
 
-                        <li><a href="projects/deposition-device/">W-C Deposition Device</a></li>
+                        <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
 
-                        <li><a href="projects/wc-film-growth-model/">Tungsten-Carbon Film Growth Model</a></li>
+                        <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
 
                         <li><a href="projects/oxygen-effect-hydrogen-retention/" class="is-active" aria-current="page">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
 
-                        <li><a href="projects/seawater-desalination-device/">Sea Water Desalination Device</a></li>
+                        <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
 
                         <li><a href="projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
 
-                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore-Supra Tiles</a></li>
+                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
 
                     </ul>
                 </nav>
@@ -269,12 +275,64 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="project-mobile-actions">
                     <a href="projects.html#oxygen-effect-hydrogen-retention" class="back-link back-link--mobile">&larr; Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Retention study</p><h1 class="project-title">Oxygen Effect on Hydrogen Retention in Graphites</h1><p class="project-subtitle">Small oxygen additions make graphite retain much more hydrogen.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-effect-hydrogen-retention.webp?v=1797472552" width="960"/><img alt="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-effect-hydrogen-retention-dark.webp?v=1797472552" width="960"/><figcaption>The same carbon-fibre composite after pure deuterium plasma and after plasma with 4.3% oxygen. With 100 eV ions the oxygen raises the trapped deuterium about five times; at 800 eV, about 1.6 times. The positions of the trapped atoms are schematic.
-</figcaption></figure><article class="project-body"><p>This project came from the very real background of Tore Supra and carbon-wall tokamaks: there is oxygen in the wall. Not a little abstract impurity in a vacuum textbook, but a practical plasma-facing-material problem. Oxygen sits on surfaces, comes from conditioning history, residual water, oxides, leaks, and wall chemistry. Once a hydrogen plasma touches that wall, the problem is no longer "hydrogen on clean graphite."</p>
-<p>We wanted to know what oxygen does to hydrogen isotope retention in graphite materials. The experiment was deliberately simple: irradiate carbon materials in deuterium plasma, then add a small amount of oxygen and measure how much deuterium remains by thermal desorption. The plotted result is one of the clearest outcomes: adding only 4.3% O2 to D2 plasma strongly increased deuterium retention in carbon-fiber composite across the whole ion-energy range.</p>
-<p>The important part is not only that retention increased. It also increased at very low ion energies, where ordinary implantation should be weak. That told us that the wall was not just passively collecting fast ions. Low-energy plasma particles could activate the graphite surface, dissociate adsorbed water-like molecules, and drive hydrogen and deuterium into near-surface traps. We called this pathway "potential" trapping, to distinguish it from ordinary kinetic implantation by fast ions.</p>
-<p>Oxygen made that pathway much stronger. In a tokamak wall, oxygen is therefore not just contamination that changes spectra or fuel purity. It changes the material response itself. A graphite wall exposed to oxygen-containing hydrogen plasma can become a much better hydrogen reservoir than the same wall in nominally clean deuterium plasma.</p>
-<p>That was the useful lesson: hydrogen retention in carbon walls is controlled by wall chemistry as much as by ion energy. In Tore Supra reality, where oxygen was a persistent part of the wall history, this meant that cleaning and retention had to be understood together. Oxygen removal was not a separate housekeeping problem; it was part of the hydrogen inventory problem.</p></article></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><div class="thumb"><img alt="" decoding="async" height="537" loading="lazy" src="/img/D2O2-m.png" width="785"/></div><figcaption>Deuterium release from carbon-fiber composite after irradiation in pure D2 plasma and in D2 + 4.3% O2 plasma. The oxygen-containing plasma produces much higher retained deuterium over the whole ion-energy range, including very low-energy irradiation.</figcaption></figure></div></div>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Retention study</p><h1 class="project-title">Oxygen Effect on Hydrogen Retention in Graphites</h1><p class="project-subtitle">Small oxygen additions make graphite retain much more hydrogen.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-effect-hydrogen-retention.webp?v=1797483758" width="960"/><img alt="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-effect-hydrogen-retention-dark.webp?v=1797483758" width="960"/><figcaption>The same carbon-fiber composite after pure deuterium plasma and after plasma with 4.3 % oxygen. With 100 eV ions the oxygen raises the trapped deuterium about five times; at 800 eV, about 1.6 times. The positions of the trapped atoms are schematic.
+</figcaption></figure><article class="project-body"><p>There is oxygen in the carbon wall of a tokamak such as Tore Supra. It comes
+from residual water, oxides, leaks and the history of the wall. Once a hydrogen
+plasma touches that wall, the problem is no longer hydrogen on clean graphite.</p>
+<p>We wanted to know what oxygen does to the retention of hydrogen isotopes in
+graphite materials. The experiment was deliberately simple: irradiate carbon
+samples in deuterium plasma, then add a small amount of oxygen, and measure by
+thermal desorption how much deuterium remains. Adding only 4.3 % O₂ to the D₂
+plasma strongly increased deuterium retention in carbon-fiber composite across
+the whole range of ion energies.</p>
+<p>Retention also increased at very low ion energies, where ordinary implantation
+should be weak. That told us that the wall was not just passively collecting
+fast ions. Low-energy plasma particles could activate the graphite surface,
+split adsorbed water-like molecules, and drive hydrogen and deuterium into traps
+near the surface. We called this pathway "potential" trapping, to distinguish it
+from ordinary kinetic implantation by fast ions.</p>
+<p>Oxygen made that pathway much stronger. In a tokamak wall, oxygen is therefore
+more than a contamination that changes the spectra or the purity of the fuel. It
+changes how the material itself responds: a graphite wall exposed to hydrogen
+plasma with oxygen can hold much more hydrogen than the same wall in nominally
+clean deuterium plasma.</p>
+<p>So hydrogen retention in carbon walls is controlled by the chemistry of the wall
+as much as by the ion energy. In Tore Supra oxygen was a persistent part of the
+wall's history, so cleaning and retention had to be understood together:
+<a href="projects/oxygen-removal-graphite-wall/">removing the oxygen</a> was part of the
+hydrogen inventory problem.</p></article></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: Deuterium release from carbon-fiber composite after irradiation in pure D₂ plasma and in D₂ + 4.3 % O₂ plasma. The plasma with oxygen leaves much more deuterium in the material over the whole range of ion energies, including the lowest." class="thumb" type="button"><img alt="" decoding="async" height="537" loading="lazy" src="/img/D2O2-m.png" width="785"/></button><figcaption>Deuterium release from carbon-fiber composite after irradiation in pure D₂ plasma and in D₂ + 4.3 % O₂ plasma. The plasma with oxygen leaves much more deuterium in the material over the whole range of ion energies, including the lowest.</figcaption></figure></div></div>
+
+                
+                <section class="project-end" aria-labelledby="project-end-title">
+                    <h2 class="project-section-title" id="project-end-title">Papers and links</h2>
+                    <ul>
+
+                        <li><a href="publications.html#paper-10-1016-j-jnucmat-2013-01-211">Deuterium trapping in carbon films formed in different deposition conditions</a> <small>JNM 2013</small></li>
+
+                        <li><a href="publications.html#paper-10-21517-0202-3822-2009-32-3-25-29">Deuterium and oxygen trapping and retention in carbon fiber composite irradiated with deuterium-oxygen plasma</a> <small>VANT 2009</small></li>
+
+
+
+                    </ul>
+                </section>
+
+                <nav class="project-next" aria-label="More projects">
+                    <a class="project-next-card" href="projects/seawater-desalination-device/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/seawater-desalination-device.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/seawater-desalination-device-dark.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>Next project</small>
+                            <strong>Seawater Desalination Device</strong>
+                            <span>A solar device that makes fresh water from seawater and uses the same heat twelve times.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="projects.html#oxygen-effect-hydrogen-retention">All 16 projects</a>
+                </nav>
             </main>
 
             <aside class="project-rail project-rail--right">
@@ -382,10 +440,73 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 </div>
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"></script>
-  <script defer src="scripts/project_detail_ui.js?v=1797472552"></script>
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/index.html">Arseniy Kuzmin</a>, experimental physicist</p>
+    <p class="site-footer-links">
+        <span class="email-hint"><button class="email-user-copy" type="button" data-copy-text="arseniy.a.kuzmin" aria-label="Copy email username">arseniy.a.kuzmin</button> at gmail</span>
+        <a href="https://github.com/queezz" target="_blank" rel="noopener noreferrer"><img src="img/github.svg" alt="" width="22" height="22" loading="lazy">GitHub</a>
+        <a href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><img src="img/google-scholar.svg" alt="" width="22" height="22" loading="lazy">Google Scholar</a>
+    </p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('.email-user-copy[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+
+            function markCopied() {
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797483758"></script>
 
 </body>
 

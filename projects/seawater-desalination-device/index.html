@@ -20,34 +20,35 @@
     <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
     <base href="/">
     <meta charset="UTF-8">
-    <title>Sea Water Desalination Device</title>
+    <title>Seawater Desalination Device | Arseniy Kuzmin</title>
     <link rel="canonical" href="https://arseniykuzmin.github.io/projects/seawater-desalination-device/">
     <link rel="alternate" href="https://queezz.github.io/projects/seawater-desalination-device/">
 
     
-    <meta name="description" content="Solar-assisted multi-effect evaporation desalination work with practical product-engineering lessons.">
+    <meta name="description" content="A solar device that makes fresh water from seawater and uses the same heat twelve times.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Arseniy Kuzmin">
-    <meta property="og:title" content="Sea Water Desalination Device">
-    <meta property="og:description" content="Solar-assisted multi-effect evaporation desalination work with practical product-engineering lessons.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-seawater-desalination-device.jpg?v=1797472552">
+    <meta property="og:title" content="Seawater Desalination Device">
+    <meta property="og:description" content="A solar device that makes fresh water from seawater and uses the same heat twelve times.">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-seawater-desalination-device.jpg?v=1797483758">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="The sun heats a collector, its steam boils sea water in the first of twelve vessels, and the steam of each vessel boils the next one at lower pressure, giving 850 to 910 litres of fresh water a day.">
+    <meta property="og:image:alt" content="The sun heats a collector, its steam boils seawater in the first of twelve vessels, and the steam of each vessel boils the next one at lower pressure, giving 850 to 910 liters of fresh water a day.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797472552">
+    <link rel="stylesheet" href="styles/styles.css?v=1797483758">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797472552" />
+    <link rel="stylesheet" href="styles/project.css?v=1797483758" />
 
 </head>
 
 <body>
+<a class="skip-link" href="projects/seawater-desalination-device/#content">Skip to content</a>
 
 
 <header class="site-header">
@@ -62,11 +63,11 @@
         </button>
         <nav class="primary-nav" aria-label="Primary">
             <ul class="nav-menu" id="primary-menu">
-                <li><a href="/index.html">About</a></li>
-                <li><a href="/conferences.html">Conferences</a></li>
-                <li><a href="/publications.html">Publications</a></li>
-                <li><a href="/projects.html" class="is-active" aria-current="page">Projects</a></li>
-                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Toggle dark mode">🌙</button></li>
+                <li><a href="/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Projects</a></li>
+                <li><a href="/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Publications</a></li>
+                <li><a href="/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Conferences</a></li>
+                <li><a href="/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Switch theme"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
             </ul>
         </nav>
     </div>
@@ -107,7 +108,11 @@ function updateToggleIcon() {
     const toggleButton = document.getElementById('darkModeToggle');
     const isDark = document.documentElement.classList.contains('dark-mode');
     if (toggleButton) {
-        toggleButton.textContent = isDark ? '🌝' : '🌚';
+        const action = isDark ? 'Light theme' : 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
     }
 }
 
@@ -211,7 +216,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797472552"></script>
+    <script src="scripts/scroltotop.js?v=1797483758"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -219,7 +224,8 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
         <span class="scroll-to-top-label">Back to top</span>
     </button>
 
-<div class="main-content">
+
+<div class="main-content" id="content" tabindex="-1">
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
@@ -229,7 +235,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <nav aria-label="Projects">
                     <ul class="rail-project-list">
 
-                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron powder plasma sputtering</a></li>
+                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
 
                         <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
 
@@ -249,17 +255,17 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
                         <li><a href="projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
 
-                        <li><a href="projects/deposition-device/">W-C Deposition Device</a></li>
+                        <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
 
-                        <li><a href="projects/wc-film-growth-model/">Tungsten-Carbon Film Growth Model</a></li>
+                        <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
 
                         <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
 
-                        <li><a href="projects/seawater-desalination-device/" class="is-active" aria-current="page">Sea Water Desalination Device</a></li>
+                        <li><a href="projects/seawater-desalination-device/" class="is-active" aria-current="page">Seawater Desalination Device</a></li>
 
                         <li><a href="projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
 
-                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore-Supra Tiles</a></li>
+                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
 
                     </ul>
                 </nav>
@@ -269,17 +275,37 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="project-mobile-actions">
                     <a href="projects.html#seawater-desalination-device" class="back-link back-link--mobile">&larr; Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Applied R&amp;D</p><h1 class="project-title">Sea Water Desalination Device</h1><p class="project-subtitle">Solar-assisted multi-effect evaporation desalination work with practical product-engineering lessons.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="The sun heats a collector, its steam boils sea water in the first of twelve vessels, and the steam of each vessel boils the next one at lower pressure, giving 850 to 910 litres of fresh water a day." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/seawater-desalination-device.webp?v=1797472552" width="960"/><img alt="The sun heats a collector, its steam boils sea water in the first of twelve vessels, and the steam of each vessel boils the next one at lower pressure, giving 850 to 910 litres of fresh water a day." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/seawater-desalination-device-dark.webp?v=1797472552" width="960"/><figcaption>Steam from each vessel boils the sea water in the next one at a lower pressure, so the same heat is used twelve times. The pilot plant in Oman made 850–910 litres of fresh water a day. Simplified drawing.
-</figcaption></figure><article class="project-body"><p>All students in Professor Begrambekov's lab participated in the desalination
-project. For us it was mostly like a modern research-assistant role: we had our
-own plasma work, but sometimes helped with the device development when the
-project needed hands.</p></article></section><section class="project-more"><p>The work ranged from vacuum condensation and boiling salted water to solar
-collectors, glass-to-metal connections, and actual plasma deposition experiments
-for the black coating on the collector pipes. It was a side job, but it taught
-us a lot about practical product-engineering struggles: sealing, heating,
-condensing, connecting unlike materials, and making a real prototype behave
-outside the clean boundaries of a paper design.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><div class="thumb"><img alt="" decoding="async" height="414" loading="lazy" src="/projects/seawater-desalination-device/desalination-field-installation.png" width="665"/></div><figcaption>Outdoor collector-field installation for the desalination system.
-</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" height="1156" loading="lazy" src="/projects/seawater-desalination-device/desalination-flow-diagram.png" width="1981"/></div><figcaption>Process schematic for the solar-assisted multi-effect evaporation desalination device.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" height="483" loading="lazy" src="/projects/seawater-desalination-device/desalination-system-render.png" width="645"/></div><figcaption>Concept render of the integrated desalination sub-unit, solar thermal modules, PV cells, and support frame.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" height="2689" loading="lazy" src="/projects/seawater-desalination-device/2011-mephi-lbb-lab-06.jpg" width="4034"/></div><figcaption>Lab-scale desalination hardware in the MEPhI lab, with vacuum, heating, and condensation hardware under active development.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" height="1960" loading="lazy" src="/projects/seawater-desalination-device/2011-mephi-lbb-lab-deposition-stand-01.jpg" width="1558"/></div><figcaption>The plasma deposition vessel in 2011, from the work on black coatings for the collector pipes.</figcaption></figure></div></div>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Applied R&amp;D</p><h1 class="project-title">Seawater Desalination Device</h1><p class="project-subtitle">A solar device that makes fresh water from seawater and uses the same heat twelve times.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="The sun heats a collector, its steam boils seawater in the first of twelve vessels, and the steam of each vessel boils the next one at lower pressure, giving 850 to 910 liters of fresh water a day." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/seawater-desalination-device.webp?v=1797483758" width="960"/><img alt="The sun heats a collector, its steam boils seawater in the first of twelve vessels, and the steam of each vessel boils the next one at lower pressure, giving 850 to 910 liters of fresh water a day." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/seawater-desalination-device-dark.webp?v=1797483758" width="960"/><figcaption>Steam from each vessel boils the seawater in the next one at a lower pressure, so the same heat is used twelve times. The pilot plant in Oman made 850–910 liters of fresh water a day. Simplified drawing.
+</figcaption></figure><article class="project-body"><p>The laboratory at MEPhI where I studied developed this device, and all its
+students took part. For us it was like a research assistant's job: we had our
+own plasma work, and helped with the device when the project needed hands.</p></article></section><section class="project-more"><p>The work ranged from vacuum condensation and boiling salt water to solar
+collectors, joints between glass and metal, and plasma deposition of the black
+coating on the collector pipes. It was a side job, but it taught us a lot about
+the practical side of making a product: sealing, heating, condensing, connecting
+unlike materials, and making a real prototype work outside the clean boundaries
+of a paper design.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: The solar collectors of the desalination system, installed outdoors." class="thumb" type="button"><img alt="" data-full="/projects/seawater-desalination-device/desalination-field-installation.png" decoding="async" height="414" loading="lazy" src="generated/pages/projects/seawater-desalination-device/desalination-field-installation.png.webp?v=1797483758" width="665"/></button><figcaption>The solar collectors of the desalination system, installed outdoors.
+</figcaption></figure><figure><button aria-label="Enlarge: Flow diagram of the plant, from the solar collectors (1) through the twelve evaporation vessels (5) to the tanks of fresh water." class="thumb" type="button"><img alt="" data-full="/projects/seawater-desalination-device/desalination-flow-diagram.png" decoding="async" height="1156" loading="lazy" src="generated/pages/projects/seawater-desalination-device/desalination-flow-diagram.png.webp?v=1797483758" width="1981"/></button><figcaption>Flow diagram of the plant, from the solar collectors (1) through the twelve evaporation vessels (5) to the tanks of fresh water.
+</figcaption></figure><figure><button aria-label="Enlarge: Model of the whole system: the desalination unit, the solar thermal modules, the PV cells and the supporting frame." class="thumb" type="button"><img alt="" data-full="/projects/seawater-desalination-device/desalination-system-render.png" decoding="async" height="483" loading="lazy" src="generated/pages/projects/seawater-desalination-device/desalination-system-render.png.webp?v=1797483758" width="645"/></button><figcaption>Model of the whole system: the desalination unit, the solar thermal modules, the PV cells and the supporting frame.
+</figcaption></figure><figure><button aria-label="Enlarge: Desalination hardware under development in the MEPhI laboratory in 2011, with its vacuum, heating and condensation parts." class="thumb" type="button"><img alt="" data-full="/projects/seawater-desalination-device/2011-mephi-lbb-lab-06.jpg" decoding="async" height="2689" loading="lazy" src="generated/pages/projects/seawater-desalination-device/2011-mephi-lbb-lab-06.jpg.webp?v=1797483758" width="4034"/></button><figcaption>Desalination hardware under development in the MEPhI laboratory in 2011, with its vacuum, heating and condensation parts.
+</figcaption></figure><figure><button aria-label="Enlarge: The plasma deposition vessel in 2011, from the work on black coatings for the collector pipes." class="thumb" type="button"><img alt="" data-full="/projects/seawater-desalination-device/2011-mephi-lbb-lab-deposition-stand-01.jpg" decoding="async" height="1960" loading="lazy" src="generated/pages/projects/seawater-desalination-device/2011-mephi-lbb-lab-deposition-stand-01.jpg.webp?v=1797483758" width="1558"/></button><figcaption>The plasma deposition vessel in 2011, from the work on black coatings for the collector pipes.</figcaption></figure></div></div>
+
+                <nav class="project-next" aria-label="More projects">
+                    <a class="project-next-card" href="projects/oxygen-removal-graphite-wall/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/oxygen-removal-graphite-wall.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/oxygen-removal-graphite-wall-dark.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>Next project</small>
+                            <strong>Oxygen Removal from Graphite Wall</strong>
+                            <span>How energetic can cleaning ions be before they start burying the oxygen they are meant to remove? A part of my doctoral work.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="projects.html#seawater-desalination-device">All 16 projects</a>
+                </nav>
             </main>
 
             <aside class="project-rail project-rail--right">
@@ -359,10 +385,73 @@ outside the clean boundaries of a paper design.</p></section><h2 class="project-
 
 </div>
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"></script>
-  <script defer src="scripts/project_detail_ui.js?v=1797472552"></script>
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/index.html">Arseniy Kuzmin</a>, experimental physicist</p>
+    <p class="site-footer-links">
+        <span class="email-hint"><button class="email-user-copy" type="button" data-copy-text="arseniy.a.kuzmin" aria-label="Copy email username">arseniy.a.kuzmin</button> at gmail</span>
+        <a href="https://github.com/queezz" target="_blank" rel="noopener noreferrer"><img src="img/github.svg" alt="" width="22" height="22" loading="lazy">GitHub</a>
+        <a href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><img src="img/google-scholar.svg" alt="" width="22" height="22" loading="lazy">Google Scholar</a>
+    </p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('.email-user-copy[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+
+            function markCopied() {
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797483758"></script>
 
 </body>
 

@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>Arseniy Kuzmin: CV</title>
+    <link rel="canonical" href="https://arseniykuzmin.github.io/cv.html">
+    <link rel="alternate" href="https://queezz.github.io/cv.html">
+
+    
+    <meta name="description" content="Experimental physicist: plasma–surface interactions and spectroscopy. Kyoto University, Kyoto, Japan.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Arseniy Kuzmin">
+    <meta property="og:title" content="Arseniy Kuzmin: CV">
+    <meta property="og:description" content="Experimental physicist: plasma–surface interactions and spectroscopy. Kyoto University, Kyoto, Japan.">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/about.jpg?v=1797483758">
+    <meta property="og:image:width" content="630">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Portrait of Arseniy Kuzmin">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797483758">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <link rel="stylesheet" href="styles/about.css?v=1797483758">
+    <meta name="keywords" content="physics, fusion, hydrogen, oxygen, tokamak">
+    <meta name="viewport" content="width=device-width">
+
+</head>
+
+<body>
+<a class="skip-link" href="cv.html#content">Skip to content</a>
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/index.html">Arseniy Kuzmin</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top hidden>
+            CV
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Menu">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="Primary">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/projects.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Projects</a></li>
+                <li><a href="/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Publications</a></li>
+                <li><a href="/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Conferences</a></li>
+                <li><a href="/cv.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Switch theme"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    if (toggleButton) {
+        const action = isDark ? 'Light theme' : 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797483758"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">Back to top</span>
+    </button>
+
+
+<div class="main-content" id="content" tabindex="-1">
+    
+        <main class="about-landing">
+        <section class="personal-info about-hero" aria-labelledby="title">
+            <div class="photo">
+                <div class="photo-frame">
+
+                    <picture>
+                        <source srcset="generated/about/kaa-480.webp?v=1797483758" type="image/webp">
+                        <img src="static/kaa.png" alt="Arseniy Kuzmin" width="480" height="594" decoding="async" fetchpriority="high">
+                    </picture>
+
+                </div>
+            </div>
+
+            <div class="info">
+                <p id="location" class="about-kicker">Kyoto University / Kyoto, Japan</p>
+                <h1 id="title">Arseniy Kuzmin</h1>
+                <p class="about-role">Experimental physicist: plasma–surface interactions and spectroscopy</p>
+                <p id="profile">I am an experimental physicist. I study how plasmas interact with surfaces, I measure them by their light, and I build the diagnostics and control systems the experiments need.</p>
+                <div class="about-contact" aria-label="Contact and working languages">
+                    <a class="about-button" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer"><img src="img/github.svg" alt="" width="24" height="24">GitHub</a>
+                    <a class="about-button" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"><img src="img/google-scholar.svg" alt="" width="24" height="24">Google Scholar</a>
+                    <span class="email-hint">
+                        <button class="email-user-copy" type="button" data-copy-text="arseniy.a.kuzmin" aria-label="Copy email username">arseniy.a.kuzmin</button>
+                        <span>at gmail</span>
+                    </span>
+                    <span>EN / JP</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="landing-section capabilities-section" aria-labelledby="capabilities-title">
+            <header class="landing-section-header">
+                <h2 id="capabilities-title">What I work on</h2>
+            </header>
+            <div class="capabilities-overview" id="skills">
+                <div class="capability-list">
+
+                    <article class="capability-item reveal-item">
+                        <span class="capability-index">01</span>
+                        <div class="capability-copy">
+                            <h3>Plasma-facing materials &amp; fusion devices</h3>
+                            <p>Hydrogen retention, impurity transport, wall-interaction studies, and TDS / spectroscopy diagnostics on QUEST, LHD, and Tore Supra.</p>
+                        </div>
+                    </article>
+
+                    <article class="capability-item reveal-item">
+                        <span class="capability-index">02</span>
+                        <div class="capability-copy">
+                            <h3>Spectroscopy &amp; molecular diagnostics</h3>
+                            <p>Atomic and molecular spectroscopy (<a href='https://www.horiba.com/int/scientific/technologies/vacuum-ultra-violet-spectroscopy/vacuum-ultra-violet-spectroscopy/' target='_blank' rel='noopener noreferrer'>VUV</a>, <a href='https://en.wikipedia.org/wiki/Laser-induced_breakdown_spectroscopy' target='_blank' rel='noopener noreferrer'>LIBS</a>, Raman), including BH, H<sub>2</sub>, and C emission analysis with CR models for H and He.</p>
+                        </div>
+                    </article>
+
+                    <article class="capability-item reveal-item">
+                        <span class="capability-index">03</span>
+                        <div class="capability-copy">
+                            <h3>Experimental systems &amp; diagnostics</h3>
+                            <p>Mechanical design and integration of plasma, vacuum, optical, control, and diagnostic systems from concept through working instruments.</p>
+                        </div>
+                    </article>
+
+                    <article class="capability-item reveal-item">
+                        <span class="capability-index">04</span>
+                        <div class="capability-copy">
+                            <h3>Teaching &amp; Mentoring</h3>
+                            <p>Undergraduate physics teaching, research mentoring, student-built instruments, and Kyoto University students presenting at conferences.</p>
+                        </div>
+                    </article>
+
+                </div>
+                <details class="toolbox-disclosure reveal-item">
+                    <summary>Toolbox: code/data &middot; modeling &middot; DAQ/control &middot; CAD/mechanical design</summary>
+                    <div class="toolbox-panel">
+
+                        <p class="toolbox-group">
+                            <span class="toolbox-group-label">Code/data:</span>
+                            <span class="toolbox-items">
+
+                                <span>Python/Jupyter</span>
+
+                                <span>NumPy/SciPy</span>
+
+                                <span>pandas</span>
+
+                                <span>matplotlib</span>
+
+                                <span>xarray/NetCDF</span>
+
+                                <span>Git</span>
+
+                            </span>
+                        </p>
+
+                        <p class="toolbox-group">
+                            <span class="toolbox-group-label">Modeling:</span>
+                            <span class="toolbox-items">
+
+                                <span>TMAP7/8</span>
+
+                                <span>FESTIM</span>
+
+                                <span>MCNP</span>
+
+                                <span>SRIM/TRIM</span>
+
+                                <span>CR models</span>
+
+                            </span>
+                        </p>
+
+                        <p class="toolbox-group">
+                            <span class="toolbox-group-label">DAQ/control:</span>
+                            <span class="toolbox-items">
+
+                                <span>Raspberry Pi</span>
+
+                                <span>ESP32</span>
+
+                                <span>NI tools</span>
+
+                                <span>PyQt/Flask UIs</span>
+
+                                <span>KiCad</span>
+
+                            </span>
+                        </p>
+
+                        <p class="toolbox-group">
+                            <span class="toolbox-group-label">Design:</span>
+                            <span class="toolbox-items">
+
+                                <span>Inventor</span>
+
+                                <span>SolidWorks</span>
+
+                                <span>Fusion 360</span>
+
+                                <span>vacuum/plasma/spectroscopy hardware integration</span>
+
+                            </span>
+                        </p>
+
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <section class="landing-section education-section" aria-labelledby="education-title">
+            <header class="landing-section-header">
+                <h2 id="education-title">Education</h2>
+                <p>MEPhI, Moscow</p>
+            </header>
+            <div class="education-container" id="education">
+
+                <details class="education-item reveal-item">
+                    <summary>
+                        <span class="education-summary-main">
+                            <span class="education-item-degree">Ph.D. in Plasma Physics: Plasma-Surface Interactions</span>
+                            <span class="education-item-university">National Research Nuclear University MEPhI</span>
+                        </span>
+                        <span class="education-item-graduation">05/2008–01/2012</span>
+                    </summary>
+                    <div class="education-item-body">
+                        <p class="education-item-title">Physical processes of oxygen depletion from plasma facing materials by hydrogen plasma treatment</p>
+                        <a href="https://en.wikipedia.org/wiki/National_Research_Nuclear_University_MEPhI_(Moscow_Engineering_Physics_Institute)" target="_blank" rel="noopener noreferrer">National Research Nuclear University MEPhI</a>
+                        <div class="education-item-location">Moscow, Russia</div>
+                    </div>
+                </details>
+
+                <details class="education-item reveal-item">
+                    <summary>
+                        <span class="education-summary-main">
+                            <span class="education-item-degree">Master of Science in Nuclear and Particle Physics: Plasma Physics</span>
+                            <span class="education-item-university">National Research Nuclear University MEPhI</span>
+                        </span>
+                        <span class="education-item-graduation">09/2002–04/2008</span>
+                    </summary>
+                    <div class="education-item-body">
+                        <p class="education-item-title">Analysis of hydrogen isotope retention in Tore Supra tokamak tiles</p>
+                        <a href="http://mephi.ru/" target="_blank" rel="noopener noreferrer">National Research Nuclear University MEPhI</a>
+                        <div class="education-item-location">Moscow, Russia</div>
+                    </div>
+                </details>
+
+            </div>
+        </section>
+
+        <section class="landing-section experience-section" aria-labelledby="experience-title">
+            <header class="landing-section-header">
+                <h2 id="experience-title">Experience</h2>
+                <p>2006–present</p>
+            </header>
+            <div class="experience-container" id="experience">
+
+                <details class="experience-item reveal-item" open>
+                    <summary class="experience-summary">
+                        <span class="experience-summary-main">
+                            <span class="experience-title">Senior Lecturer</span>
+                            <span class="experience-employer">Kyoto University / Kyoto, Japan</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-dates">12/2018–present</span>
+                        </span>
+                    </summary>
+                    <div class="experience-description">
+                        <p class="experience-affiliation"><a href="https://www.kyoto-u.ac.jp/en" target="_blank" rel="noopener noreferrer">Kyoto University</a> (Kyoto, Japan)</p>
+                        <p>Research on hydrogen interaction with materials and surface analysis using laser-based diagnostics. Supervising students and teaching undergraduate physics. Collaborating with <a href='https://www.triam.kyushu-u.ac.jp/QUEST_HP/indexen.html' target='_blank' rel='noopener noreferrer'>Kyushu University</a> and <a href='http://www.nifs.ac.jp/index.html' target='_blank' rel='noopener noreferrer'>NIFS</a>.</p>
+                    </div>
+                </details>
+
+                <details class="experience-item reveal-item">
+                    <summary class="experience-summary">
+                        <span class="experience-summary-main">
+                            <span class="experience-title">Research Fellow</span>
+                            <span class="experience-employer">National Institute for Fusion Science / Toki, Gifu, Japan</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-dates">04/2017–11/2018</span>
+                        </span>
+                    </summary>
+                    <div class="experience-description">
+                        <p class="experience-affiliation"><a href="https://www.nifs.ac.jp/en/" target="_blank" rel="noopener noreferrer">National Institute for Fusion Science</a> (Toki, Gifu, Japan)</p>
+                        <p>Studied impurity flows in the edge plasma of the Large Helical Device using a high-resolution Echelle spectrometer. Developed a custom Python tool to process raw spectrometer images. Analyzed molecular hydrogen emission and isotope effects on carbon transport.</p>
+                    </div>
+                </details>
+
+                <details class="experience-item reveal-item">
+                    <summary class="experience-summary">
+                        <span class="experience-summary-main">
+                            <span class="experience-title">Research Fellow</span>
+                            <span class="experience-employer">Kyushu University, RIAM, QUEST tokamak / Kasuga, Fukuoka, Japan</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-dates">06/2013–03/2017</span>
+                        </span>
+                    </summary>
+                    <div class="experience-description">
+                        <p class="experience-affiliation"><a href="https://www.triam.kyushu-u.ac.jp/QUEST_HP/indexen.html" target="_blank" rel="noopener noreferrer">Kyushu University, RIAM, QUEST tokamak</a> (Kasuga, Fukuoka, Japan)</p>
+                        <p>Developed a novel permeation probe to measure atomic hydrogen flux to fusion device walls. Applied it in the QUEST tokamak to study gas balance and discovered significant hydrogen retention at far wall locations shielded from direct plasma exposure.</p>
+                    </div>
+                </details>
+
+                <details class="experience-item reveal-item">
+                    <summary class="experience-summary">
+                        <span class="experience-summary-main">
+                            <span class="experience-title">Leading Scientist</span>
+                            <span class="experience-employer">Research Institute of Technical Physics and Automation (NIITFA) / Moscow, Russia</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-dates">10/2012–05/2013</span>
+                        </span>
+                    </summary>
+                    <div class="experience-description">
+                        <p class="experience-affiliation"><a href="https://niitfa.ru/" target="_blank" rel="noopener noreferrer">Research Institute of Technical Physics and Automation (NIITFA)</a> (Moscow, Russia)</p>
+                        <p>Developed and patented a novel radiographic filter that enhances resolution in non-destructive inspection. Now implemented in the production of fission reactor fuel assemblies.</p>
+                    </div>
+                </details>
+
+                <details class="experience-item reveal-item">
+                    <summary class="experience-summary">
+                        <span class="experience-summary-main">
+                            <span class="experience-title">Researcher</span>
+                            <span class="experience-employer">National Research Nuclear University MEPhI / Moscow, Russia</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-dates">04/2008–09/2012</span>
+                        </span>
+                    </summary>
+                    <div class="experience-description">
+                        <p class="experience-affiliation"><a href="https://eng.mephi.ru/" target="_blank" rel="noopener noreferrer">National Research Nuclear University MEPhI</a> (Moscow, Russia)</p>
+                        <p>Collaborated with the Tore Supra team to improve glow-discharge cleaning for tokamak operation. Proposed a new scenario that significantly increased efficiency and reduced cleaning time. Designed a multi-species deposition device for tungsten-carbon thin films, later upgraded for safe boron-carbon film deposition. My prototype informed the development of an advanced system used to optimize boronization for the ITER project.</p>
+                    </div>
+                </details>
+
+                <details class="experience-item reveal-item">
+                    <summary class="experience-summary">
+                        <span class="experience-summary-main">
+                            <span class="experience-title">Research Engineer</span>
+                            <span class="experience-employer">National Research Nuclear University MEPhI / Moscow, Russia</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-dates">03/2006–03/2008</span>
+                        </span>
+                    </summary>
+                    <div class="experience-description">
+                        <p class="experience-affiliation"><a href="https://eng.mephi.ru/" target="_blank" rel="noopener noreferrer">National Research Nuclear University MEPhI</a> (Moscow, Russia)</p>
+                        <p>Earned my M.Sc. and Ph.D. while working in this lab, gaining hands-on experience with vacuum and plasma systems. Investigated hydrogen retention in plasma-facing components of the <a href='https://en.wikipedia.org/wiki/WEST_(formerly_Tore_Supra)' target='_blank' rel='noopener noreferrer'>Tore Supra tokamak</a>. Found significantly higher retention in in-vessel graphite tiles compared to lab-exposed samples, identifying the amorphous surface layer as the main retention site. Later contract work revealed that trace oxygen in the gas mix dramatically increases hydrogen retention.</p>
+                    </div>
+                </details>
+
+            </div>
+        </section>
+
+        <nav class="about-onward" aria-label="The work itself">
+
+            <a class="about-button" href="projects.html">16 projects</a>
+
+            <a class="about-button" href="conferences.html">39 conference talks and posters</a>
+
+            <a class="about-button" href="publications.html">51 publications</a>
+
+        </nav>
+        </main>
+
+</div>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/index.html">Arseniy Kuzmin</a>, experimental physicist</p>
+    <p class="site-footer-links">
+        <span class="email-hint"><button class="email-user-copy" type="button" data-copy-text="arseniy.a.kuzmin" aria-label="Copy email username">arseniy.a.kuzmin</button> at gmail</span>
+        <a href="https://github.com/queezz" target="_blank" rel="noopener noreferrer"><img src="img/github.svg" alt="" width="22" height="22" loading="lazy">GitHub</a>
+        <a href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><img src="img/google-scholar.svg" alt="" width="22" height="22" loading="lazy">Google Scholar</a>
+    </p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('.email-user-copy[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+
+            function markCopied() {
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+    <script>
+(function () {
+    var educationItems = Array.prototype.slice.call(document.querySelectorAll('.education-item'));
+    if (educationItems.length < 2 || !window.matchMedia) return;
+
+    var desktopQuery = window.matchMedia('(min-width: 761px)');
+    var syncing = false;
+
+    function setSyncing(value) {
+        syncing = value;
+    }
+
+    function syncEducation(open) {
+        setSyncing(true);
+        educationItems.forEach(function (item) {
+            item.open = open;
+        });
+        window.requestAnimationFrame(function () {
+            setSyncing(false);
+        });
+    }
+
+    function normalizeDesktopState() {
+        if (!desktopQuery.matches) return;
+        var anyOpen = educationItems.some(function (item) {
+            return item.open;
+        });
+        syncEducation(anyOpen);
+    }
+
+    educationItems.forEach(function (item) {
+        item.addEventListener('toggle', function () {
+            if (syncing || !desktopQuery.matches) return;
+            syncEducation(item.open);
+        });
+    });
+
+    if (desktopQuery.addEventListener) {
+        desktopQuery.addEventListener('change', normalizeDesktopState);
+    } else if (desktopQuery.addListener) {
+        desktopQuery.addListener(normalizeDesktopState);
+    }
+
+    normalizeDesktopState();
+})();
+
+(function () {
+    var reduceMotion = false;
+    if (window.matchMedia) {
+        reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    }
+
+    if (reduceMotion || !('IntersectionObserver' in window)) return;
+
+    var items = document.querySelectorAll('.reveal-item');
+    if (!items.length) return;
+
+    document.documentElement.classList.add('about-reveal-ready');
+
+    var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+        });
+    }, {
+        rootMargin: '0px 0px -8% 0px',
+        threshold: 0.08
+    });
+
+    items.forEach(function (item) {
+        observer.observe(item);
+    });
+})();
+    </script>
+
+</body>
+
+</html>

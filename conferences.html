@@ -30,26 +30,27 @@
     <meta property="og:site_name" content="Arseniy Kuzmin">
     <meta property="og:title" content="Arseniy Kuzmin: Conferences">
     <meta property="og:description" content="22 international and 17 domestic conference contributions on plasma–surface interaction, hydrogen and spectroscopy, and 13 presentations by students.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/conferences.jpg?v=1797472552">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/conferences.jpg?v=1797483758">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="A conference badge with Arseniy Kuzmin&#39;s portrait, in front of a globe with a dot for each country">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797472552">
+    <link rel="stylesheet" href="styles/styles.css?v=1797483758">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
-    <link rel="stylesheet" href="styles/rail.css?v=1797472552">
-    <link rel="stylesheet" href="styles/citations.css?v=1797472552">
+    <link rel="stylesheet" href="styles/rail.css?v=1797483758">
+    <link rel="stylesheet" href="styles/citations.css?v=1797483758">
     <meta name="keywords" content="physics, fusion, hydrogen, oxygen, tokamak">
     <meta name="viewport" content="width=device-width">
 
 </head>
 
 <body>
+<a class="skip-link" href="conferences.html#content">Skip to content</a>
 
 
 
@@ -65,11 +66,11 @@
         </button>
         <nav class="primary-nav" aria-label="Primary">
             <ul class="nav-menu" id="primary-menu">
-                <li><a href="/index.html">About</a></li>
-                <li><a href="/conferences.html" class="is-active" aria-current="page">Conferences</a></li>
-                <li><a href="/publications.html">Publications</a></li>
-                <li><a href="/projects.html">Projects</a></li>
-                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Toggle dark mode">🌙</button></li>
+                <li><a href="/projects.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Projects</a></li>
+                <li><a href="/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Publications</a></li>
+                <li><a href="/conferences.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Conferences</a></li>
+                <li><a href="/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Switch theme"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
             </ul>
         </nav>
     </div>
@@ -110,7 +111,11 @@ function updateToggleIcon() {
     const toggleButton = document.getElementById('darkModeToggle');
     const isDark = document.documentElement.classList.contains('dark-mode');
     if (toggleButton) {
-        toggleButton.textContent = isDark ? '🌝' : '🌚';
+        const action = isDark ? 'Light theme' : 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
     }
 }
 
@@ -214,7 +219,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797472552"></script>
+    <script src="scripts/scroltotop.js?v=1797483758"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -222,17 +227,18 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
         <span class="scroll-to-top-label">Back to top</span>
     </button>
 
-<div class="main-content">
+
+<main class="main-content" id="content" tabindex="-1">
     
 
         <div class="rail-page">
             <h1 class="visually-hidden">Conferences</h1>
-            <aside class="page-rail" id="page-rail" aria-label="Find conferences" data-noun="conferences" data-rest="in all 52 conferences">
+            <aside class="page-rail" id="page-rail" aria-label="Find conferences" data-noun="contributions" data-rest="in all 52 contributions">
                 <div class="rail-box">
                     <label class="rail-label" for="conferenceFilter">Find</label>
                     <input type="search" id="conferenceFilter" class="rail-find" placeholder="Title, meeting, city…" autocomplete="off">
                     <div class="rail-state">
-                        <p class="rail-count is-rest" role="status" data-rail-count>in all 52 conferences</p>
+                        <p class="rail-count is-rest" role="status" data-rail-count>in all 52 contributions</p>
                         <button class="rail-clear is-idle" type="button" data-rail-clear>Clear</button>
                     </div>
                 </div>
@@ -266,7 +272,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
             <span data-pill-text>Find</span>
         </button>
             <div class="rail-main">
-        <p class="rail-empty" data-rail-empty hidden>No conferences match this search.</p>
+        <p class="rail-empty" data-rail-empty hidden>No contributions match this search.</p>
 
         <div class="citations paper-grid" id="conference-list">
 
@@ -330,7 +336,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <h2 class="paper-title">BH molecular emission in the divertor region of LHD: dependence on magnetic axis, plasma parameters, and multi-view spectroscopy</h2>
                 <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Goto</span>, <span class="author-name">T. Kawate</span>, <span class="author-name">S. Masuzaki</span>, <span class="author-name">M. Shoji</span>, <span class="author-name">F. Nespoli</span>, <span class="author-name">R. Lunsford</span>, <span class="author-name">E. Gilson</span>, <span class="author-name">M. Hasuo</span></div>
                 <div class="paper-meta">
-                    <span>27th International Conference on Plasma Surface Interactions in Controlled Fusion Devices</span>
+                    <span>27th International Conference on Plasma Surface Interactions in Controlled Fusion Devices (PSI-27)</span>
                     <span>📍 Regensburg, Germany</span>
                     <span>17-22 May 2026</span>
 
@@ -512,7 +518,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <h2 class="paper-title">Effect of oxygen on plasma driven permeation of hydrogen through metal membranes</h2>
                 <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">K. Miura</span>, <span class="author-name">S. Kurokawa</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
                 <div class="paper-meta">
-                    <span>International conference on materials innovation for sustainable development goals (MRM2023 / IUMRS-ICA2023)</span>
+                    <span>International Conference on Materials Innovation for Sustainable Development Goals (MRM2023 / IUMRS-ICA2023)</span>
                     <span>📍 Kyoto, Japan</span>
                     <span>11-16 December 2023</span>
 
@@ -648,8 +654,8 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <h2 class="paper-title">Atomic and ionic hydrogen flux probe for quantitative in-situ monitoring of hydrogen recycling</h2>
                 <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">K. Miura</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span></div>
                 <div class="paper-meta">
-                    <span>25th international conference on plasma surface interactions in controlled fusion devices (PSI-25)</span>
-                    <span>📍 Korea (online)</span>
+                    <span>25th International Conference on Plasma Surface Interactions in Controlled Fusion Devices (PSI-25)</span>
+                    <span>📍 Jeju, Korea (online)</span>
                     <span>13-17 June 2022</span>
 
                     <span>📌 poster presentation</span>
@@ -672,11 +678,33 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <h2 class="paper-title">Investigation of oxide formation kinetics on PdCu alloy and its effect on hydrogen permeation during plasma irradiation</h2>
                 <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">K. Miura</span>, <span class="author-name">N. Kageyama</span>, <span class="author-name">S. Kurokawa</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Hasuo</span></div>
                 <div class="paper-meta">
-                    <span>Winter joint workshop of the National Institute for Fusion Science</span>
+                    <span>Winter Joint Workshop of the National Institute for Fusion Science</span>
                     <span>📍 Japan (online)</span>
                     <span>23 December 2021</span>
 
                     <span>🎤 oral presentation</span>
+
+                </div>
+            </article>
+
+
+
+            <article class="paper-card conference-card" data-scope="international" data-years="2021" style="--badge-hue: 88">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">ITC-30</span>
+
+                    </div>
+                    <span class="paper-year">2021</span>
+                </div>
+                <h2 class="paper-title">Oxygen effect on hydrogen permeability through PdCu membrane under hydrogen plasma irradiation</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">K. Miura</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Hasuo</span></div>
+                <div class="paper-meta">
+                    <span>30th International Toki Conference on Plasma and Fusion Research (ITC-30)</span>
+                    <span>📍 Toki, Japan (online)</span>
+                    <span>16-19 November 2021</span>
+
+                    <span>📌 poster presentation</span>
 
                 </div>
             </article>
@@ -742,31 +770,9 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <h2 class="paper-title">Investigation of radial distribution of atomic hydrogen flow to the plasma facing components in steady state tokamak operation</h2>
                 <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">H. Idei</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">S. Mori</span>, <span class="author-name">N. Yoneda</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">T. Ido</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">R. Ikezoe</span>, <span class="author-name">M. Hasegawa</span>, <span class="author-name">K. Kuroda</span>, <span class="author-name">K. Kono</span>, <span class="author-name">S. Matsuo</span>, <span class="author-name">T. Nagata</span>, <span class="author-name">S. Shimabukuro</span>, <span class="author-name">A. Higashijima</span>, <span class="author-name">I. Niiya</span>, <span class="author-name">H. Zushi</span></div>
                 <div class="paper-meta">
-                    <span>24th international conference on plasma surface interactions in controlled fusion devices (PSI-24)</span>
+                    <span>24th International Conference on Plasma Surface Interactions in Controlled Fusion Devices (PSI-24)</span>
                     <span>📍 Jeju, Korea (online)</span>
                     <span>25-29 January 2021</span>
-
-                    <span>📌 poster presentation</span>
-
-                </div>
-            </article>
-
-
-
-            <article class="paper-card conference-card" data-scope="international" data-years="2021" style="--badge-hue: 88">
-                <div class="paper-card-top">
-                    <div class="paper-card-badges">
-                        <span class="venue-badge">ITC-30</span>
-
-                    </div>
-                    <span class="paper-year">2021</span>
-                </div>
-                <h2 class="paper-title">Oxygen effect on hydrogen permeability through PdCu membrane under hydrogen plasma irradiation</h2>
-                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">K. Miura</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Hasuo</span></div>
-                <div class="paper-meta">
-                    <span>30th international Toki conference (ITC-30)</span>
-                    <span>📍 Toki, Japan (online)</span>
-                    <span>2021</span>
 
                     <span>📌 poster presentation</span>
 
@@ -799,6 +805,28 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
 
+            <article class="paper-card conference-card" data-scope="international" data-years="2020" style="--badge-hue: 96">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">ITC-29</span>
+
+                    </div>
+                    <span class="paper-year">2020</span>
+                </div>
+                <h2 class="paper-title">Ro-vibrational population distribution in the ground state of hydrogen and deuterium molecules in LHD peripheral plasma deduced from emission spectroscopy</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">T. Nakano</span>, <span class="author-name">G. Kawamura</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">T. Morisaki</span></div>
+                <div class="paper-meta">
+                    <span>29th International Toki Conference on Plasma and Fusion Research (ITC-29)</span>
+                    <span>📍 Toki, Japan</span>
+                    <span>27-30 October 2020</span>
+
+                    <span>📌 poster presentation</span>
+
+                </div>
+            </article>
+
+
+
             <article class="paper-card conference-card" data-scope="students" data-years="2020" style="--badge-hue: 55">
                 <div class="paper-card-top">
                     <div class="paper-card-badges">
@@ -817,28 +845,6 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                     <span>8-11 September 2020</span>
 
                     <span>🎤 oral presentation</span>
-
-                </div>
-            </article>
-
-
-
-            <article class="paper-card conference-card" data-scope="international" data-years="2020" style="--badge-hue: 96">
-                <div class="paper-card-top">
-                    <div class="paper-card-badges">
-                        <span class="venue-badge">ITC-29</span>
-
-                    </div>
-                    <span class="paper-year">2020</span>
-                </div>
-                <h2 class="paper-title">Ro-vibrational population distribution in the ground state of hydrogen and deuterium molecules in LHD peripheral plasma deduced from emission spectroscopy</h2>
-                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">T. Nakano</span>, <span class="author-name">G. Kawamura</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">T. Morisaki</span></div>
-                <div class="paper-meta">
-                    <span>29th international Toki conference (ITC-29)</span>
-                    <span>📍 Toki, Japan</span>
-                    <span>2020</span>
-
-                    <span>📌 poster presentation</span>
 
                 </div>
             </article>
@@ -917,6 +923,28 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
 
+            <article class="paper-card conference-card" data-scope="international" data-years="2018" style="--badge-hue: 175">
+                <div class="paper-card-top">
+                    <div class="paper-card-badges">
+                        <span class="venue-badge">ITC-27 &amp; APPTC2018</span>
+
+                    </div>
+                    <span class="paper-year">2018</span>
+                </div>
+                <h2 class="paper-title">Helium and carbon collisional-radiative model for evaluation of plasma parameters in stochastic layer of LHD</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">T. Nakano</span>, <span class="author-name">G. Kawamura</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">T. Morisaki</span></div>
+                <div class="paper-meta">
+                    <span>27th International Toki Conference on Plasma and Fusion Research &amp; 13th Asia Pacific Plasma Theory Conference (ITC-27 &amp; APPTC2018)</span>
+                    <span>📍 Toki, Japan</span>
+                    <span>19-22 November 2018</span>
+
+                    <span>📌 poster presentation</span>
+
+                </div>
+            </article>
+
+
+
             <article class="paper-card conference-card" data-scope="domestic" data-years="2018" style="--badge-hue: 144">
                 <div class="paper-card-top">
                     <div class="paper-card-badges">
@@ -963,20 +991,20 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
 
-            <article class="paper-card conference-card" data-scope="international" data-years="2018" style="--badge-hue: 175">
+            <article class="paper-card conference-card" data-scope="international" data-years="2017" style="--badge-hue: 318">
                 <div class="paper-card-top">
                     <div class="paper-card-badges">
-                        <span class="venue-badge">ITC-27 &amp; APPTC2018</span>
+                        <span class="venue-badge">ITC-26 &amp; APFA-11</span>
 
                     </div>
-                    <span class="paper-year">2018</span>
+                    <span class="paper-year">2017</span>
                 </div>
-                <h2 class="paper-title">Helium and carbon collisional-radiative model for evaluation of plasma parameters in stochastic layer of LHD</h2>
-                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">T. Nakano</span>, <span class="author-name">G. Kawamura</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">T. Morisaki</span></div>
+                <h2 class="paper-title">Investigation of the impurity flow velocity and temperature in the edge plasma of LHD: dependence on density and isotope effect</h2>
+                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">T. Nakano</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">M. Goto</span>, <span class="author-name">T. Morisaki</span></div>
                 <div class="paper-meta">
-                    <span>27th international Toki conference &amp; 13th Asia Pacific Plasma Theory Conference (ITC-27 &amp; APPTC2018)</span>
+                    <span>26th International Toki Conference on Plasma and Fusion Research &amp; 11th Asia Plasma and Fusion Association Conference (ITC-26 &amp; APFA-11)</span>
                     <span>📍 Toki, Japan</span>
-                    <span>2018</span>
+                    <span>5-8 December 2017</span>
 
                     <span>📌 poster presentation</span>
 
@@ -1009,28 +1037,6 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 
 
-            <article class="paper-card conference-card" data-scope="international" data-years="2017" style="--badge-hue: 318">
-                <div class="paper-card-top">
-                    <div class="paper-card-badges">
-                        <span class="venue-badge">ITC-26 &amp; APFA-11</span>
-
-                    </div>
-                    <span class="paper-year">2017</span>
-                </div>
-                <h2 class="paper-title">Investigation of the impurity flow velocity and temperature in the edge plasma of LHD: dependence on density and isotope effect</h2>
-                <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Hasuo</span>, <span class="author-name">T. Shikama</span>, <span class="author-name">T. Nakano</span>, <span class="author-name">K. Fujii</span>, <span class="author-name">M. Goto</span>, <span class="author-name">T. Morisaki</span></div>
-                <div class="paper-meta">
-                    <span>26th international Toki conference on plasma and fusion research &amp; 11th Asia Plasma and Fusion Association Conference (ITC-26 &amp; APFA-11)</span>
-                    <span>📍 Toki, Japan</span>
-                    <span>2017</span>
-
-                    <span>📌 poster presentation</span>
-
-                </div>
-            </article>
-
-
-
             <article class="paper-card conference-card" data-scope="international" data-years="2016" style="--badge-hue: 101">
                 <div class="paper-card-top">
                     <div class="paper-card-badges">
@@ -1042,7 +1048,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <h2 class="paper-title">Spatial distribution of the hydrogen retention in long duration discharges</h2>
                 <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">H. Zushi</span>, <span class="author-name">I. Takagi</span>, <span class="author-name">S. K. Sharma</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">Y. Hirooka</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">Y. Oyama</span>, <span class="author-name">N. Yoshida</span>, <span class="author-name">K. Nakamura</span>, <span class="author-name">A. Fujisawa</span>, <span class="author-name">H. Idei</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">M. Hasegawa</span>, <span class="author-name">T. Mutoh</span>, <span class="author-name">K. Mishra</span>, <span class="author-name">H. Ohwada</span></div>
                 <div class="paper-meta">
-                    <span>22nd international conference on plasma surface interactions in controlled fusion devices (PSI-22)</span>
+                    <span>22nd International Conference on Plasma Surface Interactions in Controlled Fusion Devices (PSI-22)</span>
                     <span>📍 Rome, Italy</span>
                     <span>30 May - 3 June 2016</span>
 
@@ -1064,7 +1070,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <h2 class="paper-title">Permeation probes for hydrogen retention measurements</h2>
                 <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">H. Zushi</span>, <span class="author-name">I. Takagi</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">Y. Hirooka</span>, <span class="author-name">H. Zhou</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Sakamoto</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">Y. Oyama</span>, <span class="author-name">N. Yoshida</span>, <span class="author-name">K. Nakamura</span>, <span class="author-name">A. Fujisawa</span>, <span class="author-name">K. Matsuoka</span>, <span class="author-name">H. Idei</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">M. Hasegawa</span>, <span class="author-name">K. Mishra</span></div>
                 <div class="paper-meta">
-                    <span>22nd international conference on ion-surface interactions (ISI 2015)</span>
+                    <span>22nd International Conference on Ion-Surface Interactions (ISI 2015)</span>
                     <span>📍 Moscow, Russia</span>
                     <span>20-24 August 2015</span>
 
@@ -1086,7 +1092,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <h2 class="paper-title">Gas balance and permeation probes for hydrogen retention analysis in QUEST</h2>
                 <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">H. Zushi</span>, <span class="author-name">I. Takagi</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">Y. Hirooka</span>, <span class="author-name">H. Zhou</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Sakamoto</span>, <span class="author-name">S. K. Sharma</span>, <span class="author-name">A. Rusinov</span>, <span class="author-name">N. Yoshida</span>, <span class="author-name">K. Nakamura</span>, <span class="author-name">A. Fujisawa</span>, <span class="author-name">K. Matsuoka</span>, <span class="author-name">H. Idei</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">M. Hasegawa</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">K. Mishra</span></div>
                 <div class="paper-meta">
-                    <span>8th IAEA technical meeting on &#39;steady state operation&#39; of magnetic fusion devices (IAEA SSO 2015)</span>
+                    <span>8th IAEA Technical Meeting on “Steady State Operation of Magnetic Fusion Devices” (IAEA SSO 2015)</span>
                     <span>📍 Nara, Japan</span>
                     <span>26-29 May 2015</span>
 
@@ -1108,7 +1114,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <h2 class="paper-title">Determination of the system function for the particle circulation process using perturbation technique in QUEST</h2>
                 <div class="authors"><span class="author-name">H. Zushi</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">I. Takagi</span>, <span class="author-name">S. K. Sharma</span>, <span class="author-name">M. Hasegawa</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">Y. Hirooka</span>, <span class="author-name">N. Yoshida</span>, <span class="author-name">A. Rusinov</span>, <span class="author-name">A. Inoue</span>, <span class="author-name">H. Zhou</span>, <span class="author-name">A. Fujisawa</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">H. Idei</span>, <span class="author-name">K. Nakamura</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">K. Matsuoka</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">S. Tashima</span>, <span class="author-name">S. Banerjee</span>, <span class="author-name">N. Sakaguchi</span>, <span class="author-name">E. Kalinnikova</span>, <span class="author-name">K. Mishra</span>, <span class="author-name">X. Liu</span>, <span class="author-name">S. Kubo</span>, <span class="author-name">Y. Ueda</span>, <span class="author-name">T. Fujita</span>, <span class="author-name">S. Ide</span>, <span class="author-name">N. Ohno</span>, <span class="author-name">A. Hatayama</span>, <span class="author-name">A. Ejiri</span>, <span class="author-name">T. Yamaguchi</span>, <span class="author-name">J. Hiratsuka</span>, <span class="author-name">H. Togashi</span>, <span class="author-name">Y. Takase</span>, <span class="author-name">A. Fukuyama</span>, <span class="author-name">O. Mitarai</span></div>
                 <div class="paper-meta">
-                    <span>25th fusion energy conference (FEC 2014)</span>
+                    <span>25th IAEA Fusion Energy Conference (FEC 2014)</span>
                     <span>📍 St. Petersburg, Russia</span>
                     <span>13-18 October 2014</span>
 
@@ -1130,7 +1136,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <h2 class="paper-title">Global gas balance and influence of atomic hydrogen irradiation on the wall inventory in steady-state operation of QUEST tokamak</h2>
                 <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">H. Zushi</span>, <span class="author-name">I. Takagi</span>, <span class="author-name">S. K. Sharma</span>, <span class="author-name">Y. Hirooka</span>, <span class="author-name">H. Zhou</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Sakamoto</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">N. Yoshida</span>, <span class="author-name">K. Nakamura</span>, <span class="author-name">A. Fujisawa</span>, <span class="author-name">K. Matsuoka</span>, <span class="author-name">H. Idei</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">M. Hasegawa</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">S. Banerjee</span>, <span class="author-name">K. Mishra</span></div>
                 <div class="paper-meta">
-                    <span>21st international conference on plasma surface interactions in controlled fusion devices (PSI 2014)</span>
+                    <span>21st International Conference on Plasma Surface Interactions in Controlled Fusion Devices (PSI-21)</span>
                     <span>📍 Kanazawa, Japan</span>
                     <span>26-30 May 2014</span>
 
@@ -1152,7 +1158,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <h2 class="paper-title">Atomic hydrogen flux measurement using permeation probes in steady state QUEST spherical tokamak plasma</h2>
                 <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">H. Zushi</span>, <span class="author-name">I. Takagi</span>, <span class="author-name">S. K. Sharma</span>, <span class="author-name">A. Rusinov</span>, <span class="author-name">Y. Inoue</span>, <span class="author-name">Y. Hirooka</span>, <span class="author-name">H. Zhou</span>, <span class="author-name">M. Kobayashi</span>, <span class="author-name">M. Sakamoto</span>, <span class="author-name">K. Hanada</span>, <span class="author-name">N. Yoshida</span>, <span class="author-name">K. Nakamura</span>, <span class="author-name">A. Fujisawa</span>, <span class="author-name">K. Matsuoka</span>, <span class="author-name">H. Idei</span>, <span class="author-name">Y. Nagashima</span>, <span class="author-name">M. Hasegawa</span>, <span class="author-name">T. Onchi</span>, <span class="author-name">S. Banerjee</span>, <span class="author-name">K. Mishra</span></div>
                 <div class="paper-meta">
-                    <span>10th international conference on tritium science and technology (TRITIUM 2013)</span>
+                    <span>10th International Conference on Tritium Science and Technology (TRITIUM 2013)</span>
                     <span>📍 Nice, France</span>
                     <span>21-25 October 2013</span>
 
@@ -1198,7 +1204,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <h2 class="paper-title">Deposition of carbon and tungsten-carbon films in argon discharge with deuterium contaminant</h2>
                 <div class="authors"><span class="author-name">L. Begrambekov</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">A. Makarov</span>, <span class="author-name">Ya. Sadovsky</span>, <span class="author-name">P. Shigin</span></div>
                 <div class="paper-meta">
-                    <span>17th international summer school on vacuum, electron and ion technologies (VEIT 2011)</span>
+                    <span>17th International Summer School on Vacuum, Electron and Ion Technologies (VEIT 2011)</span>
                     <span>📍 Sunny Beach, Bulgaria</span>
                     <span>19-23 September 2011</span>
 
@@ -1312,9 +1318,9 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <h2 class="paper-title">Oxygen depletion from carbon fiber composite in deuterium plasma with oxygen admixture</h2>
                 <div class="authors"><span class="author-name">A. Airapetov</span>, <span class="author-name">L. Begrambekov</span>, <span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">P. Shigin</span></div>
                 <div class="paper-meta">
-                    <span>International Conference “Interaction between hydrogen isotopes and structural materials” (IHISM 2009)</span>
+                    <span>International Conference “Interaction of Hydrogen Isotopes with Structural Materials” (IHISM 2009)</span>
                     <span>📍 Sarov, Russia</span>
-                    <span>06-09 July 2009</span>
+                    <span>6-9 July 2009</span>
 
                     <span>🎤 oral presentation</span>
 
@@ -1422,9 +1428,9 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <h2 class="paper-title">Investigation of hydrogen isotope trapping and retention in Tore Supra tiles</h2>
                 <div class="authors"><span class="author-name"><b><u>A. Kuzmin</u></b></span>, <span class="author-name">A. Ajrapetov</span>, <span class="author-name">L. Begrambekov</span>, <span class="author-name">P. Shigin</span></div>
                 <div class="paper-meta">
-                    <span>International Conference “Interaction between hydrogen isotopes and structural materials” (IHISM 2008)</span>
+                    <span>International Conference “Interaction of Hydrogen Isotopes with Structural Materials” (IHISM 2008)</span>
                     <span>📍 Nizhnij Novgorod, Russia</span>
-                    <span>04-08 July 2008</span>
+                    <span>4-8 July 2008</span>
 
                     <span>🎤 oral presentation</span>
 
@@ -1459,7 +1465,72 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
             <nav class="year-bar" aria-label="Go to a year" data-year-bar></nav>
         </div>
 
-</div>
+</main>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/index.html">Arseniy Kuzmin</a>, experimental physicist</p>
+    <p class="site-footer-links">
+        <span class="email-hint"><button class="email-user-copy" type="button" data-copy-text="arseniy.a.kuzmin" aria-label="Copy email username">arseniy.a.kuzmin</button> at gmail</span>
+        <a href="https://github.com/queezz" target="_blank" rel="noopener noreferrer"><img src="img/github.svg" alt="" width="22" height="22" loading="lazy">GitHub</a>
+        <a href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><img src="img/google-scholar.svg" alt="" width="22" height="22" loading="lazy">Google Scholar</a>
+    </p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('.email-user-copy[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+
+            function markCopied() {
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
 
     <script>
 // The rail of the list pages: its sheet on narrow screens, the count and Clear.

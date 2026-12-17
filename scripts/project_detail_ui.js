@@ -1,16 +1,21 @@
 (function () {
   const galleryItems = [];
   let currentIndex = 0;
+  let opener = null;
 
   const lightbox = document.createElement("div");
   lightbox.id = "imgLightbox";
+  lightbox.setAttribute("role", "dialog");
+  lightbox.setAttribute("aria-modal", "true");
+  lightbox.setAttribute("aria-label", "Enlarged picture");
   lightbox.innerHTML =
     '<button class="nav prev" type="button" aria-label="Previous image">&#10094;</button>' +
     "<figure>" +
     '<img alt="">' +
     "<figcaption></figcaption>" +
     "</figure>" +
-    '<button class="nav next" type="button" aria-label="Next image">&#10095;</button>';
+    '<button class="nav next" type="button" aria-label="Next image">&#10095;</button>' +
+    '<button class="close" type="button" aria-label="Close">&times;</button>';
   let isSwiping = false;
   let touchStartX = 0;
 
@@ -19,8 +24,14 @@
       isSwiping = false;
       return;
     }
-    lightbox.classList.remove("show");
+    closeLightbox();
   });
+
+  function closeLightbox() {
+    if (!lightbox.classList.contains("show")) return;
+    lightbox.classList.remove("show");
+    if (opener) opener.focus({ preventScroll: true });
+  }
 
   lightbox.addEventListener(
     "touchstart",
@@ -67,7 +78,15 @@
     if (!lightbox.classList.contains("show")) return;
     if (e.key === "ArrowLeft") showLightbox(currentIndex - 1);
     else if (e.key === "ArrowRight") showLightbox(currentIndex + 1);
-    else if (e.key === "Escape") lightbox.classList.remove("show");
+    else if (e.key === "Escape") closeLightbox();
+    else if (e.key === "Tab") {
+      // The page behind is covered: the Tab key stays among the three buttons.
+      const buttons = Array.from(lightbox.querySelectorAll("button"));
+      const at = buttons.indexOf(document.activeElement);
+      const step = e.shiftKey ? -1 : 1;
+      e.preventDefault();
+      buttons[(at + step + buttons.length) % buttons.length].focus();
+    }
   });
 
   function showLightbox(index) {
@@ -76,7 +95,10 @@
     if (index >= galleryItems.length) index = 0;
     currentIndex = index;
     const item = galleryItems[currentIndex];
-    lightbox.querySelector("img").src = shownImage(item.images).src;
+    const picture = shownImage(item.images);
+    const large = lightbox.querySelector("img");
+    large.src = picture.dataset.full || picture.src;
+    large.alt = item.caption || "";
     lightbox.querySelector("figcaption").textContent = item.caption || "";
     lightbox.classList.add("show");
   }
@@ -91,24 +113,112 @@
   }
 
   function initGallery() {
-    const g = document.querySelector(".gallery");
-    if (!g) return;
     let idx = 0;
-    g.querySelectorAll("figure").forEach(function (fig) {
-      const images = Array.from(fig.querySelectorAll("img"));
-      if (!images.length) return;
+    document.querySelectorAll(".project-content .thumb").forEach(function (button) {
+      const fig = button.closest("figure");
+      const images = Array.from(button.querySelectorAll("img"));
       const capEl = fig.querySelector("figcaption");
       const i = idx;
       galleryItems.push({
         images: images,
         caption: capEl ? capEl.textContent.trim() : "",
       });
-      images.forEach(function (img) {
-        img.addEventListener("click", function () {
-          showLightbox(i);
-        });
+      button.addEventListener("click", function () {
+        opener = button;
+        showLightbox(i);
+        lightbox.querySelector(".close").focus();
       });
       idx += 1;
+    });
+  }
+
+  // One place photographed again and again: the pictures lie on top of each other, and a slider shows the
+  // first 1, 2, 3... of them. It plays once when it comes into view, unless the reader wants no motion.
+  function initPlayers() {
+    document.querySelectorAll("[data-play]").forEach(function (row) {
+      const set = row.querySelector(".picture-row-set");
+      const shots = Array.from(row.querySelectorAll(".shot"));
+      const labels = shots.map(function (shot) {
+        return shot.querySelector("figcaption").textContent;
+      });
+      const first = shots[0].querySelector("img");
+      const last = shots.length;
+      const bar = document.createElement("div");
+      let timer = 0;
+
+      bar.className = "player-bar";
+      bar.innerHTML =
+        '<button type="button" class="player-button">' +
+        '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="player-go" d="M7 4.5v15l12.5-7.5z"/>' +
+        '<path class="player-hold" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>' +
+        '<input type="range" min="1" max="' + last + '" step="1" value="1">' +
+        "<p></p>";
+      const button = bar.querySelector("button");
+      const slider = bar.querySelector("input");
+      const words = bar.querySelector("p");
+      slider.setAttribute("aria-label", row.dataset.play);
+
+      function show(n) {
+        shots.forEach(function (shot, i) {
+          shot.classList.toggle("is-on", i < n);
+          shot.setAttribute("aria-hidden", i === n - 1 ? "false" : "true");
+        });
+        slider.value = n;
+        slider.setAttribute("aria-valuetext", labels[n - 1]);
+        words.textContent = labels[n - 1];
+      }
+
+      function stop() {
+        window.clearInterval(timer);
+        timer = 0;
+        row.classList.remove("is-playing");
+        button.setAttribute("aria-label", "Play");
+      }
+
+      function play() {
+        if (Number(slider.value) === last) show(1);
+        row.classList.add("is-playing");
+        button.setAttribute("aria-label", "Pause");
+        timer = window.setInterval(function () {
+          show(Number(slider.value) + 1);
+          if (Number(slider.value) === last) stop();
+        }, 650);
+      }
+
+      set.style.aspectRatio = first.getAttribute("width") + " / " + first.getAttribute("height");
+      row.classList.add("is-player");
+      set.after(bar);
+      show(1);
+      stop();
+
+      let touched = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      button.addEventListener("click", function () {
+        touched = true;
+        if (timer) stop();
+        else play();
+      });
+      slider.addEventListener("input", function () {
+        touched = true;
+        stop();
+        show(Number(slider.value));
+      });
+
+      const seen = new IntersectionObserver(
+        function (entries) {
+          if (!entries[0].isIntersecting) return;
+          seen.disconnect();
+          const ready = shots.map(function (shot) {
+            const img = shot.querySelector("img");
+            img.loading = "eager";
+            return img.decode().catch(function () {});
+          });
+          Promise.all(ready).then(function () {
+            if (!touched) play();
+          });
+        },
+        { threshold: 0.7 }
+      );
+      seen.observe(set);
     });
   }
 
@@ -200,6 +310,7 @@
       drawer.setAttribute("aria-hidden", "true");
       openButton.setAttribute("aria-expanded", "false");
       document.body.classList.remove("project-drawer-open");
+      openButton.focus({ preventScroll: true });
     }
 
     openButton.addEventListener("click", openDrawer);
@@ -218,6 +329,7 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     initGallery();
+    initPlayers();
     renderMath();
     initOutline();
     initProjectDrawer();

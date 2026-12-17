@@ -20,7 +20,7 @@
     <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
     <base href="/">
     <meta charset="UTF-8">
-    <title>X-ray Filter for Non-destructive Inspection</title>
+    <title>X-ray Filter for Non-destructive Inspection | Arseniy Kuzmin</title>
     <link rel="canonical" href="https://arseniykuzmin.github.io/projects/x-ray-filter-inspection/">
     <link rel="alternate" href="https://queezz.github.io/projects/x-ray-filter-inspection/">
 
@@ -30,24 +30,25 @@
     <meta property="og:site_name" content="Arseniy Kuzmin">
     <meta property="og:title" content="X-ray Filter for Non-destructive Inspection">
     <meta property="og:description" content="MCNP simulation and patented filter design for radioisotope inspection of annular welded joints.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-x-ray-filter-inspection.jpg?v=1797472552">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-x-ray-filter-inspection.jpg?v=1797483758">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797472552">
+    <link rel="stylesheet" href="styles/styles.css?v=1797483758">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797472552" />
+    <link rel="stylesheet" href="styles/project.css?v=1797483758" />
 
 </head>
 
 <body>
+<a class="skip-link" href="projects/x-ray-filter-inspection/#content">Skip to content</a>
 
 
 <header class="site-header">
@@ -62,11 +63,11 @@
         </button>
         <nav class="primary-nav" aria-label="Primary">
             <ul class="nav-menu" id="primary-menu">
-                <li><a href="/index.html">About</a></li>
-                <li><a href="/conferences.html">Conferences</a></li>
-                <li><a href="/publications.html">Publications</a></li>
-                <li><a href="/projects.html" class="is-active" aria-current="page">Projects</a></li>
-                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Toggle dark mode">🌙</button></li>
+                <li><a href="/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Projects</a></li>
+                <li><a href="/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Publications</a></li>
+                <li><a href="/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Conferences</a></li>
+                <li><a href="/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Switch theme"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
             </ul>
         </nav>
     </div>
@@ -107,7 +108,11 @@ function updateToggleIcon() {
     const toggleButton = document.getElementById('darkModeToggle');
     const isDark = document.documentElement.classList.contains('dark-mode');
     if (toggleButton) {
-        toggleButton.textContent = isDark ? '🌝' : '🌚';
+        const action = isDark ? 'Light theme' : 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
     }
 }
 
@@ -211,7 +216,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797472552"></script>
+    <script src="scripts/scroltotop.js?v=1797483758"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -219,7 +224,8 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
         <span class="scroll-to-top-label">Back to top</span>
     </button>
 
-<div class="main-content">
+
+<div class="main-content" id="content" tabindex="-1">
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
@@ -229,7 +235,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <nav aria-label="Projects">
                     <ul class="rail-project-list">
 
-                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron powder plasma sputtering</a></li>
+                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
 
                         <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
 
@@ -249,17 +255,17 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
                         <li><a href="projects/x-ray-filter-inspection/" class="is-active" aria-current="page">X-ray Filter for Non-destructive Inspection</a></li>
 
-                        <li><a href="projects/deposition-device/">W-C Deposition Device</a></li>
+                        <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
 
-                        <li><a href="projects/wc-film-growth-model/">Tungsten-Carbon Film Growth Model</a></li>
+                        <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
 
                         <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
 
-                        <li><a href="projects/seawater-desalination-device/">Sea Water Desalination Device</a></li>
+                        <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
 
                         <li><a href="projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
 
-                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore-Supra Tiles</a></li>
+                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
 
                     </ul>
                 </nav>
@@ -269,22 +275,71 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="project-mobile-actions">
                     <a href="projects.html#x-ray-filter-inspection" class="back-link back-link--mobile">&larr; Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Design patent</p><h1 class="project-title">X-ray Filter for Non-destructive Inspection</h1><p class="project-subtitle">MCNP simulation and patented filter design for radioisotope inspection of annular welded joints.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/x-ray-filter-inspection.webp?v=1797472552" width="960"/><img alt="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797472552" width="960"/><figcaption>All holes of the filter point at the source, so direct rays reach the detector and scattered rays are stopped. The filter turns during the exposure. The recorded image is drawn after the simulation shown below.
-</figcaption></figure><article class="project-body"><p>This project came from a very applied corner of nuclear engineering: how do you see a tiny defect in a welded joint when the object itself is a compact radiation-scattering machine?</p>
-<p>In fission-reactor fuel assemblies and related tube structures, welded joints are not decorative details. Their quality matters, but cutting the part open defeats the point, so the inspection has to be non-destructive. Radioisotope radiography is a natural route: place a gamma source inside the structure and record the transmitted radiation outside.</p>
-<p>The difficulty is the geometry. Source holder, pipe, flange, weld, detector, and surrounding hardware all sit very close to each other. The useful signal carries information about the weld, but the same compact metal geometry also produces scattered radiation, which lowers contrast and makes small defects harder to see.</p>
-<p>My part was the modelling side. I built an MCNP mock-up of the inspection setup: gamma source, fuel pipe, annular weld, flange, detector, and a candidate filter between the object and the detector. The simulation was not meant to make a pretty picture. It was meant to answer a practical question: if a small defect is present near the weld, does it leave a measurable signature in the detector intensity?</p>
-<p>The filter itself is a deliberately strange object: a thin radiation-opaque disk perforated by a regular pattern of hexagonal channels. During exposure the disk rotates or oscillates, so the detector does not simply see the hole pattern. It sees a time-averaged filtered radiation field. The aim is simple: keep more of the useful directional information and suppress part of the scattered background.</p>
-<p>The MCNP result was encouraging. In the synthetic image, the defect appears as a local perturbation in the intensity field, and the line profile shows it clearly. In the old presentation we wrote the result in the most direct engineering language: with the new filter, defects smaller than 0.1 mm could be detected in the model.</p>
-<p>The work later became part of Russian patent <a href="https://patents.google.com/patent/RU2530452C1/en?oq=RU2530452C1">RU2530452C1</a>, Method and apparatus for radioisotope flaw detection of annular weld joints. It is one of those projects where the useful output was not a paper, but a device concept, a simulation argument, and a small patented piece of nuclear-engineering hardware.</p></article></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><div class="thumb"><img alt="" decoding="async" height="555" loading="lazy" src="/img/Xrayfilter.jpg" width="592"/></div><figcaption>Concept of the perforated radiographic filter disk. The hexagonal channels shape the radiation field reaching the detector.
-</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/x-ray-filter-inspection/mcnp-simulation-layout.png"/></div><figcaption>MCNP geometry used to test the inspection concept: source, fuel pipe, weld, flange, defect, filter, and detector.
-</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/x-ray-filter-inspection/mcnp-simulation-of-defect-detecton.png"/></div><figcaption>Synthetic radiographic image from the MCNP model. The artificial defect appears as a local intensity disturbance and is also visible in the profile.</figcaption></figure></div></div>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Patent</p><h1 class="project-title">X-ray Filter for Non-destructive Inspection</h1><p class="project-subtitle">MCNP simulation and patented filter design for radioisotope inspection of annular welded joints.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/x-ray-filter-inspection.webp?v=1797483758" width="960"/><img alt="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797483758" width="960"/><figcaption>All holes of the filter point at the source, so direct rays reach the detector and scattered rays are stopped. The filter turns during the exposure. The recorded image is drawn after the simulation shown below.
+</figcaption></figure><article class="project-body"><p>How do you find a tiny defect in a welded joint without cutting the part open?
+At the Research Institute of Technical Physics and Automation
+(NIITFA) I worked on this question for ring-shaped welds, such as those in the
+fuel assemblies of fission reactors. The result was a patented filter that
+makes small defects easier to see.</p>
+<p>The usual way is radioisotope radiography: place a gamma source inside the
+structure and record the radiation that comes through on the outside.</p>
+<p>The difficulty is the geometry. Source holder, pipe, flange, weld, detector and
+the surrounding hardware all sit very close to each other. The useful signal
+carries information about the weld, but the same compact metal parts also
+scatter the radiation. This lowers the contrast and makes small defects harder
+to see.</p>
+<p>My part was the modeling. I built an MCNP model of the inspection setup: gamma
+source, fuel pipe, annular weld, flange, detector, and a candidate filter
+between the object and the detector. It had to answer a practical question: if
+there is a small defect near the weld, does it leave a measurable signature in
+the detector intensity?</p>
+<p>The filter is a thin disk, opaque to the radiation, with a regular pattern of
+hexagonal channels. During the exposure the disk rotates or oscillates, so the
+detector does not record the pattern of holes, but an average over time. The aim
+is simple: keep more of the useful directional information and suppress part of
+the scattered background.</p>
+<p>In the simulated image the defect appears as a local change in intensity, and
+the line profile shows it clearly. In the model, the new filter made it possible
+to detect defects smaller than 0.1 mm.</p>
+<p>The work later became part of Russian patent <a href="https://patents.google.com/patent/RU2530452C1/en?oq=RU2530452C1">RU2530452C1</a>, "Method and apparatus for radioisotope flaw detection of annular weld joints".</p></article></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: Concept of the perforated radiographic filter disk. The hexagonal channels shape the radiation field reaching the detector." class="thumb" type="button"><img alt="" decoding="async" height="555" loading="lazy" src="/img/Xrayfilter.jpg" width="592"/></button><figcaption>Concept of the perforated radiographic filter disk. The hexagonal channels shape the radiation field reaching the detector.
+</figcaption></figure><figure><button aria-label="Enlarge: MCNP geometry used to test the inspection concept: source, fuel pipe, weld, flange, defect, filter, and detector." class="thumb" type="button"><img alt="" data-full="/projects/x-ray-filter-inspection/mcnp-simulation-layout.png" decoding="async" height="784" loading="lazy" src="generated/pages/projects/x-ray-filter-inspection/mcnp-simulation-layout.png.webp?v=1797483758" width="1045"/></button><figcaption>MCNP geometry used to test the inspection concept: source, fuel pipe, weld, flange, defect, filter, and detector.
+</figcaption></figure><figure><button aria-label="Enlarge: Radiographic image calculated with the MCNP model. The artificial defect appears as a small local change in intensity and is also visible in the profile." class="thumb" type="button"><img alt="" data-full="/projects/x-ray-filter-inspection/mcnp-simulation-of-defect-detecton.png" decoding="async" height="2064" loading="lazy" src="generated/pages/projects/x-ray-filter-inspection/mcnp-simulation-of-defect-detecton.png.webp?v=1797483758" width="2752"/></button><figcaption>Radiographic image calculated with the MCNP model. The artificial defect appears as a small local change in intensity and is also visible in the profile.</figcaption></figure></div></div>
+
+                
+                <section class="project-end" aria-labelledby="project-end-title">
+                    <h2 class="project-section-title" id="project-end-title">Papers and links</h2>
+                    <ul>
+
+
+                        <li><a href="https://patents.google.com/patent/RU2530452C1/en?oq=RU2530452C1" target="_blank" rel="noopener noreferrer">Patent RU2530452C1 &#8599;</a></li>
+
+
+                    </ul>
+                </section>
+
+                <nav class="project-next" aria-label="More projects">
+                    <a class="project-next-card" href="projects/deposition-device/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/deposition-device.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/deposition-device-dark.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>Next project</small>
+                            <strong>W–C Deposition Device</strong>
+                            <span>A device that deposits tungsten and carbon together as one thin film.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="projects.html#x-ray-filter-inspection">All 16 projects</a>
+                </nav>
             </main>
 
             <aside class="project-rail project-rail--right">
                 <div class="rail-card">
                     <p class="rail-card-label">Category</p>
-                    <p class="rail-card-value">Design patent</p>
+                    <p class="rail-card-value">Patent</p>
                 </div>
 
                 <div class="rail-card rail-card--meta">
@@ -332,7 +387,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 </div>
                 <div class="rail-card">
                     <p class="rail-card-label">Category</p>
-                    <p class="rail-card-value">Design patent</p>
+                    <p class="rail-card-value">Patent</p>
                 </div>
 
                 <div class="rail-card rail-card--meta">
@@ -374,10 +429,73 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
 </div>
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"></script>
-  <script defer src="scripts/project_detail_ui.js?v=1797472552"></script>
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/index.html">Arseniy Kuzmin</a>, experimental physicist</p>
+    <p class="site-footer-links">
+        <span class="email-hint"><button class="email-user-copy" type="button" data-copy-text="arseniy.a.kuzmin" aria-label="Copy email username">arseniy.a.kuzmin</button> at gmail</span>
+        <a href="https://github.com/queezz" target="_blank" rel="noopener noreferrer"><img src="img/github.svg" alt="" width="22" height="22" loading="lazy">GitHub</a>
+        <a href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><img src="img/google-scholar.svg" alt="" width="22" height="22" loading="lazy">Google Scholar</a>
+    </p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('.email-user-copy[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+
+            function markCopied() {
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797483758"></script>
 
 </body>
 

@@ -20,7 +20,7 @@
     <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
     <base href="/">
     <meta charset="UTF-8">
-    <title>Plasma Device Control Unit</title>
+    <title>Plasma Device Control Unit | Arseniy Kuzmin</title>
     <link rel="canonical" href="https://arseniykuzmin.github.io/projects/plasma-device-control-unit/">
     <link rel="alternate" href="https://queezz.github.io/projects/plasma-device-control-unit/">
 
@@ -30,24 +30,25 @@
     <meta property="og:site_name" content="Arseniy Kuzmin">
     <meta property="og:title" content="Plasma Device Control Unit">
     <meta property="og:description" content="Raspberry Pi control and acquisition unit for plasma experiments, now growing into a family of networked ESP32 instrument boxes.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-plasma-device-control-unit.jpg?v=1797472552">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-plasma-device-control-unit.jpg?v=1797483758">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="The Control Unit, a home-built box with a touchscreen. It reads pressure, temperature and plasma current, and drives the gas flow and the plasma.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797472552">
+    <link rel="stylesheet" href="styles/styles.css?v=1797483758">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797472552" />
+    <link rel="stylesheet" href="styles/project.css?v=1797483758" />
 
 </head>
 
 <body>
+<a class="skip-link" href="projects/plasma-device-control-unit/#content">Skip to content</a>
 
 
 <header class="site-header">
@@ -62,11 +63,11 @@
         </button>
         <nav class="primary-nav" aria-label="Primary">
             <ul class="nav-menu" id="primary-menu">
-                <li><a href="/index.html">About</a></li>
-                <li><a href="/conferences.html">Conferences</a></li>
-                <li><a href="/publications.html">Publications</a></li>
-                <li><a href="/projects.html" class="is-active" aria-current="page">Projects</a></li>
-                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Toggle dark mode">🌙</button></li>
+                <li><a href="/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Projects</a></li>
+                <li><a href="/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Publications</a></li>
+                <li><a href="/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Conferences</a></li>
+                <li><a href="/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Switch theme"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
             </ul>
         </nav>
     </div>
@@ -107,7 +108,11 @@ function updateToggleIcon() {
     const toggleButton = document.getElementById('darkModeToggle');
     const isDark = document.documentElement.classList.contains('dark-mode');
     if (toggleButton) {
-        toggleButton.textContent = isDark ? '🌝' : '🌚';
+        const action = isDark ? 'Light theme' : 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
     }
 }
 
@@ -211,7 +216,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797472552"></script>
+    <script src="scripts/scroltotop.js?v=1797483758"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -219,7 +224,8 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
         <span class="scroll-to-top-label">Back to top</span>
     </button>
 
-<div class="main-content">
+
+<div class="main-content" id="content" tabindex="-1">
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
@@ -229,7 +235,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <nav aria-label="Projects">
                     <ul class="rail-project-list">
 
-                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron powder plasma sputtering</a></li>
+                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
 
                         <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
 
@@ -249,17 +255,17 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 
                         <li><a href="projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
 
-                        <li><a href="projects/deposition-device/">W-C Deposition Device</a></li>
+                        <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
 
-                        <li><a href="projects/wc-film-growth-model/">Tungsten-Carbon Film Growth Model</a></li>
+                        <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
 
                         <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
 
-                        <li><a href="projects/seawater-desalination-device/">Sea Water Desalination Device</a></li>
+                        <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
 
                         <li><a href="projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
 
-                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore-Supra Tiles</a></li>
+                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
 
                     </ul>
                 </nav>
@@ -269,7 +275,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="project-mobile-actions">
                     <a href="projects.html#plasma-device-control-unit" class="back-link back-link--mobile">&larr; Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Instrument control</p><h1 class="project-title">Plasma Device Control Unit</h1><p class="project-subtitle">Raspberry Pi control and acquisition unit for plasma experiments, now growing into a family of networked ESP32 instrument boxes.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="The Control Unit, a home-built box with a touchscreen. It reads pressure, temperature and plasma current, and drives the gas flow and the plasma." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/plasma-device-control-unit.webp?v=1797472552" width="960"/><img alt="The Control Unit, a home-built box with a touchscreen. It reads pressure, temperature and plasma current, and drives the gas flow and the plasma." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/plasma-device-control-unit-dark.webp?v=1797472552" width="960"/><figcaption>The Control Unit reads pressures, temperatures and the plasma current, and drives the gas flow and the plasma. The box is the CAD model, the curves on its screen are drawn, and the plasma is a 2024 photo.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Instrument control</p><h1 class="project-title">Plasma Device Control Unit</h1><p class="project-subtitle">Raspberry Pi control and acquisition unit for plasma experiments, now growing into a family of networked ESP32 instrument boxes.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="The Control Unit, a home-built box with a touchscreen. It reads pressure, temperature and plasma current, and drives the gas flow and the plasma." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/plasma-device-control-unit.webp?v=1797483758" width="960"/><img alt="The Control Unit, a home-built box with a touchscreen. It reads pressure, temperature and plasma current, and drives the gas flow and the plasma." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/plasma-device-control-unit-dark.webp?v=1797483758" width="960"/><figcaption>The Control Unit reads pressures, temperatures and the plasma current, and drives the gas flow and the plasma. The box is the CAD model, the curves on its screen are drawn, and the plasma is a 2024 photo.
 </figcaption></figure><article class="project-body"><p>An open-source control and data-acquisition unit for my plasma irradiation and
 hydrogen transport experiments (PIHTI). It runs on a Raspberry Pi with a
 Python/PyQt interface — logging vacuum and plasma parameters, driving the gas
@@ -293,7 +299,7 @@ and fully documented.</p></article></section><section class="project-more"><h2 i
   starts on Windows or macOS with dummy hardware, for development and teaching.</li>
 </ul>
 <h2 id="from-spaghetti-to-an-instrument">From spaghetti to an instrument</h2>
-<p>The unit grew up over six years. It began as a bare Raspberry Pi and a HAT
+<p>The unit has grown since 2019. It began as a bare Raspberry Pi and a HAT
 living in a plastic food box, wired straight into the experiment. That prototype
 earned a proper home — an aluminum-extrusion enclosure drawn in CAD, then built,
 with the boards, breadboard, and feedthroughs laid out behind a real front
@@ -327,8 +333,40 @@ module, so a sensor's analog front end never has to cross the lab.</p>
 <p>It's a deliberate bet against the National Instruments / LabVIEW way:
 something more flexible, far cheaper, and — honestly — more charming. The
 Raspberry Pi unit still runs the plasma; the boxes grow around it, one
-instrument at a time.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-render.jpg"/></div><figcaption>CAD layout of the aluminum-framed unit — a Raspberry Pi with a stacked HAT, DAC boards, and a front panel of feedthroughs, thermocouple ports, and mains inlet.
-</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-spaghetti.jpg"/></div><figcaption>2019 — a bare Raspberry Pi and HAT in a food container, wired straight into the plasma bench.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-prototype.jpg"/></div><figcaption>2020 — the breadboard prototype beside its CAD render and the first aluminum-extrusion enclosure.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-pcb.jpg"/></div><figcaption>September 2025 — the aklab ADC breakout (rev 1) behind the BNC panel. One ribbon cable brings the analog inputs to a single board with the connectors, ferrite-and-capacitor filters and TVS protection, replacing a forest of wires to panel-mounted connectors.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-panel-2026.jpg"/></div><figcaption>2026 — cleaning up the plug interfaces — the scratched, hand-labeled panel (bottom) gives way to keyed connectors, labeled BNCs, and an RJ45 for LAN (top).</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-heater.jpg"/></div><figcaption>A sibling 3D-printed module — the probe-heater box — small, self-contained, and slide-in, the way the design is heading.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-tclogger.jpg"/></div><figcaption>The new direction in the flesh — a networked ESP32 thermocouple logger, 3D-printed, with an OLED readout and phone access over Wi-Fi.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" height="1600" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-hall-head-breakout.jpg" width="1200"/></div><figcaption>December 2026 — the current box's Hall head (top) above the ESP32 logger breakout, both custom aklab boards, on a 3D-printed base.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" height="1600" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-hall-head.jpg" width="1200"/></div><figcaption>The Hall head, first revision — a LEM HO 6-P transducer with the measured wire through its aperture, read by a 24-bit ADS1220 ADC.</figcaption></figure><figure><div class="thumb"><img alt="" decoding="async" height="1600" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-current-box.jpg" width="1200"/></div><figcaption>The assembled current box showing its reading on the OLED. Like every box, it logs to its own SD card and serves its own Wi-Fi page.</figcaption></figure></div></div>
+instrument at a time.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: CAD layout of the aluminum-framed unit — a Raspberry Pi with a stacked HAT, DAC boards, and a front panel of feedthroughs, thermocouple ports, and mains inlet." class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-render.jpg" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-render.jpg.webp?v=1797483758" width="1600"/></button><figcaption>CAD layout of the aluminum-framed unit — a Raspberry Pi with a stacked HAT, DAC boards, and a front panel of feedthroughs, thermocouple ports, and mains inlet.
+</figcaption></figure><figure><button aria-label="Enlarge: 2019 — a bare Raspberry Pi and HAT in a food container, wired straight into the plasma bench." class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-spaghetti.jpg" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-spaghetti.jpg.webp?v=1797483758" width="1600"/></button><figcaption>2019 — a bare Raspberry Pi and HAT in a food container, wired straight into the plasma bench.</figcaption></figure><figure><button aria-label="Enlarge: 2020 — the breadboard prototype beside its CAD render and the first aluminum-extrusion enclosure." class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-prototype.jpg" decoding="async" height="1088" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-prototype.jpg.webp?v=1797483758" width="1450"/></button><figcaption>2020 — the breadboard prototype beside its CAD render and the first aluminum-extrusion enclosure.</figcaption></figure><figure><button aria-label="Enlarge: September 2025 — the aklab ADC breakout (rev 1) behind the BNC panel. One ribbon cable brings the analog inputs to a single board with the connectors, ferrite-and-capacitor filters and TVS protection, replacing a forest of wires to panel-mounted connectors." class="thumb" type="button"><img alt="" decoding="async" height="1300" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-pcb.jpg" width="975"/></button><figcaption>September 2025 — the aklab ADC breakout (rev 1) behind the BNC panel. One ribbon cable brings the analog inputs to a single board with the connectors, ferrite-and-capacitor filters and TVS protection, replacing a forest of wires to panel-mounted connectors.</figcaption></figure><figure><button aria-label="Enlarge: 2026 — cleaning up the plug interfaces — the scratched, hand-labeled panel (bottom) gives way to keyed connectors, labeled BNCs, and an RJ45 for LAN (top)." class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-panel-2026.jpg" decoding="async" height="1400" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-panel-2026.jpg.webp?v=1797483758" width="1050"/></button><figcaption>2026 — cleaning up the plug interfaces — the scratched, hand-labeled panel (bottom) gives way to keyed connectors, labeled BNCs, and an RJ45 for LAN (top).</figcaption></figure><figure><button aria-label="Enlarge: A sibling 3D-printed module — the probe-heater box — small, self-contained, and slide-in, the way the design is heading." class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-heater.jpg" decoding="async" height="1400" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-heater.jpg.webp?v=1797483758" width="1050"/></button><figcaption>A sibling 3D-printed module — the probe-heater box — small, self-contained, and slide-in, the way the design is heading.</figcaption></figure><figure><button aria-label="Enlarge: The new direction in the flesh — a networked ESP32 thermocouple logger, 3D-printed, with an OLED readout and phone access over Wi-Fi." class="thumb" type="button"><img alt="" decoding="async" height="1300" loading="lazy" src="/projects/plasma-device-control-unit/controlunit-tclogger.jpg" width="975"/></button><figcaption>The new direction in the flesh — a networked ESP32 thermocouple logger, 3D-printed, with an OLED readout and phone access over Wi-Fi.</figcaption></figure><figure><button aria-label="Enlarge: December 2026 — the current box's Hall head (top) above the ESP32 logger breakout, both custom aklab boards, on a 3D-printed base." class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-hall-head-breakout.jpg" decoding="async" height="1600" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-hall-head-breakout.jpg.webp?v=1797483758" width="1200"/></button><figcaption>December 2026 — the current box's Hall head (top) above the ESP32 logger breakout, both custom aklab boards, on a 3D-printed base.</figcaption></figure><figure><button aria-label="Enlarge: The Hall head, first revision — a LEM HO 6-P transducer with the measured wire through its aperture, read by a 24-bit ADS1220 ADC." class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-hall-head.jpg" decoding="async" height="1600" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-hall-head.jpg.webp?v=1797483758" width="1200"/></button><figcaption>The Hall head, first revision — a LEM HO 6-P transducer with the measured wire through its aperture, read by a 24-bit ADS1220 ADC.</figcaption></figure><figure><button aria-label="Enlarge: The assembled current box showing its reading on the OLED. Like every box, it logs to its own SD card and serves its own Wi-Fi page." class="thumb" type="button"><img alt="" data-full="/projects/plasma-device-control-unit/controlunit-current-box.jpg" decoding="async" height="1600" loading="lazy" src="generated/pages/projects/plasma-device-control-unit/controlunit-current-box.jpg.webp?v=1797483758" width="1200"/></button><figcaption>The assembled current box showing its reading on the OLED. Like every box, it logs to its own SD card and serves its own Wi-Fi page.</figcaption></figure></div></div>
+
+                
+                <section class="project-end" aria-labelledby="project-end-title">
+                    <h2 class="project-section-title" id="project-end-title">Papers and links</h2>
+                    <ul>
+
+
+
+                        <li><a href="https://github.com/queezz/ControlUnit" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a></li>
+
+                        <li><a href="https://queezz.github.io/ControlUnit/" target="_blank" rel="noopener noreferrer">Documentation &#8599;</a></li>
+
+                    </ul>
+                </section>
+
+                <nav class="project-next" aria-label="More projects">
+                    <a class="project-next-card" href="projects/hydrogen-molecule-spectroscopy/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/hydrogen-molecule-spectroscopy.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/hydrogen-molecule-spectroscopy-dark.webp?v=1797483758" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>Next project</small>
+                            <strong>Hydrogen Molecule Spectroscopy</strong>
+                            <span>Two-temperature ro-vibrational populations of H₂ and D₂ in the LHD divertor, from Fulcher-α spectra.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="projects.html#plasma-device-control-unit">All 16 projects</a>
+                </nav>
             </main>
 
             <aside class="project-rail project-rail--right">
@@ -430,10 +468,73 @@ instrument at a time.</p></section><h2 class="project-section-title" id="gallery
 
 </div>
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"></script>
-  <script defer src="scripts/project_detail_ui.js?v=1797472552"></script>
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/index.html">Arseniy Kuzmin</a>, experimental physicist</p>
+    <p class="site-footer-links">
+        <span class="email-hint"><button class="email-user-copy" type="button" data-copy-text="arseniy.a.kuzmin" aria-label="Copy email username">arseniy.a.kuzmin</button> at gmail</span>
+        <a href="https://github.com/queezz" target="_blank" rel="noopener noreferrer"><img src="img/github.svg" alt="" width="22" height="22" loading="lazy">GitHub</a>
+        <a href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><img src="img/google-scholar.svg" alt="" width="22" height="22" loading="lazy">Google Scholar</a>
+    </p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('.email-user-copy[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+
+            function markCopied() {
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797483758"></script>
 
 </body>
 
