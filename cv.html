@@ -30,19 +30,19 @@
     <meta property="og:site_name" content="Arseniy Kuzmin">
     <meta property="og:title" content="Arseniy Kuzmin: CV">
     <meta property="og:description" content="Experimental physicist: plasma–surface interactions and spectroscopy. Kyoto University, Kyoto, Japan.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/about.jpg?v=1797483758">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/about.jpg?v=1797501276">
     <meta property="og:image:width" content="630">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Portrait of Arseniy Kuzmin">
     <meta name="twitter:card" content="summary">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797483758">
+    <link rel="stylesheet" href="styles/styles.css?v=1797501276">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
-    <link rel="stylesheet" href="styles/about.css?v=1797483758">
+    <link rel="stylesheet" href="styles/about.css?v=1797501276">
     <meta name="keywords" content="physics, fusion, hydrogen, oxygen, tokamak">
     <meta name="viewport" content="width=device-width">
 
@@ -217,7 +217,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797483758"></script>
+    <script src="scripts/scroltotop.js?v=1797501276"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -234,7 +234,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="photo-frame">
 
                     <picture>
-                        <source srcset="generated/about/kaa-480.webp?v=1797483758" type="image/webp">
+                        <source srcset="generated/about/kaa-480.webp?v=1797501276" type="image/webp">
                         <img src="static/kaa.png" alt="Arseniy Kuzmin" width="480" height="594" decoding="async" fetchpriority="high">
                     </picture>
 
@@ -537,21 +537,28 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 <footer class="site-footer">
     <p><a class="site-footer-name" href="/index.html">Arseniy Kuzmin</a>, experimental physicist</p>
     <p class="site-footer-links">
-        <span class="email-hint"><button class="email-user-copy" type="button" data-copy-text="arseniy.a.kuzmin" aria-label="Copy email username">arseniy.a.kuzmin</button> at gmail</span>
-        <a href="https://github.com/queezz" target="_blank" rel="noopener noreferrer"><img src="img/github.svg" alt="" width="22" height="22" loading="lazy">GitHub</a>
-        <a href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><img src="img/google-scholar.svg" alt="" width="22" height="22" loading="lazy">Google Scholar</a>
+        <button class="site-footer-icon" type="button" data-copy-text="arseniy.a.kuzmin" data-copy-domain="gmail.com" data-copy-note="site-footer-note" aria-label="Copy email address" title="Copy email address"><img src="img/email.svg" alt="" width="30" height="30" loading="lazy"></button>
+        <a class="site-footer-icon" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="img/github.svg" alt="" width="30" height="30" loading="lazy"></a>
+        <a class="site-footer-icon" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img class="site-footer-scholar" src="img/google-scholar.svg" alt="" width="32" height="32" loading="lazy"></a>
     </p>
+    <p class="site-footer-note" id="site-footer-note" aria-live="polite"></p>
 </footer>
 
 <script>
 (function () {
-    var copyButtons = document.querySelectorAll('.email-user-copy[data-copy-text]');
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
     copyButtons.forEach(function (button) {
         button.addEventListener('click', function () {
             var text = button.getAttribute('data-copy-text') || '';
             if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
 
             function markCopied() {
+                if (note) note.textContent = 'Copied: ' + text;
                 button.dataset.copied = 'true';
                 window.setTimeout(function () {
                     delete button.dataset.copied;
@@ -559,9 +566,10 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
             }
 
             function selectButtonText() {
+                if (note) note.textContent = text;
                 if (!window.getSelection || !document.createRange) return;
                 var range = document.createRange();
-                range.selectNodeContents(button);
+                range.selectNodeContents(note || button);
                 var selection = window.getSelection();
                 selection.removeAllRanges();
                 selection.addRange(range);
