@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="ga">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "D\u00fan", "copied": "C\u00f3ipe\u00e1ilte: {text}", "done": "D\u00e9anta", "lightbox_label": "Picti\u00far m\u00e9adaithe", "lightbox_next": "An ch\u00e9ad phicti\u00far eile", "lightbox_prev": "An picti\u00far roimhe seo", "pause": "Cuir ar sos", "play": "Seinn", "pubs_corresponding": "Comhfhreagrach", "pubs_corrigendum": "ceart\u00fach\u00e1n", "pubs_enlarged_figure": "F\u00edor mh\u00e9adaithe", "pubs_open_doi": "oscail an DOI", "pubs_patent": "paitinn", "pubs_read_online": "l\u00e9igh ar l\u00edne", "theme_dark": "T\u00e9ama dorcha", "theme_light": "T\u00e9ama geal"};</script>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>Echelle Spectrometer Image Processing | Arseniy Kuzmin</title>
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="https://arseniykuzmin.github.io/ga/projects/echelle-spectrometer-gui/">
+    <link rel="alternate" href="https://queezz.github.io/ga/projects/echelle-spectrometer-gui/">
+
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/projects/echelle-spectrometer-gui/">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/projects/echelle-spectrometer-gui/">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/projects/echelle-spectrometer-gui/">
+    <link rel="alternate" hreflang="ga" href="https://arseniykuzmin.github.io/ga/projects/echelle-spectrometer-gui/">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/projects/echelle-spectrometer-gui/">
+
+    
+    <meta name="description" content="Open PyQt toolchain that turns 2D echelle images into calibrated LHD spectra.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Arseniy Kuzmin">
+    <meta property="og:locale" content="ga_IE">
+
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:title" content="Echelle Spectrometer Image Processing">
+    <meta property="og:description" content="Open PyQt toolchain that turns 2D echelle images into calibrated LHD spectra.">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-echelle-spectrometer-gui.jpg?v=1797558126">
+    <meta property="og:image:width" content="1008">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line.">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797558126">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles/project.css?v=1797558126" />
+
+</head>
+
+<body>
+<a class="skip-link" href="ga/projects/echelle-spectrometer-gui/#content">Léim go dtí an t-ábhar</a>
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/ga/index.html">Arseniy Kuzmin</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top hidden>
+            Tionscadail
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Roghchlár">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="Príomhnascleanúint">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/ga/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Tionscadail</a></li>
+                <li><a href="/ga/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Foilseacháin</a></li>
+                <li><a href="/ga/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Comhdhálacha</a></li>
+                <li><a href="/ga/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="Teanga"><span class="lang-globe lang-icon" aria-hidden="true">☘️</span><span class="visually-hidden">Teanga: </span><span class="lang-current-short" aria-hidden="true">GA</span><span class="lang-current-name">Gaeilge</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/projects/echelle-spectrometer-gui/" hreflang="en" lang="en">English</a></li>
+
+                            <li><a href="/ru/projects/echelle-spectrometer-gui/" hreflang="ru" lang="ru">Русский</a></li>
+
+                            <li><a href="/ja/projects/echelle-spectrometer-gui/" hreflang="ja" lang="ja">日本語</a></li>
+
+                            <li><a href="/ga/projects/echelle-spectrometer-gui/" hreflang="ga" lang="ga" aria-current="page">Gaeilge</a></li>
+
+                        </ul>
+                    </details>
+                </li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Athraigh an téama"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
+    if (toggleButton) {
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+    setupLanguageMenu();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797558126"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Ar ais go barr" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">Ar ais go barr</span>
+    </button>
+
+
+<div class="main-content" id="content" tabindex="-1">
+    
+    <section class="project-detail-page">
+        <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Sonraí</button>
+        <div class="project-shell">
+            <aside class="project-rail project-rail--left">
+                <a class="rail-back" href="/ga/projects.html#echelle-spectrometer-gui">← Gach tionscadal</a>
+                <nav aria-label="Tionscadail">
+                    <ul class="rail-project-list">
+
+                        <li><a href="/ga/projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
+
+                        <li><a href="/ga/projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
+
+                        <li><a href="/ga/projects/pihti-setup/">PIHTI Experimental Setup</a></li>
+
+                        <li><a href="/ga/projects/plasma-device-control-unit/">Plasma Device Control Unit</a></li>
+
+                        <li><a href="/ga/projects/hydrogen-molecule-spectroscopy/">Hydrogen Molecule Spectroscopy</a></li>
+
+                        <li><a href="/ga/projects/cell-adhesion-study/">Cell Adhesion Study</a></li>
+
+                        <li><a href="/ga/projects/echelle-spectrometer-gui/" class="is-active" aria-current="page">Echelle Spectrometer Image Processing</a></li>
+
+                        <li><a href="/ga/projects/carbon-impurity-flow-lhd/">Carbon Impurity Flow in LHD</a></li>
+
+                        <li><a href="/ga/projects/quest-permeation-experiments/">Permeation Experiments in QUEST</a></li>
+
+                        <li><a href="/ga/projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
+
+                        <li><a href="/ga/projects/deposition-device/">W–C Deposition Device</a></li>
+
+                        <li><a href="/ga/projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
+
+                        <li><a href="/ga/projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
+
+                        <li><a href="/ga/projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
+
+                        <li><a href="/ga/projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
+
+                        <li><a href="/ga/projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
+
+                    </ul>
+                </nav>
+            </aside>
+
+            <main class="project-main">
+                <div class="project-mobile-actions">
+                    <a href="/ga/projects.html#echelle-spectrometer-gui" class="back-link back-link--mobile">← Tionscadail</a>
+                </div>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Analysis software</p><h1 class="project-title">Echelle Spectrometer Image Processing</h1><p class="project-subtitle">From raw 2D echelle frames to calibrated spectra, for the LHD divertor spectrometer.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/echelle-spectrometer-gui.webp?v=1797558126" width="960"/><img alt="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/echelle-spectrometer-gui-dark.webp?v=1797558126" width="960"/><figcaption>A real frame from the LHD spectrometer with its 28 curved orders, colored by wavelength, and the single spectrum the software makes of it. The intensity scale is logarithmic.
+</figcaption></figure><article class="project-body"><p>An echelle spectrometer packs a wide, high-resolution spectrum into a 2D
+image of curved diffraction orders. Getting calibrated spectra out of it means
+finding the orders, calibrating wavelength, and extracting every order
+consistently, shot after shot. This toolchain does that for the echelle
+spectrometer on the Large Helical Device. It started at NIFS as my own tool
+for processing raw spectrometer images, and has grown into an open package.</p></article></section><section class="project-more"><h2 id="what-it-does">What it does</h2>
+<ul>
+<li>A single-frame viewer written in
+  <a href="https://wiki.python.org/moin/PyQt" rel="noopener noreferrer" target="_blank">PyQt</a>
+  with <a href="https://www.pyqtgraph.org/" rel="noopener noreferrer" target="_blank">pyqtgraph</a>
+  for fast plotting.</li>
+<li>Order-pattern and wavelength calibration, including a live calibration
+  bench used while the calibration lamps are being recorded.</li>
+<li>Calibration snapshots and a registry of which calibration covers which
+  shots, so every processed spectrum records the calibration it came from.</li>
+<li>A campaign command that turns a whole drive of raw frames into calibrated
+  spectral cubes, plus a small web page that summarizes a campaign.</li>
+<li>A portable, pinned kit that runs on a visiting laptop without
+  administrator rights.</li>
+</ul>
+<p>Its output feeds the downstream analysis, including the
+<a href="/ga/projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a>. Released
+versions are archived on Zenodo with a DOI.</p></section><h2 class="project-section-title" id="gailearaí">Gailearaí</h2><div class="gallery"><figure><button aria-label="Méadaigh: The single-frame viewer with a raw LHD frame and the spectra extracted from it." class="thumb" type="button"><img alt="" data-full="/img/echellegui.png" decoding="async" height="929" loading="lazy" src="generated/pages/img/echellegui.png.webp?v=1797558126" width="999"/></button><figcaption>The single-frame viewer with a raw LHD frame and the spectra extracted from it.</figcaption></figure></div></div>
+
+                
+                <section class="project-end" aria-labelledby="project-end-title">
+                    <h2 class="project-section-title" id="project-end-title">Páipéir agus naisc</h2>
+                    <ul>
+
+
+
+                        <li><a href="https://github.com/queezz/echelle_spectra" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a></li>
+
+                        <li><a href="https://queezz.github.io/echelle_spectra" target="_blank" rel="noopener noreferrer">Documentation &#8599;</a></li>
+
+                        <li><a href="https://doi.org/10.5281/zenodo.21371984" target="_blank" rel="noopener noreferrer">Zenodo DOI &#8599;</a></li>
+
+                    </ul>
+                </section>
+
+                <nav class="project-next" aria-label="Tuilleadh tionscadal">
+                    <a class="project-next-card" href="/ga/projects/carbon-impurity-flow-lhd/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/carbon-impurity-flow-lhd.webp?v=1797558126" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/carbon-impurity-flow-lhd-dark.webp?v=1797558126" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>An chéad tionscadal eile</small>
+                            <strong>Carbon Impurity Flow in LHD</strong>
+                            <span>Doppler-shift measurements of carbon ion flows in the stochastic edge and divertor legs of LHD.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="/ga/projects.html#echelle-spectrometer-gui">Gach tionscadal (16)</a>
+                </nav>
+            </main>
+
+            <aside class="project-rail project-rail--right">
+                <div class="rail-card">
+                    <p class="rail-card-label">Catagóir</p>
+                    <p class="rail-card-value">Analysis software</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Sonraí</p>
+
+                    <p class="rail-card-label">Tréimhse</p>
+                    <p class="rail-card-value">2017–present</p>
+
+
+                    <p class="rail-card-label">Saotharlann</p>
+                    <p class="rail-card-value">National Institute for Fusion Science / Kyoto University</p>
+
+
+                    <div class="rail-link-list">
+
+                        <a href="https://github.com/queezz/echelle_spectra" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+
+                        <a href="https://queezz.github.io/echelle_spectra" target="_blank" rel="noopener noreferrer">Documentation &#8599;</a>
+
+                        <a href="https://doi.org/10.5281/zenodo.21371984" target="_blank" rel="noopener noreferrer">Zenodo DOI &#8599;</a>
+
+                    </div>
+
+                </div>
+
+
+
+
+                <nav class="rail-outline" aria-label="Ar an leathanach seo">
+                    <p class="rail-outline-title">Ar an leathanach seo</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ga/projects/echelle-spectrometer-gui/#what-it-does">What it does</a></li>
+
+                        <li class="lvl-2"><a href="/ga/projects/echelle-spectrometer-gui/#gailearaí">Gailearaí</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+
+        <div class="project-drawer" id="projectDetailsDrawer" aria-hidden="true">
+            <button class="project-drawer-backdrop" type="button" data-project-drawer-close aria-label="Dún sonraí an tionscadail"></button>
+            <aside class="project-drawer-sheet" role="dialog" aria-modal="true" aria-labelledby="projectDetailsTitle" tabindex="-1">
+                <div class="project-drawer-header">
+                    <h2 id="projectDetailsTitle">Sonraí an tionscadail</h2>
+                    <button class="project-drawer-close" type="button" data-project-drawer-close aria-label="Dún sonraí an tionscadail">&times;</button>
+                </div>
+                <div class="rail-card">
+                    <p class="rail-card-label">Catagóir</p>
+                    <p class="rail-card-value">Analysis software</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Sonraí</p>
+
+                    <p class="rail-card-label">Tréimhse</p>
+                    <p class="rail-card-value">2017–present</p>
+
+
+                    <p class="rail-card-label">Saotharlann</p>
+                    <p class="rail-card-value">National Institute for Fusion Science / Kyoto University</p>
+
+
+                    <div class="rail-link-list">
+
+                        <a href="https://github.com/queezz/echelle_spectra" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+
+                        <a href="https://queezz.github.io/echelle_spectra" target="_blank" rel="noopener noreferrer">Documentation &#8599;</a>
+
+                        <a href="https://doi.org/10.5281/zenodo.21371984" target="_blank" rel="noopener noreferrer">Zenodo DOI &#8599;</a>
+
+                    </div>
+
+                </div>
+
+
+
+
+                <nav class="rail-outline project-drawer-outline" aria-label="Ar an leathanach seo">
+                    <p class="rail-outline-title">Ar an leathanach seo</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ga/projects/echelle-spectrometer-gui/#what-it-does">What it does</a></li>
+
+                        <li class="lvl-2"><a href="/ga/projects/echelle-spectrometer-gui/#gailearaí">Gailearaí</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+    </section>
+
+</div>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/ga/index.html">Arseniy Kuzmin</a>, fisiceoir turgnamhach</p>
+    <p class="site-footer-links">
+        <button class="site-footer-icon" type="button" data-copy-text="arseniy.a.kuzmin" data-copy-domain="gmail.com" data-copy-note="site-footer-note" aria-label="Cóipeáil an seoladh ríomhphoist" title="Cóipeáil an seoladh ríomhphoist"><img src="img/email.svg" alt="" width="30" height="30" loading="lazy"></button>
+        <a class="site-footer-icon" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="img/github.svg" alt="" width="30" height="30" loading="lazy"></a>
+        <a class="site-footer-icon" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img class="site-footer-scholar" src="img/google-scholar.svg" alt="" width="32" height="32" loading="lazy"></a>
+    </p>
+    <p class="site-footer-note" id="site-footer-note" aria-live="polite"></p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
+
+            function markCopied() {
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (note) note.textContent = text;
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(note || button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797558126"></script>
+
+</body>
+
+</html>

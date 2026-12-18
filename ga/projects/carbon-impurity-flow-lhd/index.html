@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="ga">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "D\u00fan", "copied": "C\u00f3ipe\u00e1ilte: {text}", "done": "D\u00e9anta", "lightbox_label": "Picti\u00far m\u00e9adaithe", "lightbox_next": "An ch\u00e9ad phicti\u00far eile", "lightbox_prev": "An picti\u00far roimhe seo", "pause": "Cuir ar sos", "play": "Seinn", "pubs_corresponding": "Comhfhreagrach", "pubs_corrigendum": "ceart\u00fach\u00e1n", "pubs_enlarged_figure": "F\u00edor mh\u00e9adaithe", "pubs_open_doi": "oscail an DOI", "pubs_patent": "paitinn", "pubs_read_online": "l\u00e9igh ar l\u00edne", "theme_dark": "T\u00e9ama dorcha", "theme_light": "T\u00e9ama geal"};</script>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>Carbon Impurity Flow in LHD | Arseniy Kuzmin</title>
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="https://arseniykuzmin.github.io/ga/projects/carbon-impurity-flow-lhd/">
+    <link rel="alternate" href="https://queezz.github.io/ga/projects/carbon-impurity-flow-lhd/">
+
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/projects/carbon-impurity-flow-lhd/">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/projects/carbon-impurity-flow-lhd/">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/projects/carbon-impurity-flow-lhd/">
+    <link rel="alternate" hreflang="ga" href="https://arseniykuzmin.github.io/ga/projects/carbon-impurity-flow-lhd/">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/projects/carbon-impurity-flow-lhd/">
+
+    
+    <meta name="description" content="Doppler-shift measurements of carbon ion flows in the stochastic edge and divertor legs of LHD.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Arseniy Kuzmin">
+    <meta property="og:locale" content="ga_IE">
+
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:title" content="Carbon Impurity Flow in LHD">
+    <meta property="og:description" content="Doppler-shift measurements of carbon ion flows in the stochastic edge and divertor legs of LHD.">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-carbon-impurity-flow-lhd.jpg?v=1797558126">
+    <meta property="og:image:width" content="1008">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A carbon ion in the edge of the twisted LHD plasma runs away from a spectrometer. Its blue light arrives slightly redder, and the shift gives 27 km/s.">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797558126">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles/project.css?v=1797558126" />
+
+</head>
+
+<body>
+<a class="skip-link" href="ga/projects/carbon-impurity-flow-lhd/#content">Léim go dtí an t-ábhar</a>
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/ga/index.html">Arseniy Kuzmin</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top hidden>
+            Tionscadail
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Roghchlár">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="Príomhnascleanúint">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/ga/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Tionscadail</a></li>
+                <li><a href="/ga/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Foilseacháin</a></li>
+                <li><a href="/ga/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Comhdhálacha</a></li>
+                <li><a href="/ga/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="Teanga"><span class="lang-globe lang-icon" aria-hidden="true">☘️</span><span class="visually-hidden">Teanga: </span><span class="lang-current-short" aria-hidden="true">GA</span><span class="lang-current-name">Gaeilge</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/projects/carbon-impurity-flow-lhd/" hreflang="en" lang="en">English</a></li>
+
+                            <li><a href="/ru/projects/carbon-impurity-flow-lhd/" hreflang="ru" lang="ru">Русский</a></li>
+
+                            <li><a href="/ja/projects/carbon-impurity-flow-lhd/" hreflang="ja" lang="ja">日本語</a></li>
+
+                            <li><a href="/ga/projects/carbon-impurity-flow-lhd/" hreflang="ga" lang="ga" aria-current="page">Gaeilge</a></li>
+
+                        </ul>
+                    </details>
+                </li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Athraigh an téama"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
+    if (toggleButton) {
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+    setupLanguageMenu();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797558126"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Ar ais go barr" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">Ar ais go barr</span>
+    </button>
+
+
+<div class="main-content" id="content" tabindex="-1">
+    
+    <section class="project-detail-page">
+        <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Sonraí</button>
+        <div class="project-shell">
+            <aside class="project-rail project-rail--left">
+                <a class="rail-back" href="/ga/projects.html#carbon-impurity-flow-lhd">← Gach tionscadal</a>
+                <nav aria-label="Tionscadail">
+                    <ul class="rail-project-list">
+
+                        <li><a href="/ga/projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
+
+                        <li><a href="/ga/projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
+
+                        <li><a href="/ga/projects/pihti-setup/">PIHTI Experimental Setup</a></li>
+
+                        <li><a href="/ga/projects/plasma-device-control-unit/">Plasma Device Control Unit</a></li>
+
+                        <li><a href="/ga/projects/hydrogen-molecule-spectroscopy/">Hydrogen Molecule Spectroscopy</a></li>
+
+                        <li><a href="/ga/projects/cell-adhesion-study/">Cell Adhesion Study</a></li>
+
+                        <li><a href="/ga/projects/echelle-spectrometer-gui/">Echelle Spectrometer Image Processing</a></li>
+
+                        <li><a href="/ga/projects/carbon-impurity-flow-lhd/" class="is-active" aria-current="page">Carbon Impurity Flow in LHD</a></li>
+
+                        <li><a href="/ga/projects/quest-permeation-experiments/">Permeation Experiments in QUEST</a></li>
+
+                        <li><a href="/ga/projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
+
+                        <li><a href="/ga/projects/deposition-device/">W–C Deposition Device</a></li>
+
+                        <li><a href="/ga/projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
+
+                        <li><a href="/ga/projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
+
+                        <li><a href="/ga/projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
+
+                        <li><a href="/ga/projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
+
+                        <li><a href="/ga/projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
+
+                    </ul>
+                </nav>
+            </aside>
+
+            <main class="project-main">
+                <div class="project-mobile-actions">
+                    <a href="/ga/projects.html#carbon-impurity-flow-lhd" class="back-link back-link--mobile">← Tionscadail</a>
+                </div>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Spectroscopy analysis</p><h1 class="project-title">Carbon Impurity Flow in LHD</h1><p class="project-subtitle">Doppler-shift measurements of carbon ion flows in the stochastic edge of the Large Helical Device.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A carbon ion in the edge of the twisted LHD plasma runs away from a spectrometer. Its blue light arrives slightly redder, and the shift gives 27 km/s." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/carbon-impurity-flow-lhd.webp?v=1797558126" width="960"/><img alt="A carbon ion in the edge of the twisted LHD plasma runs away from a spectrometer. Its blue light arrives slightly redder, and the shift gives 27 km/s." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/carbon-impurity-flow-lhd-dark.webp?v=1797558126" width="960"/><figcaption>Carbon ions stream away from the observer toward the divertor, so their light shifts to the red. The shift of a C²⁺ line, 0.04 nm, gives about 27 km/s; line width and shift are drawn to scale. The plasma shape and the line of sight are computed for LHD.
+</figcaption></figure><article class="project-body"><p>As a research fellow at the National Institute for Fusion Science I measured
+how carbon impurity ions move in the edge of the Large Helical Device
+(<a href="https://en.wikipedia.org/wiki/Large_Helical_Device" rel="noopener noreferrer" target="_blank">LHD</a>):
+the stochastic magnetic layer and the divertor legs, where impurities released
+from the wall are either carried back to the divertor or leak toward the
+core. The flows come from the Doppler shifts of carbon lines, recorded with a
+high-resolution echelle spectrometer.</p></article></section><section class="project-more"><h2 id="what-the-flows-do">What the flows do</h2>
+<p>The measurements cover a wide range of plasmas: electron density
+(1–14) × 10¹⁹ m⁻³, central electron temperature 1.5–3.5 keV, and 9–12 MW of
+neutral-beam heating, in both hydrogen and deuterium.</p>
+<ul>
+<li>In every selected discharge the carbon ions flow toward the divertor, at
+  10–30 km/s for C⁺ and C²⁺ and 5–20 km/s for C³⁺.</li>
+<li>There is a clear isotope effect: flows in deuterium plasmas are slower than
+  in hydrogen by a factor of 1.4–2.</li>
+<li>The flow keeps its direction even at the lowest densities, where the
+  impurity transport model expects the thermal force to reverse it toward
+  upstream.</li>
+<li>In hydrogen the velocity grows in proportion to the density; in deuterium
+  the dependence is weaker.</li>
+<li>The magnetic configuration matters: flows in a thick stochastic layer are
+  about three times faster than in a thin one.</li>
+</ul>
+<h2 id="measurement-against-model">Measurement against model</h2>
+<p>EMC3-EIRENE simulations reproduce the trends, faster flow in hydrogen than in
+deuterium and faster flow in the thick stochastic layer, but only
+qualitatively. Synthetic spectra from the simulation give Doppler shifts about
+an order of magnitude smaller than the measured ones.</p>
+<p>Where the spectrometer looks matters here. Its straight line of sight enters
+the plasma edge through the left divertor leg and leaves through the right
+one. In the simulation carbon runs away from the spectrometer in the left leg
+and toward it in the right leg, so the two Doppler shifts nearly cancel. That
+is only part of the answer: the left leg alone would give 6 km/s, against the
+measured 27.</p>
+<figure class="md-figure"><img alt="Left: three cuts of the twisted LHD plasma, crossed by the spectrometer's straight line of sight at points 1, 2 and 3. Right: with the cuts turned upright, the same points lie on a curve from the left divertor leg to the right one." class="theme-light" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/carbon-impurity-flow-lhd/line-of-sight.jpg.webp?v=1797558126" width="1600"/><img alt="Left: three cuts of the twisted LHD plasma, crossed by the spectrometer's straight line of sight at points 1, 2 and 3. Right: with the cuts turned upright, the same points lie on a curve from the left divertor leg to the right one." class="theme-dark" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/carbon-impurity-flow-lhd/line-of-sight-dark.jpg.webp?v=1797558126" width="1600"/><figcaption>The plasma turns by 5° for every degree around the machine. With all cuts turned upright, as in the 2018 paper, the straight line becomes a curve. Right: the lower end of the plasma, enlarged. In the simulation carbon runs away from the spectrometer at 1 and toward it at 3.</figcaption></figure>
+<h2 id="seeing-the-edge-in-3d">Seeing the edge in 3D</h2>
+<p>In parallel, colleagues at NIFS built a multi-channel fiber-array
+spectrometer that views the whole edge layer of LHD at once, from the divertor
+plates to the last closed flux surface. A single-view tomography scheme,
+which assumes the emission is smooth along magnetic field lines because
+parallel transport is so much faster than cross-field transport, turns that
+2D image into a 3D emission distribution for different carbon charge states.
+I contributed to this work as a co-author.</p></section><h2 class="project-section-title" id="gailearaí">Gailearaí</h2><div class="gallery"><figure><button aria-label="Méadaigh: Parallel flow velocity of C⁺, C²⁺ and C³⁺ in the LHD divertor legs against electron density, in hydrogen and deuterium discharges and two magnetic-axis positions. Negative velocity is flow toward the divertor." class="thumb" type="button"><img alt="" data-full="/img/carbonflow.png" decoding="async" height="928" loading="lazy" src="generated/pages/img/carbonflow.png.webp?v=1797558126" width="706"/></button><figcaption>Parallel flow velocity of C⁺, C²⁺ and C³⁺ in the LHD divertor legs against electron density, in hydrogen and deuterium discharges and two magnetic-axis positions. Negative velocity is flow toward the divertor.</figcaption></figure></div></div>
+
+                
+                <section class="project-end" aria-labelledby="project-end-title">
+                    <h2 class="project-section-title" id="project-end-title">Páipéir agus naisc</h2>
+                    <ul>
+
+                        <li><a href="/ga/publications.html#paper-10-1585-pfr-13-3402058">Measurements of the Impurity Flow Velocity and Temperature in Deuterium and Hydrogen Plasmas in the Divertor Legs of the Stochastic Layer in LHD</a> <small>PFR 2018</small></li>
+
+                        <li><a href="/ga/publications.html#paper-10-1016-j-nme-2018-11-009">Analysis of the impurity flow velocity in a wide plasma parameter range for deuterium and hydrogen plasmas in the divertor legs of the stochastic layer in LHD</a> <small>NME 2018</small></li>
+
+                        <li><a href="/ga/publications.html#paper-10-1585-pfr-13-3402030">Measurement of Impurity Emission Intensity Distribution in the Edge Region of LHD and Its Relation with Magnetic Field Structure</a> <small>PFR 2018</small></li>
+
+                        <li><a href="/ga/publications.html#paper-10-1063-1-5048218">Single field-of-view tomographic imaging of 3D impurity emission distribution in magnetized edge plasma of LHD</a> <small>RSI 2018</small></li>
+
+                        <li><a href="/ga/publications.html#paper-10-1016-j-nme-2019-02-015">Three dimensional distribution of impurity emission in the edge region of LHD obtained by single field-of-view tomography</a> <small>NME 2019</small></li>
+
+
+
+                    </ul>
+                </section>
+
+                <nav class="project-next" aria-label="Tuilleadh tionscadal">
+                    <a class="project-next-card" href="/ga/projects/quest-permeation-experiments/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/quest-permeation-experiments.webp?v=1797558126" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/quest-permeation-experiments-dark.webp?v=1797558126" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>An chéad tionscadal eile</small>
+                            <strong>Permeation Experiments in QUEST</strong>
+                            <span>Hydrogen flux measurements with membrane probes in the QUEST tokamak.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="/ga/projects.html#carbon-impurity-flow-lhd">Gach tionscadal (16)</a>
+                </nav>
+            </main>
+
+            <aside class="project-rail project-rail--right">
+                <div class="rail-card">
+                    <p class="rail-card-label">Catagóir</p>
+                    <p class="rail-card-value">Spectroscopy analysis</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Sonraí</p>
+
+                    <p class="rail-card-label">Tréimhse</p>
+                    <p class="rail-card-value">2017–2018</p>
+
+
+                    <p class="rail-card-label">Saotharlann</p>
+                    <p class="rail-card-value">National Institute for Fusion Science — Large Helical Device</p>
+
+
+                </div>
+
+
+
+                <div class="rail-card rail-card--papers">
+                    <p class="rail-card-label">Saothar foilsithe</p>
+                    <div class="rail-paper-list">
+
+                        <div class="rail-paper-item">
+                            <a href="/ga/publications.html#paper-10-1585-pfr-13-3402058" title="Measurements of the Impurity Flow Velocity and Temperature in Deuterium and Hydrogen Plasmas in the Divertor Legs of the Stochastic Layer in LHD">PFR 2018</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="/ga/publications.html#paper-10-1016-j-nme-2018-11-009" title="Analysis of the impurity flow velocity in a wide plasma parameter range for deuterium and hydrogen plasmas in the divertor legs of the stochastic layer in LHD">NME 2018</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="/ga/publications.html#paper-10-1585-pfr-13-3402030" title="Measurement of Impurity Emission Intensity Distribution in the Edge Region of LHD and Its Relation with Magnetic Field Structure">PFR 2018</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="/ga/publications.html#paper-10-1063-1-5048218" title="Single field-of-view tomographic imaging of 3D impurity emission distribution in magnetized edge plasma of LHD">RSI 2018</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="/ga/publications.html#paper-10-1016-j-nme-2019-02-015" title="Three dimensional distribution of impurity emission in the edge region of LHD obtained by single field-of-view tomography">NME 2019</a>
+
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <nav class="rail-outline" aria-label="Ar an leathanach seo">
+                    <p class="rail-outline-title">Ar an leathanach seo</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ga/projects/carbon-impurity-flow-lhd/#what-the-flows-do">What the flows do</a></li>
+
+                        <li class="lvl-2"><a href="/ga/projects/carbon-impurity-flow-lhd/#measurement-against-model">Measurement against model</a></li>
+
+                        <li class="lvl-2"><a href="/ga/projects/carbon-impurity-flow-lhd/#seeing-the-edge-in-3d">Seeing the edge in 3D</a></li>
+
+                        <li class="lvl-2"><a href="/ga/projects/carbon-impurity-flow-lhd/#gailearaí">Gailearaí</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+
+        <div class="project-drawer" id="projectDetailsDrawer" aria-hidden="true">
+            <button class="project-drawer-backdrop" type="button" data-project-drawer-close aria-label="Dún sonraí an tionscadail"></button>
+            <aside class="project-drawer-sheet" role="dialog" aria-modal="true" aria-labelledby="projectDetailsTitle" tabindex="-1">
+                <div class="project-drawer-header">
+                    <h2 id="projectDetailsTitle">Sonraí an tionscadail</h2>
+                    <button class="project-drawer-close" type="button" data-project-drawer-close aria-label="Dún sonraí an tionscadail">&times;</button>
+                </div>
+                <div class="rail-card">
+                    <p class="rail-card-label">Catagóir</p>
+                    <p class="rail-card-value">Spectroscopy analysis</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Sonraí</p>
+
+                    <p class="rail-card-label">Tréimhse</p>
+                    <p class="rail-card-value">2017–2018</p>
+
+
+                    <p class="rail-card-label">Saotharlann</p>
+                    <p class="rail-card-value">National Institute for Fusion Science — Large Helical Device</p>
+
+
+                </div>
+
+
+
+                <div class="rail-card rail-card--papers">
+                    <p class="rail-card-label">Saothar foilsithe</p>
+                    <div class="rail-paper-list">
+
+                        <div class="rail-paper-item">
+                            <a href="/ga/publications.html#paper-10-1585-pfr-13-3402058" title="Measurements of the Impurity Flow Velocity and Temperature in Deuterium and Hydrogen Plasmas in the Divertor Legs of the Stochastic Layer in LHD">PFR 2018</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="/ga/publications.html#paper-10-1016-j-nme-2018-11-009" title="Analysis of the impurity flow velocity in a wide plasma parameter range for deuterium and hydrogen plasmas in the divertor legs of the stochastic layer in LHD">NME 2018</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="/ga/publications.html#paper-10-1585-pfr-13-3402030" title="Measurement of Impurity Emission Intensity Distribution in the Edge Region of LHD and Its Relation with Magnetic Field Structure">PFR 2018</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="/ga/publications.html#paper-10-1063-1-5048218" title="Single field-of-view tomographic imaging of 3D impurity emission distribution in magnetized edge plasma of LHD">RSI 2018</a>
+
+                        </div>
+
+                        <div class="rail-paper-item">
+                            <a href="/ga/publications.html#paper-10-1016-j-nme-2019-02-015" title="Three dimensional distribution of impurity emission in the edge region of LHD obtained by single field-of-view tomography">NME 2019</a>
+
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <nav class="rail-outline project-drawer-outline" aria-label="Ar an leathanach seo">
+                    <p class="rail-outline-title">Ar an leathanach seo</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ga/projects/carbon-impurity-flow-lhd/#what-the-flows-do">What the flows do</a></li>
+
+                        <li class="lvl-2"><a href="/ga/projects/carbon-impurity-flow-lhd/#measurement-against-model">Measurement against model</a></li>
+
+                        <li class="lvl-2"><a href="/ga/projects/carbon-impurity-flow-lhd/#seeing-the-edge-in-3d">Seeing the edge in 3D</a></li>
+
+                        <li class="lvl-2"><a href="/ga/projects/carbon-impurity-flow-lhd/#gailearaí">Gailearaí</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+    </section>
+
+</div>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/ga/index.html">Arseniy Kuzmin</a>, fisiceoir turgnamhach</p>
+    <p class="site-footer-links">
+        <button class="site-footer-icon" type="button" data-copy-text="arseniy.a.kuzmin" data-copy-domain="gmail.com" data-copy-note="site-footer-note" aria-label="Cóipeáil an seoladh ríomhphoist" title="Cóipeáil an seoladh ríomhphoist"><img src="img/email.svg" alt="" width="30" height="30" loading="lazy"></button>
+        <a class="site-footer-icon" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="img/github.svg" alt="" width="30" height="30" loading="lazy"></a>
+        <a class="site-footer-icon" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img class="site-footer-scholar" src="img/google-scholar.svg" alt="" width="32" height="32" loading="lazy"></a>
+    </p>
+    <p class="site-footer-note" id="site-footer-note" aria-live="polite"></p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
+
+            function markCopied() {
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (note) note.textContent = text;
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(note || button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797558126"></script>
+
+</body>
+
+</html>

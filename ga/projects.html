@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="ga">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "D\u00fan", "copied": "C\u00f3ipe\u00e1ilte: {text}", "done": "D\u00e9anta", "lightbox_label": "Picti\u00far m\u00e9adaithe", "lightbox_next": "An ch\u00e9ad phicti\u00far eile", "lightbox_prev": "An picti\u00far roimhe seo", "pause": "Cuir ar sos", "play": "Seinn", "pubs_corresponding": "Comhfhreagrach", "pubs_corrigendum": "ceart\u00fach\u00e1n", "pubs_enlarged_figure": "F\u00edor mh\u00e9adaithe", "pubs_open_doi": "oscail an DOI", "pubs_patent": "paitinn", "pubs_read_online": "l\u00e9igh ar l\u00edne", "theme_dark": "T\u00e9ama dorcha", "theme_light": "T\u00e9ama geal"};</script>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>Arseniy Kuzmin: Tionscadail</title>
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="https://arseniykuzmin.github.io/ga/projects.html">
+    <link rel="alternate" href="https://queezz.github.io/ga/projects.html">
+
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/projects.html">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/projects.html">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/projects.html">
+    <link rel="alternate" hreflang="ga" href="https://arseniykuzmin.github.io/ga/projects.html">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/projects.html">
+
+    
+    <meta name="description" content="Tionscadail (16): gléasanna saotharlainne, uirlisí chun plasma a thomhas, turgnaimh agus bogearraí oscailte.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Arseniy Kuzmin">
+    <meta property="og:locale" content="ga_IE">
+
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:title" content="Arseniy Kuzmin: Tionscadail">
+    <meta property="og:description" content="Tionscadail (16): gléasanna saotharlainne, uirlisí chun plasma a thomhas, turgnaimh agus bogearraí oscailte.">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/projects.jpg?v=1797558126">
+    <meta property="og:image:width" content="1008">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Boron powder in a metal dish, plasma ions knocking boron atoms out of it onto a sample above, and the finished film with its interference colors.">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797558126">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <link rel="stylesheet" href="styles/rail.css?v=1797558126">
+    <link rel="stylesheet" href="styles/projects.css?v=1797558126">
+    <meta name="keywords" content="physics, fusion, hydrogen, oxygen, tokamak">
+    <meta name="viewport" content="width=device-width">
+
+</head>
+
+<body>
+<a class="skip-link" href="ga/projects.html#content">Léim go dtí an t-ábhar</a>
+
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/ga/index.html">Arseniy Kuzmin</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top data-always>
+            Tionscadail
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Roghchlár">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="Príomhnascleanúint">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/ga/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Tionscadail</a></li>
+                <li><a href="/ga/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Foilseacháin</a></li>
+                <li><a href="/ga/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Comhdhálacha</a></li>
+                <li><a href="/ga/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="Teanga"><span class="lang-globe lang-icon" aria-hidden="true">☘️</span><span class="visually-hidden">Teanga: </span><span class="lang-current-short" aria-hidden="true">GA</span><span class="lang-current-name">Gaeilge</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/projects.html" hreflang="en" lang="en">English</a></li>
+
+                            <li><a href="/ru/projects.html" hreflang="ru" lang="ru">Русский</a></li>
+
+                            <li><a href="/ja/projects.html" hreflang="ja" lang="ja">日本語</a></li>
+
+                            <li><a href="/ga/projects.html" hreflang="ga" lang="ga" aria-current="page">Gaeilge</a></li>
+
+                        </ul>
+                    </details>
+                </li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Athraigh an téama"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
+    if (toggleButton) {
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+    setupLanguageMenu();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797558126"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Ar ais go barr" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">Ar ais go barr</span>
+    </button>
+
+
+<main class="main-content" id="content" tabindex="-1">
+    
+        <div class="rail-page">
+
+            <h1 class="visually-hidden">Tionscadail</h1>
+            <aside class="page-rail" id="page-rail" aria-label="Aimsigh tionscadail" data-all="16 tionscadal" data-of="{shown} as 16 tionscadal" data-of-short="{shown} as 16">
+                <div class="rail-box">
+                    <label class="rail-label" for="projectFilter">Aimsigh</label>
+                    <input type="search" id="projectFilter" class="rail-find" placeholder="Gléas, modh…" autocomplete="off">
+                    <div class="rail-state">
+                        <p class="rail-count" role="status" data-rail-count>16 tionscadal</p>
+                        <button class="rail-clear is-idle" type="button" data-rail-clear>Glan</button>
+                    </div>
+                </div>
+                <nav class="rail-box" aria-labelledby="rail-places">
+                    <p class="rail-label" id="rail-places">Áiteanna</p>
+                    <ul class="rail-places">
+
+                        <li><a href="/ga/projects.html#place-kyoto">Kyoto University<small>2018–present</small></a></li>
+
+                        <li><a href="/ga/projects.html#place-nifs">National Institute for Fusion Science · LHD<small>2017–2018</small></a></li>
+
+                        <li><a href="/ga/projects.html#place-quest">Kyushu University · QUEST tokamak<small>2013–2017</small></a></li>
+
+                        <li><a href="/ga/projects.html#place-industry">Research Institute of Technical Physics and Automation · NIITFA<small>2012–2013</small></a></li>
+
+                        <li><a href="/ga/projects.html#place-mephi">National Research Nuclear University MEPhI<small>2006–2012</small></a></li>
+
+                    </ul>
+                </nav>
+
+                <nav class="rail-box rail-years" aria-labelledby="rail-years">
+                    <p class="rail-label" id="rail-years">Téigh go bliain</p>
+                    <div class="rail-years-grid" data-year-bar></div>
+                </nav>
+            </aside>
+
+
+        <div class="rail-scrim" id="railScrim"></div>
+        <button class="rail-pill" id="railPill" type="button" aria-expanded="false" aria-controls="page-rail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+            <span data-pill-text>Aimsigh &amp; áiteanna</span>
+        </button>
+            <div class="rail-main">
+        <section class="projects-page">
+            <p class="rail-empty" data-rail-empty hidden>Níl aon tionscadal a oireann don chuardach seo.</p>
+
+
+
+            <section class="project-group" data-year-section aria-labelledby="place-kyoto">
+                <h2 class="project-group-title" id="place-kyoto">Kyoto University <span class="project-group-years">2018–present</span></h2>
+                <div class="grid-container">
+
+
+
+
+                <article class="grid-item" id="boron-powder-plasma-sputtering" data-years="2024 2026">
+                    <a class="project-card-cover" href="/ga/projects/boron-powder-plasma-sputtering/" aria-label="Oscail an tionscadal: Boron Powder Plasma Sputtering"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/boron-powder-plasma-sputtering.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/boron-powder-plasma-sputtering.jpg" alt="Boron powder in a metal dish, plasma ions knocking boron atoms out of it onto a sample above, and the finished film with its interference colors." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/boron-powder-plasma-sputtering-dark.webp?v=1797558126" alt="Boron powder in a metal dish, plasma ions knocking boron atoms out of it onto a sample above, and the finished film with its interference colors." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Plasma sputtering · 2024–anois</span>
+                        <h3>Boron Powder Plasma Sputtering</h3>
+                        <p>Plasma sputtering source for boron-film deposition and in-situ surface studies.</p>
+
+                    </div>
+                </article>
+
+
+
+
+                <article class="grid-item" id="fulcher-alpha-analizer" data-years="2022 2026">
+                    <a class="project-card-cover" href="/ga/projects/fulcher-alpha-analizer/" aria-label="Oscail an tionscadal: Fulcher-α Emission Analyzer"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/fulcher-alpha-analizer.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/fulcher-alpha-analizer.jpg" alt="Red spectral lines of hydrogen go into the fulcheranalyzer program, and a bent curve through seven points gives two temperatures, 750 K and 4170 K." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/fulcher-alpha-analizer-dark.webp?v=1797558126" alt="Red spectral lines of hydrogen go into the fulcheranalyzer program, and a bent curve through seven points gives two temperatures, 750 K and 4170 K." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Analysis software · 2022–anois</span>
+                        <h3>Fulcher-α Emission Analyzer</h3>
+                        <p>Open Python package for H₂ and D₂ rotational and vibrational temperatures from Fulcher-α spectra.</p>
+
+                        <div class="project-card-papers" aria-label="Torthaí an tionscadail">
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-jqsrt-2021-107592" aria-label="Foilseachán: Ro-vibrational population distribution in the ground state of hydrogen isotopologues in LHD peripheral plasmas deduced from emission spectroscopy" title="Ro-vibrational population distribution in the ground state of hydrogen isotopologues in LHD peripheral plasmas deduced from emission spectroscopy">JQSRT 2021</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-jqsrt-2023-108751" aria-label="Foilseachán: Plasma-parameter dependence of ro-vibrational temperatures for H₂ in LHD divertor" title="Plasma-parameter dependence of ro-vibrational temperatures for H₂ in LHD divertor">JQSRT 2023</a>
+
+
+                        </div>
+
+                    </div>
+                </article>
+
+
+
+
+                <article class="grid-item" id="pihti-setup" data-years="2019 2026">
+                    <a class="project-card-cover" href="/ga/projects/pihti-setup/" aria-label="Oscail an tionscadal: PIHTI Experimental Setup"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/pihti-setup.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/pihti-setup.jpg" alt="CAD model of the PIHTI apparatus with a close-up of its core: hydrogen from a plasma passes through a hot metal membrane into vacuum, where a mass spectrometer counts it." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/pihti-setup-dark.webp?v=1797558126" alt="CAD model of the PIHTI apparatus with a close-up of its core: hydrogen from a plasma passes through a hot metal membrane into vacuum, where a mass spectrometer counts it." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Experimental device · 2019–anois</span>
+                        <h3>PIHTI Experimental Setup</h3>
+                        <p>Plasma-driven hydrogen permeation, thin films and in-situ Raman and LIBS in one vacuum apparatus, built since 2019.</p>
+
+                        <div class="project-card-papers" aria-label="Torthaí an tionscadail">
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-48550-arxiv-2612-23638" aria-label="Foilseachán: Plasma-driven hydrogen permeation through pulsed-laser-deposited B-⁠N-⁠O films on nickel" title="Plasma-driven hydrogen permeation through pulsed-laser-deposited B-⁠N-⁠O films on nickel">arXiv 2026</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-fusengdes-2023-113462" aria-label="Foilseachán: Atomic and ionic hydrogen flux probe for quantitative in-situ monitoring of hydrogen recycling" title="Atomic and ionic hydrogen flux probe for quantitative in-situ monitoring of hydrogen recycling">FED 2023</a>
+
+
+                        </div>
+
+                    </div>
+                </article>
+
+
+
+
+                <article class="grid-item" id="plasma-device-control-unit" data-years="2019 2026">
+                    <a class="project-card-cover" href="/ga/projects/plasma-device-control-unit/" aria-label="Oscail an tionscadal: Plasma Device Control Unit"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/plasma-device-control-unit.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/plasma-device-control-unit.jpg" alt="The Control Unit, a home-built box with a touchscreen. It reads pressure, temperature and plasma current, and drives the gas flow and the plasma." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/plasma-device-control-unit-dark.webp?v=1797558126" alt="The Control Unit, a home-built box with a touchscreen. It reads pressure, temperature and plasma current, and drives the gas flow and the plasma." loading="lazy" fetchpriority="high" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Instrument control · 2019–anois</span>
+                        <h3>Plasma Device Control Unit</h3>
+                        <p>Raspberry Pi control and acquisition unit for plasma experiments, now growing into a family of networked ESP32 instrument boxes.</p>
+
+                    </div>
+                </article>
+
+
+
+
+                <article class="grid-item" id="hydrogen-molecule-spectroscopy" data-years="2018 2026">
+                    <a class="project-card-cover" href="/ga/projects/hydrogen-molecule-spectroscopy/" aria-label="Oscail an tionscadal: Hydrogen Molecule Spectroscopy"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/hydrogen-molecule-spectroscopy.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/hydrogen-molecule-spectroscopy.jpg" alt="Slowly spinning cold hydrogen molecules give few red lines, fast spinning hot ones give many. Both are present at once, at 750 K and 4170 K." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/hydrogen-molecule-spectroscopy-dark.webp?v=1797558126" alt="Slowly spinning cold hydrogen molecules give few red lines, fast spinning hot ones give many. Both are present at once, at 750 K and 4170 K." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Molecular spectroscopy · 2018–anois</span>
+                        <h3>Hydrogen Molecule Spectroscopy</h3>
+                        <p>Two-temperature ro-vibrational populations of H₂ and D₂ in the LHD divertor, from Fulcher-α spectra.</p>
+
+                        <div class="project-card-papers" aria-label="Torthaí an tionscadail">
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-jqsrt-2021-107592" aria-label="Foilseachán: Ro-vibrational population distribution in the ground state of hydrogen isotopologues in LHD peripheral plasmas deduced from emission spectroscopy" title="Ro-vibrational population distribution in the ground state of hydrogen isotopologues in LHD peripheral plasmas deduced from emission spectroscopy">JQSRT 2021</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-jqsrt-2023-108751" aria-label="Foilseachán: Plasma-parameter dependence of ro-vibrational temperatures for H₂ in LHD divertor" title="Plasma-parameter dependence of ro-vibrational temperatures for H₂ in LHD divertor">JQSRT 2023</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1063-5-0220933" aria-label="Foilseachán: Experimental validation of a collision-radiation dataset for molecular hydrogen in plasmas" title="Experimental validation of a collision-radiation dataset for molecular hydrogen in plasmas">PoP 2024</a>
+
+
+                        </div>
+
+                    </div>
+                </article>
+
+
+
+
+                <article class="grid-item" id="cell-adhesion-study" data-years="2021 2022">
+                    <a class="project-card-cover" href="/ga/projects/cell-adhesion-study/" aria-label="Oscail an tionscadal: Cell Adhesion Study"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/cell-adhesion-study.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/cell-adhesion-study.jpg" alt="A shaker moves a dish of cells, a microscope films them, and the distance each cell moves shows how strongly it sticks." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/cell-adhesion-study-dark.webp?v=1797558126" alt="A shaker moves a dish of cells, a microscope films them, and the distance each cell moves shows how strongly it sticks." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Bioinstrumentation · 2021–2022</span>
+                        <h3>Cell Adhesion Study</h3>
+                        <p>Shaking a dish of cells under a microscope to estimate how strongly each one adheres.</p>
+
+                    </div>
+                </article>
+
+                </div>
+            </section>
+
+            <section class="project-group" data-year-section aria-labelledby="place-nifs">
+                <h2 class="project-group-title" id="place-nifs">National Institute for Fusion Science · LHD <span class="project-group-years">2017–2018</span></h2>
+                <div class="grid-container">
+
+
+
+
+                <article class="grid-item" id="echelle-spectrometer-gui" data-years="2017 2026">
+                    <a class="project-card-cover" href="/ga/projects/echelle-spectrometer-gui/" aria-label="Oscail an tionscadal: Echelle Spectrometer Image Processing"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/echelle-spectrometer-gui.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/echelle-spectrometer-gui.jpg" alt="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/echelle-spectrometer-gui-dark.webp?v=1797558126" alt="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Analysis software · 2017–anois</span>
+                        <h3>Echelle Spectrometer Image Processing</h3>
+                        <p>Open PyQt toolchain that turns 2D echelle images into calibrated LHD spectra.</p>
+
+                    </div>
+                </article>
+
+
+
+
+                <article class="grid-item" id="carbon-impurity-flow-lhd" data-years="2017 2018">
+                    <a class="project-card-cover" href="/ga/projects/carbon-impurity-flow-lhd/" aria-label="Oscail an tionscadal: Carbon Impurity Flow in LHD"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/carbon-impurity-flow-lhd.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/carbon-impurity-flow-lhd.jpg" alt="A carbon ion in the edge of the twisted LHD plasma runs away from a spectrometer. Its blue light arrives slightly redder, and the shift gives 27 km/s." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/carbon-impurity-flow-lhd-dark.webp?v=1797558126" alt="A carbon ion in the edge of the twisted LHD plasma runs away from a spectrometer. Its blue light arrives slightly redder, and the shift gives 27 km/s." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Spectroscopy analysis · 2017–2018</span>
+                        <h3>Carbon Impurity Flow in LHD</h3>
+                        <p>Doppler-shift measurements of carbon ion flows in the stochastic edge and divertor legs of LHD.</p>
+
+                        <div class="project-card-papers" aria-label="Torthaí an tionscadail">
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1585-pfr-13-3402058" aria-label="Foilseachán: Measurements of the Impurity Flow Velocity and Temperature in Deuterium and Hydrogen Plasmas in the Divertor Legs of the Stochastic Layer in LHD" title="Measurements of the Impurity Flow Velocity and Temperature in Deuterium and Hydrogen Plasmas in the Divertor Legs of the Stochastic Layer in LHD">PFR 2018</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-nme-2018-11-009" aria-label="Foilseachán: Analysis of the impurity flow velocity in a wide plasma parameter range for deuterium and hydrogen plasmas in the divertor legs of the stochastic layer in LHD" title="Analysis of the impurity flow velocity in a wide plasma parameter range for deuterium and hydrogen plasmas in the divertor legs of the stochastic layer in LHD">NME 2018</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1585-pfr-13-3402030" aria-label="Foilseachán: Measurement of Impurity Emission Intensity Distribution in the Edge Region of LHD and Its Relation with Magnetic Field Structure" title="Measurement of Impurity Emission Intensity Distribution in the Edge Region of LHD and Its Relation with Magnetic Field Structure">PFR 2018</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1063-1-5048218" aria-label="Foilseachán: Single field-of-view tomographic imaging of 3D impurity emission distribution in magnetized edge plasma of LHD" title="Single field-of-view tomographic imaging of 3D impurity emission distribution in magnetized edge plasma of LHD">RSI 2018</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-nme-2019-02-015" aria-label="Foilseachán: Three dimensional distribution of impurity emission in the edge region of LHD obtained by single field-of-view tomography" title="Three dimensional distribution of impurity emission in the edge region of LHD obtained by single field-of-view tomography">NME 2019</a>
+
+
+                        </div>
+
+                    </div>
+                </article>
+
+                </div>
+            </section>
+
+            <section class="project-group" data-year-section aria-labelledby="place-quest">
+                <h2 class="project-group-title" id="place-quest">Kyushu University · QUEST tokamak <span class="project-group-years">2013–2017</span></h2>
+                <div class="grid-container">
+
+
+
+
+                <article class="grid-item" id="quest-permeation-experiments" data-years="2013 2017">
+                    <a class="project-card-cover" href="/ga/projects/quest-permeation-experiments/" aria-label="Oscail an tionscadal: Permeation Experiments in QUEST"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/quest-permeation-experiments.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/quest-permeation-experiments.jpg" alt="The author inside the QUEST vacuum vessel, the tokamak in section with its wall probes, and a probe that counts the hydrogen atoms passing through its membrane." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/quest-permeation-experiments-dark.webp?v=1797558126" alt="The author inside the QUEST vacuum vessel, the tokamak in section with its wall probes, and a probe that counts the hydrogen atoms passing through its membrane." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Tokamak diagnostic · 2013–2017</span>
+                        <h3>Permeation Experiments in QUEST</h3>
+                        <p>Hydrogen flux measurements with membrane probes in the QUEST tokamak.</p>
+
+                        <div class="project-card-papers" aria-label="Torthaí an tionscadail">
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1585-pfr-9-3405041" aria-label="Foilseachán: First Wall Particle Flux Measurements by an F82H Permeation Probe in QUEST" title="First Wall Particle Flux Measurements by an F82H Permeation Probe in QUEST">PFR 2014</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-jnucmat-2014-12-092" aria-label="Foilseachán: Global gas balance and influence of atomic hydrogen irradiation on the wall inventory in steady-state operation of QUEST tokamak" title="Global gas balance and influence of atomic hydrogen irradiation on the wall inventory in steady-state operation of QUEST tokamak">JNM 2015</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-jnucmat-2014-10-092" aria-label="Foilseachán: Effects of surface conditions on the plasma-driven permeation behaviour through a ferritic steel alloy observed in VEHICLE-1 and QUEST" title="Effects of surface conditions on the plasma-driven permeation behaviour through a ferritic steel alloy observed in VEHICLE-1 and QUEST">JNM 2015</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-vacuum-2016-04-025" aria-label="Foilseachán: Hydrogen flux measurements with permeation probes in spherical tokamak QUEST" title="Hydrogen flux measurements with permeation probes in spherical tokamak QUEST">Vacuum 2016</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-nme-2016-09-001" aria-label="Foilseachán: Characteristic of a PdCu membrane as atomic hydrogen probe for QUEST" title="Characteristic of a PdCu membrane as atomic hydrogen probe for QUEST">NME 2016</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1585-pfr-12-1305038" aria-label="Foilseachán: Hydrogen permeation through sputter-deposited tungsten coated F82H in QUEST" title="Hydrogen permeation through sputter-deposited tungsten coated F82H in QUEST">PFR 2017</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-nme-2017-03-027" aria-label="Foilseachán: Spatial distribution of atomic and ion hydrogen flux and its effect on hydrogen recycling in long duration confined and non-confined plasmas" title="Spatial distribution of atomic and ion hydrogen flux and its effect on hydrogen recycling in long duration confined and non-confined plasmas">NME 2017</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1088-1741-4326-aa8121" aria-label="Foilseachán: Investigation of hydrogen recycling in long-duration discharges and its modification with a hot wall in the spherical tokamak QUEST" title="Investigation of hydrogen recycling in long-duration discharges and its modification with a hot wall in the spherical tokamak QUEST">NF 2017</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1088-1741-4326-ab1858" aria-label="Foilseachán: Particle balance investigation with the combination of the hydrogen barrier model and rate equations of hydrogen state in long duration discharges on an all-metal plasma facing wall in QUEST" title="Particle balance investigation with the combination of the hydrogen barrier model and rate equations of hydrogen state in long duration discharges on an all-metal plasma facing wall in QUEST">NF 2019</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-nme-2020-100872" aria-label="Foilseachán: Investigation of radial distribution of atomic hydrogen flux to the plasma facing components in steady state discharges in QUEST tokamak" title="Investigation of radial distribution of atomic hydrogen flux to the plasma facing components in steady state discharges in QUEST tokamak">NME 2021</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-fusengdes-2023-113462" aria-label="Foilseachán: Atomic and ionic hydrogen flux probe for quantitative in-situ monitoring of hydrogen recycling" title="Atomic and ionic hydrogen flux probe for quantitative in-situ monitoring of hydrogen recycling">FED 2023</a>
+
+
+                        </div>
+
+                    </div>
+                </article>
+
+                </div>
+            </section>
+
+            <section class="project-group" data-year-section aria-labelledby="place-industry">
+                <h2 class="project-group-title" id="place-industry">Research Institute of Technical Physics and Automation · NIITFA <span class="project-group-years">2012–2013</span></h2>
+                <div class="grid-container">
+
+
+
+
+                <article class="grid-item" id="x-ray-filter-inspection" data-years="2012 2013">
+                    <a class="project-card-cover" href="/ga/projects/x-ray-filter-inspection/" aria-label="Oscail an tionscadal: X-ray Filter for Non-destructive Inspection"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/x-ray-filter-inspection.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/x-ray-filter-inspection.jpg" alt="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797558126" alt="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Patent · 2012–2013</span>
+                        <h3>X-ray Filter for Non-destructive Inspection</h3>
+                        <p>MCNP simulation and patented filter design for radioisotope inspection of annular welded joints.</p>
+
+                        <div class="project-card-papers" aria-label="Torthaí an tionscadail">
+
+
+                            <a class="project-paper-link project-patent-link" href="https://patents.google.com/patent/RU2530452C1/en?oq=RU2530452C1" target="_blank" rel="noopener noreferrer" aria-label="Paitinn: RU2530452C1" title="Paitinn: RU2530452C1">Paitinn RU2530452C1</a>
+
+                        </div>
+
+                    </div>
+                </article>
+
+                </div>
+            </section>
+
+            <section class="project-group" data-year-section aria-labelledby="place-mephi">
+                <h2 class="project-group-title" id="place-mephi">National Research Nuclear University MEPhI <span class="project-group-years">2006–2012</span></h2>
+                <div class="grid-container">
+
+
+
+
+                <article class="grid-item" id="deposition-device" data-years="2010 2012">
+                    <a class="project-card-cover" href="/ga/projects/deposition-device/" aria-label="Oscail an tionscadal: W–C Deposition Device"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/deposition-device.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/deposition-device.jpg" alt="The deposition device running, with a glowing red heater, beside a drawing of plasma ions knocking atoms off a graphite disk and a tungsten ring onto heated samples." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/deposition-device-dark.webp?v=1797558126" alt="The deposition device running, with a glowing red heater, beside a drawing of plasma ions knocking atoms off a graphite disk and a tungsten ring onto heated samples." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Experimental device · 2010–2012</span>
+                        <h3>W–C Deposition Device</h3>
+                        <p>A device that deposits tungsten and carbon together as one thin film.</p>
+
+                        <div class="project-card-papers" aria-label="Torthaí an tionscadail">
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-jnucmat-2013-01-211" aria-label="Foilseachán: Deuterium trapping in carbon films formed in different deposition conditions" title="Deuterium trapping in carbon films formed in different deposition conditions">JNM 2013</a>
+
+
+                        </div>
+
+                    </div>
+                </article>
+
+
+
+
+                <article class="grid-item" id="wc-film-growth-model" data-years="2010 2012">
+                    <a class="project-card-cover" href="/ga/projects/wc-film-growth-model/" aria-label="Oscail an tionscadal: Tungsten–Carbon Film Growth Model"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/wc-film-growth-model.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/wc-film-growth-model.jpg" alt="A tungsten–carbon film in three stages: evenly mixed when thin, tungsten-rich columns with carbon-rich globules when thicker, and flaking off when too thick." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/wc-film-growth-model-dark.webp?v=1797558126" alt="A tungsten–carbon film in three stages: evenly mixed when thin, tungsten-rich columns with carbon-rich globules when thicker, and flaking off when too thick." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Growth model · 2010–2012</span>
+                        <h3>Tungsten–Carbon Film Growth Model</h3>
+                        <p>How a mixed film of tungsten and carbon grows: smooth and even at first, then in columns and globules.</p>
+
+                    </div>
+                </article>
+
+
+
+
+                <article class="grid-item" id="oxygen-effect-hydrogen-retention" data-years="2009 2012">
+                    <a class="project-card-cover" href="/ga/projects/oxygen-effect-hydrogen-retention/" aria-label="Oscail an tionscadal: Oxygen Effect on Hydrogen Retention in Graphites"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/oxygen-effect-hydrogen-retention.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/oxygen-effect-hydrogen-retention.jpg" alt="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/oxygen-effect-hydrogen-retention-dark.webp?v=1797558126" alt="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Retention study · 2009–2012</span>
+                        <h3>Oxygen Effect on Hydrogen Retention in Graphites</h3>
+                        <p>Small oxygen additions make graphite retain much more hydrogen.</p>
+
+                        <div class="project-card-papers" aria-label="Torthaí an tionscadail">
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-jnucmat-2013-01-211" aria-label="Foilseachán: Deuterium trapping in carbon films formed in different deposition conditions" title="Deuterium trapping in carbon films formed in different deposition conditions">JNM 2013</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-21517-0202-3822-2009-32-3-25-29" aria-label="Foilseachán: Deuterium and oxygen trapping and retention in carbon fiber composite irradiated with deuterium-oxygen plasma" title="Deuterium and oxygen trapping and retention in carbon fiber composite irradiated with deuterium-oxygen plasma">VANT 2009</a>
+
+
+                        </div>
+
+                    </div>
+                </article>
+
+
+
+
+                <article class="grid-item" id="seawater-desalination-device" data-years="2006 2012">
+                    <a class="project-card-cover" href="/ga/projects/seawater-desalination-device/" aria-label="Oscail an tionscadal: Seawater Desalination Device"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/seawater-desalination-device.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/seawater-desalination-device.jpg" alt="The sun heats a collector, its steam boils seawater in the first of twelve vessels, and the steam of each vessel boils the next one at lower pressure, giving 850 to 910 liters of fresh water a day." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/seawater-desalination-device-dark.webp?v=1797558126" alt="The sun heats a collector, its steam boils seawater in the first of twelve vessels, and the steam of each vessel boils the next one at lower pressure, giving 850 to 910 liters of fresh water a day." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Applied R&amp;D · 2006–2012</span>
+                        <h3>Seawater Desalination Device</h3>
+                        <p>A solar device that makes fresh water from seawater and uses the same heat twelve times.</p>
+
+                    </div>
+                </article>
+
+
+
+
+                <article class="grid-item" id="oxygen-removal-graphite-wall" data-years="2009 2011">
+                    <a class="project-card-cover" href="/ga/projects/oxygen-removal-graphite-wall/" aria-label="Oscail an tionscadal: Oxygen Removal from Graphite Wall"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/oxygen-removal-graphite-wall.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/oxygen-removal-graphite-wall.jpg" alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/oxygen-removal-graphite-wall-dark.webp?v=1797558126" alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Plasma cleaning · 2009–2011</span>
+                        <h3>Oxygen Removal from Graphite Wall</h3>
+                        <p>How energetic can cleaning ions be before they start burying the oxygen they are meant to remove? A part of my doctoral work.</p>
+
+                        <div class="project-card-papers" aria-label="Torthaí an tionscadail">
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-jnucmat-2010-10-054" aria-label="Foilseachán: Glow discharge cleaning of carbon fiber composite and stainless steel" title="Glow discharge cleaning of carbon fiber composite and stainless steel">JNM 2011</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-21517-0202-3822-2010-33-3-29-34" aria-label="Foilseachán: Glow discharge cleaning of oxygen contaminated CFC and stainless steel" title="Glow discharge cleaning of oxygen contaminated CFC and stainless steel">VANT 2010</a>
+
+
+                        </div>
+
+                    </div>
+                </article>
+
+
+
+
+                <article class="grid-item" id="hydrogen-retention-tore-supra" data-years="2007 2009">
+                    <a class="project-card-cover" href="/ga/projects/hydrogen-retention-tore-supra/" aria-label="Oscail an tionscadal: Hydrogen Retention in Tore Supra Tiles"></a>
+                    <figure class="project-card-media">
+
+
+                        <picture class="theme-light">
+                            <source srcset="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797558126" type="image/webp">
+                            <img src="/img/projects/hydrogen-retention-tore-supra.jpg" alt="A tile from the inner wall of the Tore Supra tokamak in section, with a depth scale: 95 % of the trapped fuel is packed in the skin, and 5 % is spread through the tile down to 9 mm." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+                        </picture>
+
+                        <img class="theme-dark" src="generated/project-cards/hydrogen-retention-tore-supra-dark.webp?v=1797558126" alt="A tile from the inner wall of the Tore Supra tokamak in section, with a depth scale: 95 % of the trapped fuel is packed in the skin, and 5 % is spread through the tile down to 9 mm." loading="lazy" fetchpriority="auto" decoding="async" width="960" height="600">
+
+
+                    </figure>
+                    <div class="project-card-body">
+                        <span class="project-card-meta">Materials analysis · 2007–2009</span>
+                        <h3>Hydrogen Retention in Tore Supra Tiles</h3>
+                        <p>How much hydrogen stayed in two wall tiles of the Tore Supra tokamak, and how deep it went.</p>
+
+                        <div class="project-card-papers" aria-label="Torthaí an tionscadail">
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1016-j-jnucmat-2009-01-118" aria-label="Foilseachán: Deuterium trapping in carbon fiber composites exposed to D plasma" title="Deuterium trapping in carbon fiber composites exposed to D plasma">JNM 2009</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-1088-1742-6596-516-1-012026" aria-label="Foilseachán: Hydrogen retention in volumetric CFC structure" title="Hydrogen retention in volumetric CFC structure">JPConf 2014</a>
+
+                            <a class="project-paper-link" href="/ga/publications.html#paper-10-21517-0202-3822-2009-32-3-30-34" aria-label="Foilseachán: Study of hydrogen isotope capture and retention in the first wall tiles of Tore Supra tokamak" title="Study of hydrogen isotope capture and retention in the first wall tiles of Tore Supra tokamak">VANT 2009</a>
+
+
+                        </div>
+
+                    </div>
+                </article>
+
+                </div>
+            </section>
+
+        </section>
+            </div>
+            <nav class="year-bar" aria-label="Téigh go bliain" data-year-bar></nav>
+        </div>
+
+</main>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/ga/index.html">Arseniy Kuzmin</a>, fisiceoir turgnamhach</p>
+    <p class="site-footer-links">
+        <button class="site-footer-icon" type="button" data-copy-text="arseniy.a.kuzmin" data-copy-domain="gmail.com" data-copy-note="site-footer-note" aria-label="Cóipeáil an seoladh ríomhphoist" title="Cóipeáil an seoladh ríomhphoist"><img src="img/email.svg" alt="" width="30" height="30" loading="lazy"></button>
+        <a class="site-footer-icon" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="img/github.svg" alt="" width="30" height="30" loading="lazy"></a>
+        <a class="site-footer-icon" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img class="site-footer-scholar" src="img/google-scholar.svg" alt="" width="32" height="32" loading="lazy"></a>
+    </p>
+    <p class="site-footer-note" id="site-footer-note" aria-live="polite"></p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
+
+            function markCopied() {
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (note) note.textContent = text;
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(note || button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+    <script>
+// The rail of the list pages: its sheet on narrow screens, the count and Clear.
+// Each page tells it what is shown with PageRail.status(shown, total, active).
+var PageRail = (function () {
+    var root = document.documentElement;
+    var rail = document.getElementById('page-rail');
+    var pill = document.getElementById('railPill');
+    var scrim = document.getElementById('railScrim');
+    var pillText = pill.querySelector('[data-pill-text]');
+    var count = rail.querySelector('[data-rail-count]');
+    var clear = rail.querySelector('[data-rail-clear]');
+    var empty = document.querySelector('[data-rail-empty]');
+    // The page writes its counts out in its own language: "{shown} of 16 projects", "16 projects".
+    var ofText = rail.getAttribute('data-of');
+    var ofShort = rail.getAttribute('data-of-short');
+    var allText = rail.getAttribute('data-all');
+    var rest = rail.getAttribute('data-rest');
+    var restText = pillText.textContent;
+    var label = restText;
+    var open = false;
+
+    function paint() {
+        pillText.textContent = open ? (window.UI_TEXT && window.UI_TEXT.done) || 'Done' : label;
+        pill.setAttribute('aria-expanded', open ? 'true' : 'false');
+        root.classList.toggle('rail-open', open);
+    }
+
+    function setOpen(next) {
+        open = next;
+        paint();
+    }
+
+    pill.addEventListener('click', function () {
+        setOpen(!open);
+    });
+    scrim.addEventListener('click', function () {
+        setOpen(false);
+    });
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && open) {
+            setOpen(false);
+            pill.focus();
+        }
+    });
+    // The main menu and the sheet are never open together.
+    document.querySelector('.nav-toggle').addEventListener('click', function () {
+        setOpen(false);
+    });
+    rail.addEventListener('click', function (event) {
+        if (event.target.closest('a')) setOpen(false);
+    });
+    rail.querySelectorAll('input[type="search"]').forEach(function (input) {
+        input.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter') {
+                input.blur();
+                setOpen(false);
+            }
+        });
+    });
+    paint();
+
+    return {
+        // What is on the page now; `active` is true while a filter narrows it.
+        status: function (shown, total, active) {
+            count.textContent = active ? ofText.replace('{shown}', shown) : rest || allText;
+            count.classList.toggle('is-rest', !active && Boolean(rest));
+            clear.classList.toggle('is-idle', !active);
+            if (empty) empty.hidden = shown > 0;
+            label = active ? ofShort.replace('{shown}', shown) : restText;
+            paint();
+        },
+        close: function () {
+            setOpen(false);
+        },
+        markSet: function (set) {
+            rail.querySelectorAll('[data-set]').forEach(function (link) {
+                if (link.getAttribute('data-set') === set) link.setAttribute('aria-current', 'true');
+                else link.removeAttribute('aria-current');
+            });
+        },
+        onClear: function (reset) {
+            clear.addEventListener('click', reset);
+        },
+        // A changed list starts at its top, not at the old scroll depth.
+        toTop: function () {
+            if (window.scrollY > 0) window.scrollTo(0, 0);
+        }
+    };
+})();
+// The year bar: a map of the cards on the page, beside them on wide screens and
+// in the sheet below 1120px. It never moves or folds; scrolling only lights the
+// years on screen. A card says its years in data-years: "2018" or "2019 2026".
+// Call YearBar.draw() whenever other cards are shown.
+var YearBar = (function () {
+    var bars = document.querySelectorAll('[data-year-bar]');
+    var header = document.querySelector('.site-header');
+    var cards = [];
+    var waiting = false;
+    var markTimer;
+
+    function unmark() {
+        clearTimeout(markTimer);
+        cards.forEach(function (card) {
+            card.element.classList.remove('is-year-target');
+        });
+    }
+
+    // The first card of a section brings the section's heading with it.
+    function landing(element) {
+        var section = element.closest('[data-year-section]');
+        if (!section) return element;
+        var first = cards.filter(function (card) { return section.contains(card.element); })[0].element;
+        return first.offsetTop === element.offsetTop ? section : element;
+    }
+
+    function goTo(year) {
+        var ofYear = cards.filter(function (card) { return card.from <= year && year <= card.to; });
+        var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        unmark();
+        ofYear.forEach(function (card) {
+            card.element.classList.add('is-year-target');
+        });
+        markTimer = setTimeout(unmark, 3500);
+        landing(ofYear[0].element).scrollIntoView({ block: 'start', behavior: still ? 'auto' : 'smooth' });
+    }
+
+    function light() {
+        var top = header.getBoundingClientRect().bottom;
+        waiting = false;
+        var seen = cards.filter(function (card) {
+            var box = card.element.getBoundingClientRect();
+            return box.bottom - 60 > top && box.top + 60 < window.innerHeight;
+        });
+        bars.forEach(function (bar) {
+            bar.querySelectorAll('button').forEach(function (button) {
+                var year = Number(button.textContent);
+                button.toggleAttribute('data-on-screen', seen.some(function (card) {
+                    return card.from <= year && year <= card.to;
+                }));
+            });
+        });
+    }
+
+    function lightSoon() {
+        if (waiting) return;
+        waiting = true;
+        requestAnimationFrame(light);
+    }
+
+    bars.forEach(function (bar) {
+        bar.addEventListener('click', function (event) {
+            var button = event.target.closest('button');
+            if (!button) return;
+            PageRail.close();
+            goTo(Number(button.textContent));
+        });
+    });
+    window.addEventListener('scroll', lightSoon, { passive: true });
+    window.addEventListener('resize', lightSoon);
+
+    return {
+        draw: function () {
+            var years = [];
+            unmark();
+            cards = [];
+            document.querySelectorAll('.rail-main [data-years]').forEach(function (element) {
+                if (!element.getClientRects().length) return;
+                var span = element.getAttribute('data-years').split(' ').map(Number);
+                var card = { element: element, from: span[0], to: span[span.length - 1] };
+                cards.push(card);
+                for (var year = card.from; year <= card.to; year++) {
+                    if (years.indexOf(year) === -1) years.push(year);
+                }
+            });
+            years.sort(function (a, b) { return b - a; });
+            bars.forEach(function (bar) {
+                bar.textContent = '';
+                bar.style.setProperty('--years', years.length);
+                bar.closest('nav').classList.toggle('is-idle', years.length < 2);
+                years.forEach(function (year) {
+                    var button = document.createElement('button');
+                    button.type = 'button';
+                    button.textContent = year;
+                    bar.appendChild(button);
+                });
+            });
+            light();
+        }
+    };
+})();
+// Find on the Projects page, and the mark on the place being read.
+(function () {
+    var input = document.getElementById('projectFilter');
+    var groups = Array.prototype.map.call(document.querySelectorAll('.project-group'), function (section) {
+        var title = section.querySelector('.project-group-title');
+        return {
+            section: section,
+            title: title,
+            place: title.textContent.toLowerCase(),
+            link: document.querySelector('.rail-places a[href$="#' + title.id + '"]'),
+            cards: Array.prototype.slice.call(section.querySelectorAll('.grid-item'))
+        };
+    });
+    var total = document.querySelectorAll('.grid-item').length;
+
+    function words(card) {
+        var body = card.querySelector('.project-card-body').textContent;
+        return (body + ' ' + card.querySelector('img').alt).toLowerCase();
+    }
+
+    function filter() {
+        var text = input.value.trim().toLowerCase();
+        var shown = 0;
+        groups.forEach(function (group) {
+            var all = group.place.indexOf(text) !== -1;
+            var here = 0;
+            group.cards.forEach(function (card) {
+                card.hidden = !(all || words(card).indexOf(text) !== -1);
+                if (!card.hidden) here += 1;
+            });
+            group.section.hidden = here === 0;
+            group.link.parentNode.hidden = here === 0;
+            shown += here;
+        });
+        PageRail.status(shown, total, text !== '');
+        YearBar.draw();
+        markPlace();
+    }
+
+    function markPlace() {
+        var open = groups.filter(function (group) { return !group.section.hidden; });
+        var line = parseFloat(getComputedStyle(groups[0].title).scrollMarginTop) + 12;
+        var current = open[0];
+        open.forEach(function (group) {
+            if (group.title.getBoundingClientRect().top <= line) current = group;
+        });
+        // At the very end the last place is being read, however short it is.
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+            current = open[open.length - 1];
+        }
+        groups.forEach(function (group) {
+            if (group === current) group.link.setAttribute('aria-current', 'true');
+            else group.link.removeAttribute('aria-current');
+        });
+    }
+
+    input.addEventListener('input', function () {
+        filter();
+        PageRail.toTop();
+    });
+    PageRail.onClear(function () {
+        input.value = '';
+        filter();
+        PageRail.toTop();
+    });
+    window.addEventListener('scroll', markPlace, { passive: true });
+    window.addEventListener('resize', markPlace);
+    window.addEventListener('hashchange', markPlace);
+    filter();
+})();
+    </script>
+
+</body>
+
+</html>
