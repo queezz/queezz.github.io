@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="ga">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "D\u00fan", "copied": "C\u00f3ipe\u00e1ilte: {text}", "done": "D\u00e9anta", "lightbox_label": "Picti\u00far m\u00e9adaithe", "lightbox_next": "An ch\u00e9ad phicti\u00far eile", "lightbox_prev": "An picti\u00far roimhe seo", "pause": "Cuir ar sos", "play": "Seinn", "pubs_corresponding": "Comhfhreagrach", "pubs_corrigendum": "ceart\u00fach\u00e1n", "pubs_enlarged_figure": "F\u00edor mh\u00e9adaithe", "pubs_open_doi": "oscail an DOI", "pubs_patent": "paitinn", "pubs_read_online": "l\u00e9igh ar l\u00edne", "theme_dark": "T\u00e9ama dorcha", "theme_light": "T\u00e9ama geal"};</script>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>Diagnóisic léasair ar dhromchlaí agus ar phlasma | Arseniy Kuzmin</title>
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="https://arseniykuzmin.github.io/ga/projects/laser-diagnostics/">
+    <link rel="alternate" href="https://queezz.github.io/ga/projects/laser-diagnostics/">
+
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/projects/laser-diagnostics/">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/projects/laser-diagnostics/">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/projects/laser-diagnostics/">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/projects/laser-diagnostics/">
+
+    
+    <meta name="description" content="Léasair a léann dromchlaí tar éis plasma sula n-athraíonn an t-aer iad, a fhásann scannáin, agus a fhiosraíonn adaimh agus móilíní an phlasma féin.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Arseniy Kuzmin">
+    <meta property="og:locale" content="ga_IE">
+
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:title" content="Diagnóisic léasair ar dhromchlaí agus ar phlasma">
+    <meta property="og:description" content="Léasair a léann dromchlaí tar éis plasma sula n-athraíonn an t-aer iad, a fhásann scannáin, agus a fhiosraíonn adaimh agus móilíní an phlasma féin.">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-laser-diagnostics.jpg?v=1797764012">
+    <meta property="og:image:width" content="1008">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Grianghraf d&#39;optaic léasair ghlais na saotharlainne, agus líníocht de bhíoma 532 nm ag bualadh scannáin san fholús, agus solas Raman, solas drithle agus gás hidrigine ag teacht ar ais.">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797764012">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles/project.css?v=1797764012" />
+
+</head>
+
+<body>
+<a class="skip-link" href="ga/projects/laser-diagnostics/#content">Léim go dtí an t-ábhar</a>
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/ga/index.html">Arseniy Kuzmin</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top hidden>
+            Tionscadail
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Roghchlár">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="Príomhnascleanúint">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/ga/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Tionscadail</a></li>
+                <li><a href="/ga/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Foilseacháin</a></li>
+                <li><a href="/ga/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Comhdhálacha</a></li>
+                <li><a href="/ga/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="Teanga"><span class="lang-globe lang-icon" aria-hidden="true">☘️</span><span class="visually-hidden">Teanga: </span><span class="lang-current-short" aria-hidden="true">GA</span><span class="lang-current-name">Gaeilge</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/projects/laser-diagnostics/" hreflang="en" lang="en">English</a></li>
+
+                            <li><a href="/ru/projects/laser-diagnostics/" hreflang="ru" lang="ru">Русский</a></li>
+
+                            <li><a href="/ja/projects/laser-diagnostics/" hreflang="ja" lang="ja">日本語</a></li>
+
+                            <li><a href="/ga/projects/laser-diagnostics/" hreflang="ga" lang="ga" aria-current="page">Gaeilge</a></li>
+
+                        </ul>
+                    </details>
+                </li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Athraigh an téama"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
+    if (toggleButton) {
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+    setupLanguageMenu();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797764012"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Ar ais go barr" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">Ar ais go barr</span>
+    </button>
+
+
+<div class="main-content" id="content" tabindex="-1">
+    
+    <section class="project-detail-page">
+        <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Sonraí</button>
+        <div class="project-shell">
+            <aside class="project-rail project-rail--left">
+                <a class="rail-back" href="/ga/projects.html#laser-diagnostics">← Gach tionscadal</a>
+                <nav aria-label="Tionscadail">
+                    <ul class="rail-project-list">
+
+                        <li><a href="/ga/projects/fleet/">Fleet: gníomhairí IS ar fud mo thaighde</a></li>
+
+                        <li><a href="/ga/projects/boron-powder-plasma-sputtering/">Spriúchadh plasma ar phúdar bóróin</a></li>
+
+                        <li><a href="/ga/projects/fulcher-alpha-analizer/">Anailíseoir astúcháin Fulcher-α</a></li>
+
+                        <li><a href="/ga/projects/laser-diagnostics/" class="is-active" aria-current="page">Diagnóisic léasair ar dhromchlaí agus ar phlasma</a></li>
+
+                        <li><a href="/ga/projects/pihti-setup/">Gléas turgnamhach PIHTI</a></li>
+
+                        <li><a href="/ga/projects/plasma-device-control-unit/">Aonad rialaithe do ghléas plasma</a></li>
+
+                        <li><a href="/ga/projects/hydrogen-molecule-spectroscopy/">Speictreascópacht mhóilíní hidrigine</a></li>
+
+                        <li><a href="/ga/projects/cell-adhesion-study/">Staidéar ar ghreamú ceall</a></li>
+
+                        <li><a href="/ga/projects/echelle-spectrometer-gui/">Próiseáil íomhánna speictriméadair echelle</a></li>
+
+                        <li><a href="/ga/projects/carbon-impurity-flow-lhd/">Sreabhadh eisíontais charbóin in LHD</a></li>
+
+                        <li><a href="/ga/projects/quest-permeation-experiments/">Turgnaimh tréscaoilte ar an tokamak QUEST</a></li>
+
+                        <li><a href="/ga/projects/x-ray-filter-inspection/">Scagaire X-ghathach d&#39;iniúchadh neamhscriosach</a></li>
+
+                        <li><a href="/ga/projects/deposition-device/">Gléas sil-leagain W–C</a></li>
+
+                        <li><a href="/ga/projects/wc-film-growth-model/">Samhail fáis scannán tungstain–carbóin</a></li>
+
+                        <li><a href="/ga/projects/oxygen-effect-hydrogen-retention/">Tionchar na hocsaigine ar choinneáil hidrigine i ngraifítí</a></li>
+
+                        <li><a href="/ga/projects/seawater-desalination-device/">Gléas díshalannaithe sáile</a></li>
+
+                        <li><a href="/ga/projects/oxygen-removal-graphite-wall/">Ocsaigin a bhaint de bhalla graifíte</a></li>
+
+                        <li><a href="/ga/projects/hydrogen-retention-tore-supra/">Coinneáil hidrigine i dtíleanna Tore Supra</a></li>
+
+                    </ul>
+                </nav>
+            </aside>
+
+            <main class="project-main">
+                <div class="project-mobile-actions">
+                    <a href="/ga/projects.html#laser-diagnostics" class="back-link back-link--mobile">← Tionscadail</a>
+                </div>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Diagnóisic léasair</p><h1 class="project-title">Diagnóisic léasair ar dhromchlaí agus ar phlasma</h1><p class="project-subtitle">Léasair a léann dromchlaí a bhí nochta do phlasma sula bhféadann an t-aer iad a athrú, a fhásann scannáin, agus a scrúdaíonn adaimh agus móilíní an phlasma féin.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Grianghraf d'optaic léasair ghlais na saotharlainne, agus líníocht de bhíoma 532 nm ag bualadh scannáin san fholús, agus solas Raman, solas drithle agus gás hidrigine ag teacht ar ais." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/laser-diagnostics.webp?v=1797764012" width="960"/><img alt="Grianghraf d'optaic léasair ghlais na saotharlainne, agus líníocht de bhíoma 532 nm ag bualadh scannáin san fholús, agus solas Raman, solas drithle agus gás hidrigine ag teacht ar ais." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/laser-diagnostics-dark.webp?v=1797764012" width="960"/><figcaption>Solas léasair ghlais ar shampla san fholús. An solas a scaipeann sé, solas na drithle a dhéanann sé, agus an gás a scaoileann sé: insíonn gach ceann acu cad a d'fhág an plasma ar an dromchla.
+</figcaption></figure><article class="project-body"><p>Tosaíonn dromchla atá díreach tar éis a bheith os comhair plasma ag athrú an
+nóiméad a shroicheann an t-aer é. Ó 2022 i leith, léann mo mhic léinn agus mé
+féin dromchlaí den sórt sin le léasair fad is atá siad fós san fholús: solas
+drithle léasair (LIBS), an solas a scaipeann léasar (Raman), agus an gás a
+scaoileann bíog léasair saor (dí-asú spreagtha le léasar). Fásann na léasair
+chéanna scannáin a n-oibreoidh an plasma orthu, agus ó 2021 i leith
+scrúdaíonn siad, le léasar ruaime, adaimh agus móilíní an phlasma féin.</p></article></section><section class="project-more"><h2 id="na-léasair">Na léasair</h2>
+<ul>
+<li><strong>Léasar glas bíogach.</strong> Léasar Nd:YAG le minicíocht dhúbailte, 532 nm,
+  bíoga de chúpla nanashoicind, deich gcinn sa soicind. Fócasaithe ar
+  dhromchla, déanann sé drithle bheag a n-ainmníonn a solas na heilimintí atá
+  ann (LIBS). Dírithe ar sprioc, baineann sé ábhar di agus cuireann sé ar
+  shubstráit é (sil-leagan léasair bhíogaigh). Níos laige, cuireann sé teas i
+  spota agus scaoileann sé an gás atá coinnithe ann, gás a léann
+  mais-speictriméadar.</li>
+<li><strong>Léasar ruaime.</strong> Caidéalaíonn na bíoga glasa é, agus tugann sé solas
+  dearg intiúnáilte: athraítear go solas ultraivialaite é do TALIF, nó
+  cuirtear i bpéire leis an léas glas é do CARS.</li>
+<li><strong>Léasar glas leanúnach.</strong> Léasar 532 nm do speictrim Raman, a léitear le
+  speictreagraf echelle a tógadh sa tsaotharlann. Insíonn Raman conas atá
+  adaimh scannáin nasctha le chéile, ní hamháin cé na hadaimh atá ann.</li>
+</ul>
+<h2 id="mar-a-dfhás-sé">Mar a d'fhás sé</h2>
+<p><strong>2021–2024: léasair sa ghás.</strong> Thosaigh an obair léasair taobh istigh den
+phlasma. In 2021 thóg tionscadal máistreachta socrú d'fhluaraiseacht dhá
+fhótón spreagtha le léasar (TALIF) ar an luathleagan de PIHTI, chun na
+hadaimh hidrigine a fheicfeadh tóireadóir a chomhaireamh: bhí solas dearg an
+léasair ruaime, arna dhúbailt agus arna mheascadh síos go 205 nm, ceaptha
+chun na hadaimh a ardú ionas go lonróidís ar líne Balmer-α. Tháinig na bíoga
+ultraivialaite amach rólag chun na hadaimh a thaispeáint, agus thug an dá
+léasar aghaidh ar mhóilíní. Ó 2022, thóg tionscadal baitsiléara agus ansin
+tionscadal máistreachta socrú do scaipeadh comhleanúnach Raman frith-Stokes
+(CARS): tugann an caidéal glas agus léas dearg ón léasar ruaime, tiúnta do
+chreathadh H₂, ar na móilíní léas gorm dá gcuid féin a astú. Tar éis é a
+sheiceáil le hidrigin ag teocht an tseomra, léigh sé pobail na leibhéal
+rothlach is ísle de H₂ sa bhunstaid trasna díluchtaithe bhreoigh, le
+taifeach 50 µm trasna an léis.</p>
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: TALIF: léasar ruaime, athraithe go 205 nm, chun adaimh hidrigine a spreagadh" class="thumb" type="button"><img alt="" data-full="/projects/laser-diagnostics/talif-layout.png" decoding="async" height="1521" loading="lazy" src="generated/pages/projects/laser-diagnostics/talif-layout.png.webp?v=1797764012" width="1040"/></button><figcaption>TALIF: léasar ruaime, athraithe go 205 nm, chun adaimh hidrigine a spreagadh</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: CARS: an chill le díluchtú breoch, cros sé bhealach ar ardán" class="thumb" type="button"><img alt="" decoding="async" height="493" loading="lazy" src="/projects/laser-diagnostics/cars-glow-cell.jpg" width="417"/></button><figcaption>CARS: an chill le díluchtú breoch, cros sé bhealach ar ardán</figcaption></figure></div><figcaption class="picture-row-caption">Léasair sa ghás. Ar chlé, leagan amach TALIF: caidéalaíonn an léasar Nd:YAG léasar ruaime; athraítear a sholas dearg go 205 nm, agus seoltar é tríd an tseomra plasma. Ar dheis, an chill bheag le díluchtú breoch a tógadh do CARS. Tá an dá cheann as tráchtais mháistreachta na mac léinn.
+</figcaption></figure>
+<p><strong>2022–2024: ocsaigin ar leatháin.</strong> Ba í an ocsaigin an chéad cheist eile:
+má bhíonn beagán di i bplasma hidrigine, an bhfanann sí ar leathán miotail?
+Léigh LIBS líne na hocsaigine ar nicil díreach tar éis an phlasma, ar dtús i
+gcill oscailte agus ó mhí Eanáir 2024 trí gheata sa bhosca plasma nua, ionas
+nár tháinig an leathán i dteagmháil le haer riamh. Ina dhiaidh sin tháinig
+leatháin phallaidiam. Ní bhfuair Raman, a bhí fós san aer, ocsaíd nicile ach
+amháin san áit ar ocsaídigh an plasma an miotal.</p>
+<figure class="md-figure"><img alt="Plean den fhoinse phlasma agus den tseomra tréscaoilte: an léasar bíogach fócasaithe trí fhuinneog ar an leathán, agus solas na drithle á bhailiú ag snáithín do speictriméadar Czerny–Turner." decoding="async" height="878" loading="lazy" src="generated/pages/projects/laser-diagnostics/libs-membrane-layout.png.webp?v=1797764012" width="1346"/><figcaption>LIBS ar leathán: sroicheann an léasar bíogach, fócasaithe ag lionsa scanála, an leathán tríd an mbosca plasma, agus iompraíonn snáithín solas na drithle chuig an speictriméadar.</figcaption></figure>
+<p><strong>2025: scannán nach dtagann aer air riamh.</strong> I mí Iúil 2025, thug seomra
+beag tomhais na chéad speictrim Raman de scannán bóróin a bhí díreach leagtha
+síos agus nach raibh riamh san aer. I mí na Samhna bhog LIBS isteach sa chros
+tomhais nua. Faoi mhí na Nollag bhí an seicheamh iomlán ag rith in aon
+chaidéalú folúis amháin de thart ar naoi n-uaire an chloig: scannán a leagan
+síos, é a nochtadh do phlasma hidrigine–ocsaigine, a speictream Raman a
+thógáil, agus ansin a speictream LIBS.</p>
+<p><strong>2025–2026: scannáin a d'fhás an léasar.</strong> Bhain an léasar bíogach ábhar de
+sprioc de nítríd bhóróin heicseagánach, agus leag sé ar leatháin nicile é. Ba
+scannáin B-N-O a fuarthas, saibhir i mbórón agus le fearainn h-BN iontu; i
+bplasma hidrigine, laghdaigh siad an tréscaoileadh ón bplasma tríd an nicil
+faoi fhachtóir 56–75
+(<a href="https://arxiv.org/abs/2612.23638">arXiv:2612.23638</a>).</p>
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: Sil-leagan léasair bhíogaigh, agus ansin tréscaoileadh ó phlasma" class="thumb" type="button"><img alt="" data-full="/projects/laser-diagnostics/pld-permeation-apparatus.png" decoding="async" height="1042" loading="lazy" src="generated/pages/projects/laser-diagnostics/pld-permeation-apparatus.png.webp?v=1797764012" width="1346"/></button><figcaption>Sil-leagan léasair bhíogaigh, agus ansin tréscaoileadh ó phlasma</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Líne h-BN an scannáin, 8 cm⁻¹ faoi bhun líne na sprice" class="thumb" type="button"><img alt="" data-full="/projects/laser-diagnostics/bn-film-raman.png" decoding="async" height="1059" loading="lazy" src="generated/pages/projects/laser-diagnostics/bn-film-raman.png.webp?v=1797764012" width="946"/></button><figcaption>Líne h-BN an scannáin, 8 cm⁻¹ faoi bhun líne na sprice</figcaption></figure></div><figcaption class="picture-row-caption">Scannáin a d'fhás an léasar. Ar chlé, an seomra sil-leagain agus an gléas tréscaoilte; ar dheis, líne Raman scannáin B-N-O le hais líne na sprice h-BN. Tá an dá fhíor as an réamhchló foilsithe.
+</figcaption></figure>
+<p><strong>2026: gás a scaoileann an léasar saor.</strong> Tháinig dí-asú spreagtha le léasar
+in úsáid san fhómhar: téitear spota den sampla le bíog, agus léann
+mais-speictriméadar an hidrigin agus na gáis eile a fhágann é. I mí na Nollag
+thosaigh an t-ardán nua le boilg ag iompar samplaí chuig an gcros tomhais,
+áit a mbreathnaíonn Raman ar an sampla ón tosach agus a sroicheann léasar an
+dí-asúite é ón gcúl.</p>
+<figure class="md-figure"><img alt="Líníocht den chros tomhais ó thuas: an tóireadóir aistrithe sa lár, solas Raman á bhailiú ón tosach isteach sa speictreagraf echelle, an léasar bíogach Nd:YAG ag teacht isteach ón gcúl trí lionsa scanála, agus an mais-speictriméadar ar an bport uachtarach." decoding="async" height="1284" loading="lazy" src="generated/pages/projects/laser-diagnostics/raman-lids-cross-layout.png.webp?v=1797764012" width="2320"/><figcaption>An chros tomhais: Raman ón tosach, dí-asú spreagtha le léasar ón gcúl, agus an mais-speictriméadar ar barr. Tugann an tóireadóir aistrithe an sampla isteach ón tseomra fáis.</figcaption></figure>
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: An t-ardán le boilg feistithe ar an ngléas" class="thumb" type="button"><img alt="" data-full="/projects/pihti-setup/pihti-2026-bellows-stage-installed.jpg" decoding="async" height="1125" loading="lazy" src="generated/pages/projects/pihti-setup/pihti-2026-bellows-stage-installed.jpg.webp?v=1797764012" width="1500"/></button><figcaption>An t-ardán le boilg feistithe ar an ngléas</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: An socrú Raman i mbun oibre, a léasar glas ag soilsiú na hoptaice" class="thumb" type="button"><img alt="" data-full="/projects/pihti-setup/pihti-2026-raman-setup.jpg" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/pihti-setup/pihti-2026-raman-setup.jpg.webp?v=1797764012" width="1600"/></button><figcaption>An socrú Raman i mbun oibre, a léasar glas ag soilsiú na hoptaice</figcaption></figure></div><figcaption class="picture-row-caption">Nollaig 2026 — an t-ardán le boilg a thugann samplaí chuig na léasair, agus an socrú Raman i mbun oibre.
+</figcaption></figure>
+<p><strong>An chéad chéim eile.</strong> Sil-leagan léasair bhíogaigh taobh istigh den chros,
+ionas gur féidir scannán a fhás, a nochtadh don phlasma agus a thomhas gan an
+folús a fhágáil riamh.</p>
+<h2 id="cad-a-tháinig-as">Cad a tháinig as</h2>
+<ul>
+<li><strong>Réamhchló ar scannáin B-N-O ar nicil</strong>
+  (<a href="https://arxiv.org/abs/2612.23638">arXiv:2612.23638</a>, Nollaig 2026):
+  laghdaíonn an scannán a d'fhás an léasar an tréscaoileadh ón bplasma faoi
+  fhachtóir 56–75.</li>
+<li><strong>Lámhscríbhinn á hullmhú</strong> faoi Raman in situ ar scannáin bhóróin agus iad
+  á n-ionradú le plasma hidrigine–ocsaigine.</li>
+<li><strong>Léachtaí agus póstaeir ag comhdhálacha:</strong> dhá cheann ag JPS 2023 (CARS,
+  agus LIBS ar ocsaigin ar leatháin), MRM2023, ICMSET 2024, JSPF 2024,
+  JPS 2025, ICFRM-22 (2025) agus JPS 2026.</li>
+<li><strong>Tráchtais bhaitsiléara agus mháistreachta</strong> ó 2022 i leith, gach ceann acu
+  ina phíosa den mhodh: TALIF agus CARS sa ghás, LIBS ar ocsaigin ar leatháin,
+  Raman san fholús, sil-leagan léasair bhíogaigh, agus dí-asú spreagtha le
+  léasar.</li>
+<li><strong>An gléas:</strong> <a href="/ga/projects/pihti-setup/">PIHTI</a>, áit a ndéantar an chuid is mó
+  den obair seo.</li>
+</ul></section></div>
+
+                <nav class="project-next" aria-label="Tuilleadh tionscadal">
+                    <a class="project-next-card" href="/ga/projects/pihti-setup/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/pihti-setup.webp?v=1797764012" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/pihti-setup-dark.webp?v=1797764012" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>An chéad tionscadal eile</small>
+                            <strong>Gléas turgnamhach PIHTI</strong>
+                            <span>Tréscaoileadh hidrigine ó phlasma, scannáin thanaí, agus Raman agus LIBS in situ, in aon ghléas folúis amháin atá á thógáil ó 2019 i leith.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="/ga/projects.html#laser-diagnostics">Gach tionscadal (18)</a>
+                </nav>
+            </main>
+
+            <aside class="project-rail project-rail--right">
+                <div class="rail-card">
+                    <p class="rail-card-label">Catagóir</p>
+                    <p class="rail-card-value">Diagnóisic léasair</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Sonraí</p>
+
+                    <p class="rail-card-label">Tréimhse</p>
+                    <p class="rail-card-value">2021–anois</p>
+
+
+                    <p class="rail-card-label">Saotharlann</p>
+                    <p class="rail-card-value">Ollscoil Kyoto</p>
+
+
+                </div>
+
+
+
+
+                <nav class="rail-outline" aria-label="Ar an leathanach seo">
+                    <p class="rail-outline-title">Ar an leathanach seo</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ga/projects/laser-diagnostics/#na-léasair">Na léasair</a></li>
+
+                        <li class="lvl-2"><a href="/ga/projects/laser-diagnostics/#mar-a-dfhás-sé">Mar a d&#39;fhás sé</a></li>
+
+                        <li class="lvl-2"><a href="/ga/projects/laser-diagnostics/#cad-a-tháinig-as">Cad a tháinig as</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+
+        <div class="project-drawer" id="projectDetailsDrawer" aria-hidden="true">
+            <button class="project-drawer-backdrop" type="button" data-project-drawer-close aria-label="Dún sonraí an tionscadail"></button>
+            <aside class="project-drawer-sheet" role="dialog" aria-modal="true" aria-labelledby="projectDetailsTitle" tabindex="-1">
+                <div class="project-drawer-header">
+                    <h2 id="projectDetailsTitle">Sonraí an tionscadail</h2>
+                    <button class="project-drawer-close" type="button" data-project-drawer-close aria-label="Dún sonraí an tionscadail">&times;</button>
+                </div>
+                <div class="rail-card">
+                    <p class="rail-card-label">Catagóir</p>
+                    <p class="rail-card-value">Diagnóisic léasair</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Sonraí</p>
+
+                    <p class="rail-card-label">Tréimhse</p>
+                    <p class="rail-card-value">2021–anois</p>
+
+
+                    <p class="rail-card-label">Saotharlann</p>
+                    <p class="rail-card-value">Ollscoil Kyoto</p>
+
+
+                </div>
+
+
+
+
+                <nav class="rail-outline project-drawer-outline" aria-label="Ar an leathanach seo">
+                    <p class="rail-outline-title">Ar an leathanach seo</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ga/projects/laser-diagnostics/#na-léasair">Na léasair</a></li>
+
+                        <li class="lvl-2"><a href="/ga/projects/laser-diagnostics/#mar-a-dfhás-sé">Mar a d&#39;fhás sé</a></li>
+
+                        <li class="lvl-2"><a href="/ga/projects/laser-diagnostics/#cad-a-tháinig-as">Cad a tháinig as</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+    </section>
+
+</div>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/ga/index.html">Arseniy Kuzmin</a>, fisiceoir turgnamhach</p>
+    <p class="site-footer-links">
+        <button class="site-footer-icon" type="button" data-copy-text="arseniy.a.kuzmin" data-copy-domain="gmail.com" data-copy-note="site-footer-note" aria-label="Cóipeáil an seoladh ríomhphoist" title="Cóipeáil an seoladh ríomhphoist"><img src="img/email.svg" alt="" width="30" height="30" loading="lazy"></button>
+        <a class="site-footer-icon" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="img/github.svg" alt="" width="30" height="30" loading="lazy"></a>
+        <a class="site-footer-icon" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img class="site-footer-scholar" src="img/google-scholar.svg" alt="" width="32" height="32" loading="lazy"></a>
+    </p>
+    <p class="site-footer-note" id="site-footer-note" aria-live="polite"></p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
+
+            function markCopied() {
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (note) note.textContent = text;
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(note || button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797764012"></script>
+
+</body>
+
+</html>

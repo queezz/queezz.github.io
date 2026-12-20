@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "\u0417\u0430\u043a\u0440\u044b\u0442\u044c", "copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e: {text}", "done": "\u0413\u043e\u0442\u043e\u0432\u043e", "lightbox_label": "\u0423\u0432\u0435\u043b\u0438\u0447\u0435\u043d\u043d\u043e\u0435 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435", "lightbox_next": "\u0421\u043b\u0435\u0434\u0443\u044e\u0449\u0435\u0435 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435", "lightbox_prev": "\u041f\u0440\u0435\u0434\u044b\u0434\u0443\u0449\u0435\u0435 \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435", "pause": "\u041f\u0430\u0443\u0437\u0430", "play": "\u0412\u043e\u0441\u043f\u0440\u043e\u0438\u0437\u0432\u0435\u0441\u0442\u0438", "pubs_corresponding": "\u0410\u0432\u0442\u043e\u0440 \u0434\u043b\u044f \u043f\u0435\u0440\u0435\u043f\u0438\u0441\u043a\u0438", "pubs_corrigendum": "\u0438\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435", "pubs_enlarged_figure": "\u0423\u0432\u0435\u043b\u0438\u0447\u0435\u043d\u043d\u044b\u0439 \u0440\u0438\u0441\u0443\u043d\u043e\u043a", "pubs_open_doi": "\u043e\u0442\u043a\u0440\u044b\u0442\u044c DOI", "pubs_patent": "\u043f\u0430\u0442\u0435\u043d\u0442", "pubs_read_online": "\u0447\u0438\u0442\u0430\u0442\u044c \u043e\u043d\u043b\u0430\u0439\u043d", "theme_dark": "\u0422\u0451\u043c\u043d\u0430\u044f \u0442\u0435\u043c\u0430", "theme_light": "\u0421\u0432\u0435\u0442\u043b\u0430\u044f \u0442\u0435\u043c\u0430"};</script>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>Лазерная диагностика поверхностей и плазмы | Арсений Кузьмин</title>
+    
+    <link rel="canonical" href="https://arseniykuzmin.github.io/ru/projects/laser-diagnostics/">
+    <link rel="alternate" href="https://queezz.github.io/ru/projects/laser-diagnostics/">
+
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/projects/laser-diagnostics/">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/projects/laser-diagnostics/">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/projects/laser-diagnostics/">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/projects/laser-diagnostics/">
+
+    
+    <meta name="description" content="Лазеры, которые читают поверхности после плазмы, пока до них не добрался воздух, выращивают плёнки и зондируют атомы и молекулы самой плазмы.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Арсений Кузьмин">
+    <meta property="og:locale" content="ru_RU">
+
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:title" content="Лазерная диагностика поверхностей и плазмы">
+    <meta property="og:description" content="Лазеры, которые читают поверхности после плазмы, пока до них не добрался воздух, выращивают плёнки и зондируют атомы и молекулы самой плазмы.">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-laser-diagnostics.jpg?v=1797764012">
+    <meta property="og:image:width" content="1008">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Фотография зелёной лазерной оптики лаборатории и рисунок: луч 532 нм падает на плёнку в вакууме, а обратно идут рамановский свет, свет искры и водород.">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797764012">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles/project.css?v=1797764012" />
+
+</head>
+
+<body>
+<a class="skip-link" href="ru/projects/laser-diagnostics/#content">Перейти к содержанию</a>
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/ru/index.html">Арсений Кузьмин</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top hidden>
+            Проекты
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Меню">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="Основная навигация">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/ru/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Проекты</a></li>
+                <li><a href="/ru/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Публикации</a></li>
+                <li><a href="/ru/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Конференции</a></li>
+                <li><a href="/ru/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>Резюме</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="Язык"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9s1.2-6.5 3.6-9z"/></svg><span class="visually-hidden">Язык: </span><span class="lang-current-short" aria-hidden="true">RU</span><span class="lang-current-name">Русский</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/projects/laser-diagnostics/" hreflang="en" lang="en">English</a></li>
+
+                            <li><a href="/ru/projects/laser-diagnostics/" hreflang="ru" lang="ru" aria-current="page">Русский</a></li>
+
+                            <li><a href="/ja/projects/laser-diagnostics/" hreflang="ja" lang="ja">日本語</a></li>
+
+                            <li><a href="/ga/projects/laser-diagnostics/" hreflang="ga" lang="ga">Gaeilge</a></li>
+
+                        </ul>
+                    </details>
+                </li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Переключить тему"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
+    if (toggleButton) {
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+    setupLanguageMenu();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797764012"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Наверх" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">Наверх</span>
+    </button>
+
+
+<div class="main-content" id="content" tabindex="-1">
+    
+    <section class="project-detail-page">
+        <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Подробнее</button>
+        <div class="project-shell">
+            <aside class="project-rail project-rail--left">
+                <a class="rail-back" href="/ru/projects.html#laser-diagnostics">← Все проекты</a>
+                <nav aria-label="Проекты">
+                    <ul class="rail-project-list">
+
+                        <li><a href="/ru/projects/fleet/">Fleet: ИИ-агенты в моих исследованиях</a></li>
+
+                        <li><a href="/ru/projects/boron-powder-plasma-sputtering/">Плазменное распыление порошка бора</a></li>
+
+                        <li><a href="/ru/projects/fulcher-alpha-analizer/">Анализатор излучения полосы Фулчера-α</a></li>
+
+                        <li><a href="/ru/projects/laser-diagnostics/" class="is-active" aria-current="page">Лазерная диагностика поверхностей и плазмы</a></li>
+
+                        <li><a href="/ru/projects/pihti-setup/">Экспериментальная установка PIHTI</a></li>
+
+                        <li><a href="/ru/projects/plasma-device-control-unit/">Блок управления плазменной установкой</a></li>
+
+                        <li><a href="/ru/projects/hydrogen-molecule-spectroscopy/">Спектроскопия молекул водорода</a></li>
+
+                        <li><a href="/ru/projects/cell-adhesion-study/">Измерение адгезии клеток</a></li>
+
+                        <li><a href="/ru/projects/echelle-spectrometer-gui/">Обработка изображений эшелле-спектрометра</a></li>
+
+                        <li><a href="/ru/projects/carbon-impurity-flow-lhd/">Потоки углеродной примеси в LHD</a></li>
+
+                        <li><a href="/ru/projects/quest-permeation-experiments/">Эксперименты по проникновению водорода на QUEST</a></li>
+
+                        <li><a href="/ru/projects/x-ray-filter-inspection/">Рентгеновский фильтр для неразрушающего контроля</a></li>
+
+                        <li><a href="/ru/projects/deposition-device/">Установка для осаждения плёнок W–C</a></li>
+
+                        <li><a href="/ru/projects/wc-film-growth-model/">Модель роста плёнок вольфрам–углерод</a></li>
+
+                        <li><a href="/ru/projects/oxygen-effect-hydrogen-retention/">Влияние кислорода на накопление водорода в графитах</a></li>
+
+                        <li><a href="/ru/projects/seawater-desalination-device/">Опреснитель морской воды</a></li>
+
+                        <li><a href="/ru/projects/oxygen-removal-graphite-wall/">Удаление кислорода с графитовой стенки</a></li>
+
+                        <li><a href="/ru/projects/hydrogen-retention-tore-supra/">Накопление водорода в плитках Tore Supra</a></li>
+
+                    </ul>
+                </nav>
+            </aside>
+
+            <main class="project-main">
+                <div class="project-mobile-actions">
+                    <a href="/ru/projects.html#laser-diagnostics" class="back-link back-link--mobile">← Проекты</a>
+                </div>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Лазерная диагностика</p><h1 class="project-title">Лазерная диагностика поверхностей и плазмы</h1><p class="project-subtitle">Лазеры, которые исследуют облучённые плазмой поверхности раньше, чем их изменит воздух, выращивают плёнки и зондируют атомы и молекулы самой плазмы.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Фотография зелёной лазерной оптики лаборатории и рисунок: луч 532 нм падает на плёнку в вакууме, а обратно идут рамановский свет, свет искры и водород." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/laser-diagnostics.webp?v=1797764012" width="960"/><img alt="Фотография зелёной лазерной оптики лаборатории и рисунок: луч 532 нм падает на плёнку в вакууме, а обратно идут рамановский свет, свет искры и водород." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/laser-diagnostics-dark.webp?v=1797764012" width="960"/><figcaption>Зелёный свет лазера на образце в вакууме. Рассеянный им свет, свечение искры, которую он зажигает, и газ, который он высвобождает, — каждый по-своему рассказывает, что плазма оставила на поверхности.
+</figcaption></figure><article class="project-body"><p>Поверхность, которая только что побывала под плазмой, начинает меняться в тот
+же миг, как до неё доходит воздух. С 2022 года мы со студентами исследуем
+такие поверхности лазерами, пока они ещё в вакууме: по свету лазерной искры
+(LIBS), по свету, который рассеивает лазер (спектроскопия комбинационного
+рассеяния), и по газу, который высвобождает лазерный импульс
+(лазерно-индуцированная десорбция). Те же лазеры выращивают плёнки, на которые
+потом действует плазма, а вместе с лазером на красителе они с 2021 года
+зондируют атомы и молекулы самой плазмы.</p></article></section><section class="project-more"><h2 id="лазеры">Лазеры</h2>
+<ul>
+<li><strong>Импульсный зелёный лазер.</strong> Nd:YAG-лазер с удвоением частоты, 532 нм,
+  импульсы длительностью в несколько наносекунд, десять в секунду.
+  Сфокусированный на поверхности, он зажигает маленькую искру, по свету
+  которой видно, какие там есть элементы (LIBS). Направленный на мишень, он
+  абляцией переносит её вещество на подложку (импульсное лазерное осаждение).
+  Если импульс ослабить, он лишь нагревает пятно и высвобождает удерживаемый
+  там газ, а масс-спектрометр его измеряет.</li>
+<li><strong>Лазер на красителе.</strong> Накачиваемый зелёными импульсами, он даёт
+  перестраиваемый красный свет: его преобразуют в ультрафиолет для TALIF или
+  сводят с зелёным пучком для CARS.</li>
+<li><strong>Непрерывный зелёный лазер.</strong> Лазер на 532 нм для спектров комбинационного
+  рассеяния, которые записывает эшелле-спектрограф, собранный в лаборатории.
+  Спектроскопия комбинационного рассеяния показывает, как связаны атомы в
+  плёнке, а не только какие атомы в ней есть.</li>
+</ul>
+<h2 id="как-работа-росла">Как работа росла</h2>
+<p><strong>2021–2024: лазеры в газе.</strong> Работа с лазерами началась в самой плазме.
+В 2021 году в рамках магистерской работы на ранней установке PIHTI собрали
+схему двухфотонной лазерно-индуцированной флуоресценции (TALIF), чтобы
+подсчитать атомы водорода, которые видел бы зонд: красный свет лазера на
+красителе, удвоенный по частоте и смешанный до 205 нм, должен был возбуждать
+атомы так, чтобы они светились в линии Бальмер-α. Ультрафиолетовые импульсы
+оказались слишком слабыми, чтобы увидеть атомы, и пара лазеров перешла к
+молекулам. С 2022 года в бакалаврской, а затем в магистерской работе собрали
+схему когерентного антистоксова комбинационного рассеяния (CARS): зелёная
+накачка и красный пучок лазера на красителе, настроенные на колебание H₂,
+заставляют молекулы испускать собственный синий пучок. Проверенная на
+водороде комнатной температуры, методика измерила заселённости нижних
+вращательных уровней H₂ в основном состоянии по сечению тлеющего разряда с
+разрешением 50 мкм поперёк пучка.</p>
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Увеличить: TALIF: свет лазера на красителе, преобразованный в 205 нм, для возбуждения атомов водорода" class="thumb" type="button"><img alt="" data-full="/projects/laser-diagnostics/talif-layout.png" decoding="async" height="1521" loading="lazy" src="generated/pages/projects/laser-diagnostics/talif-layout.png.webp?v=1797764012" width="1040"/></button><figcaption>TALIF: свет лазера на красителе, преобразованный в 205 нм, для возбуждения атомов водорода</figcaption></figure><figure class="shot"><button aria-label="Увеличить: CARS: ячейка тлеющего разряда — шестипортовый крест на столике" class="thumb" type="button"><img alt="" decoding="async" height="493" loading="lazy" src="/projects/laser-diagnostics/cars-glow-cell.jpg" width="417"/></button><figcaption>CARS: ячейка тлеющего разряда — шестипортовый крест на столике</figcaption></figure></div><figcaption class="picture-row-caption">Лазеры в газе. Слева — схема TALIF: Nd:YAG-лазер накачивает лазер на красителе, красный свет которого преобразуют в излучение 205 нм и направляют через плазменную камеру. Справа — небольшая ячейка тлеющего разряда, построенная для CARS. Обе картинки — из магистерских диссертаций студентов.
+</figcaption></figure>
+<p><strong>2022–2024: кислород на мембранах.</strong> Следующим вопросом был кислород:
+остаётся ли на металлической мембране его небольшая добавка в водородной
+плазме? LIBS измеряла линию кислорода на никеле сразу после плазмы — сначала
+в открытой ячейке, а с января 2024 года через проём в новом плазменном боксе,
+так что мембрана вовсе не встречалась с воздухом. Затем последовали
+палладиевые мембраны. Спектроскопия комбинационного рассеяния, пока ещё на
+воздухе, находила оксид никеля только там, где плазма окислила металл.</p>
+<figure class="md-figure"><img alt="Вид сверху на источник плазмы и камеру для измерения проникновения: импульсный лазер сфокусирован через окно на мембрану, а свет искры собирает оптоволокно для спектрометра Черни — Тёрнера." decoding="async" height="878" loading="lazy" src="generated/pages/projects/laser-diagnostics/libs-membrane-layout.png.webp?v=1797764012" width="1346"/><figcaption>LIBS на мембране: импульсный лазер, сфокусированный сканирующей линзой, попадает на мембрану через плазменный бокс, а оптоволокно передаёт свет искры на спектрометр.</figcaption></figure>
+<p><strong>2025: плёнка, которая не встречается с воздухом.</strong> В июле 2025 года
+небольшая измерительная камера дала первые спектры комбинационного рассеяния
+свежеосаждённой плёнки бора, которая ни разу не была на воздухе. В ноябре LIBS
+переехала в новый измерительный крест. К декабрю вся последовательность
+проходила за один цикл откачки, примерно за девять часов: осадить плёнку,
+облучить её водородно-кислородной плазмой, снять её спектр комбинационного
+рассеяния, а затем спектр LIBS.</p>
+<p><strong>2025–2026: плёнки, выращенные лазером.</strong> Импульсный лазер абляцией переносил
+вещество мишени из гексагонального нитрида бора на никелевые мембраны.
+Получились плёнки B-N-O, обогащённые бором, с доменами h-BN, и в водородной
+плазме они снизили плазменно-стимулированное проникновение через никель
+в 56–75 раз (<a href="https://arxiv.org/abs/2612.23638">arXiv:2612.23638</a>).</p>
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Увеличить: Импульсное лазерное осаждение, затем плазменно-стимулированное проникновение" class="thumb" type="button"><img alt="" data-full="/projects/laser-diagnostics/pld-permeation-apparatus.png" decoding="async" height="1042" loading="lazy" src="generated/pages/projects/laser-diagnostics/pld-permeation-apparatus.png.webp?v=1797764012" width="1346"/></button><figcaption>Импульсное лазерное осаждение, затем плазменно-стимулированное проникновение</figcaption></figure><figure class="shot"><button aria-label="Увеличить: Линия h-BN в плёнке — на 8 см⁻¹ ниже, чем у мишени" class="thumb" type="button"><img alt="" data-full="/projects/laser-diagnostics/bn-film-raman.png" decoding="async" height="1059" loading="lazy" src="generated/pages/projects/laser-diagnostics/bn-film-raman.png.webp?v=1797764012" width="946"/></button><figcaption>Линия h-BN в плёнке — на 8 см⁻¹ ниже, чем у мишени</figcaption></figure></div><figcaption class="picture-row-caption">Плёнки, выращенные лазером. Слева — камера осаждения и стенд для измерения проникновения; справа — рамановская линия плёнки B-N-O рядом с линией мишени h-BN. Оба рисунка — из опубликованного препринта.
+</figcaption></figure>
+<p><strong>2026: газ, освобождённый лазером.</strong> Осенью в работу вошла
+лазерно-индуцированная десорбция: импульс нагревает пятно на образце, и
+масс-спектрометр измеряет водород и другие газы, которые с него уходят.
+В декабре новый сильфонный узел начал доставлять образцы в измерительный
+крест, где рамановская установка смотрит на образец спереди, а лазер для
+десорбции попадает на него сзади.</p>
+<figure class="md-figure"><img alt="Чертёж измерительного креста сверху: в центре зонд переноса, свет комбинационного рассеяния собирается спереди в эшелле-спектрограф, импульсный Nd:YAG-лазер входит сзади через сканирующую линзу, а масс-спектрометр стоит на верхнем порту." decoding="async" height="1284" loading="lazy" src="generated/pages/projects/laser-diagnostics/raman-lids-cross-layout.png.webp?v=1797764012" width="2320"/><figcaption>Измерительный крест: спектроскопия комбинационного рассеяния спереди, лазерно-индуцированная десорбция сзади и масс-спектрометр сверху. Зонд переноса вводит образец из ростовой камеры.</figcaption></figure>
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Увеличить: Сильфонный узел на установке" class="thumb" type="button"><img alt="" data-full="/projects/pihti-setup/pihti-2026-bellows-stage-installed.jpg" decoding="async" height="1125" loading="lazy" src="generated/pages/projects/pihti-setup/pihti-2026-bellows-stage-installed.jpg.webp?v=1797764012" width="1500"/></button><figcaption>Сильфонный узел на установке</figcaption></figure><figure class="shot"><button aria-label="Увеличить: Рамановская установка в работе: зелёный лазер подсвечивает оптику" class="thumb" type="button"><img alt="" data-full="/projects/pihti-setup/pihti-2026-raman-setup.jpg" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/pihti-setup/pihti-2026-raman-setup.jpg.webp?v=1797764012" width="1600"/></button><figcaption>Рамановская установка в работе: зелёный лазер подсвечивает оптику</figcaption></figure></div><figcaption class="picture-row-caption">Декабрь 2026 года — сильфонный узел, который подводит образцы к лазерам, и рамановская установка в работе.
+</figcaption></figure>
+<p><strong>Что дальше.</strong> Импульсное лазерное осаждение прямо в кресте, чтобы плёнку
+можно было вырастить, облучить плазмой и измерить, ни разу не выводя её из
+вакуума.</p>
+<h2 id="что-из-этого-вышло">Что из этого вышло</h2>
+<ul>
+<li><strong>Препринт о плёнках B-N-O на никеле</strong>
+  (<a href="https://arxiv.org/abs/2612.23638">arXiv:2612.23638</a>, декабрь 2026 года):
+  плёнка, выращенная лазером, снижает плазменно-стимулированное проникновение
+  в 56–75 раз.</li>
+<li><strong>Рукопись в подготовке</strong> о спектроскопии комбинационного рассеяния in situ
+  плёнок бора в водородно-кислородной плазме.</li>
+<li><strong>Устные и стендовые доклады на конференциях:</strong> два на JPS 2023 (CARS и LIBS
+  кислорода на мембранах), MRM2023, ICMSET 2024, JSPF 2024, JPS 2025,
+  ICFRM-22 (2025) и JPS 2026.</li>
+<li><strong>Бакалаврские работы и магистерские диссертации</strong> с 2022 года, каждая —
+  часть метода: TALIF и CARS в газе, LIBS кислорода на мембранах,
+  спектроскопия комбинационного рассеяния в вакууме, импульсное лазерное
+  осаждение и лазерно-индуцированная десорбция.</li>
+<li><strong>Установка:</strong> <a href="/ru/projects/pihti-setup/">PIHTI</a>, где идёт большая часть
+  этой работы.</li>
+</ul></section></div>
+
+                <nav class="project-next" aria-label="Другие проекты">
+                    <a class="project-next-card" href="/ru/projects/pihti-setup/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/pihti-setup.webp?v=1797764012" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/pihti-setup-dark.webp?v=1797764012" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>Следующий проект</small>
+                            <strong>Экспериментальная установка PIHTI</strong>
+                            <span>Плазменно-стимулированное проникновение водорода, тонкие плёнки, спектроскопия комбинационного рассеяния и LIBS in situ в одной вакуумной установке; строится с 2019 года.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="/ru/projects.html#laser-diagnostics">Все проекты: 18</a>
+                </nav>
+            </main>
+
+            <aside class="project-rail project-rail--right">
+                <div class="rail-card">
+                    <p class="rail-card-label">Категория</p>
+                    <p class="rail-card-value">Лазерная диагностика</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Сведения</p>
+
+                    <p class="rail-card-label">Период</p>
+                    <p class="rail-card-value">2021–н. в.</p>
+
+
+                    <p class="rail-card-label">Лаборатория</p>
+                    <p class="rail-card-value">Киотский университет</p>
+
+
+                </div>
+
+
+
+
+                <nav class="rail-outline" aria-label="На этой странице">
+                    <p class="rail-outline-title">На этой странице</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ru/projects/laser-diagnostics/#лазеры">Лазеры</a></li>
+
+                        <li class="lvl-2"><a href="/ru/projects/laser-diagnostics/#как-работа-росла">Как работа росла</a></li>
+
+                        <li class="lvl-2"><a href="/ru/projects/laser-diagnostics/#что-из-этого-вышло">Что из этого вышло</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+
+        <div class="project-drawer" id="projectDetailsDrawer" aria-hidden="true">
+            <button class="project-drawer-backdrop" type="button" data-project-drawer-close aria-label="Закрыть сведения о проекте"></button>
+            <aside class="project-drawer-sheet" role="dialog" aria-modal="true" aria-labelledby="projectDetailsTitle" tabindex="-1">
+                <div class="project-drawer-header">
+                    <h2 id="projectDetailsTitle">О проекте</h2>
+                    <button class="project-drawer-close" type="button" data-project-drawer-close aria-label="Закрыть сведения о проекте">&times;</button>
+                </div>
+                <div class="rail-card">
+                    <p class="rail-card-label">Категория</p>
+                    <p class="rail-card-value">Лазерная диагностика</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Сведения</p>
+
+                    <p class="rail-card-label">Период</p>
+                    <p class="rail-card-value">2021–н. в.</p>
+
+
+                    <p class="rail-card-label">Лаборатория</p>
+                    <p class="rail-card-value">Киотский университет</p>
+
+
+                </div>
+
+
+
+
+                <nav class="rail-outline project-drawer-outline" aria-label="На этой странице">
+                    <p class="rail-outline-title">На этой странице</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ru/projects/laser-diagnostics/#лазеры">Лазеры</a></li>
+
+                        <li class="lvl-2"><a href="/ru/projects/laser-diagnostics/#как-работа-росла">Как работа росла</a></li>
+
+                        <li class="lvl-2"><a href="/ru/projects/laser-diagnostics/#что-из-этого-вышло">Что из этого вышло</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+    </section>
+
+</div>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/ru/index.html">Арсений Кузьмин</a>, физик-экспериментатор</p>
+    <p class="site-footer-links">
+        <button class="site-footer-icon" type="button" data-copy-text="arseniy.a.kuzmin" data-copy-domain="gmail.com" data-copy-note="site-footer-note" aria-label="Скопировать адрес электронной почты" title="Скопировать адрес электронной почты"><img src="img/email.svg" alt="" width="30" height="30" loading="lazy"></button>
+        <a class="site-footer-icon" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="img/github.svg" alt="" width="30" height="30" loading="lazy"></a>
+        <a class="site-footer-icon" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img class="site-footer-scholar" src="img/google-scholar.svg" alt="" width="32" height="32" loading="lazy"></a>
+    </p>
+    <p class="site-footer-note" id="site-footer-note" aria-live="polite"></p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
+
+            function markCopied() {
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (note) note.textContent = text;
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(note || button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797764012"></script>
+
+</body>
+
+</html>

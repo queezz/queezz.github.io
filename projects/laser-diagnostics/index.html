@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "Close", "copied": "Copied: {text}", "done": "Done", "lightbox_label": "Enlarged picture", "lightbox_next": "Next image", "lightbox_prev": "Previous image", "pause": "Pause", "play": "Play", "pubs_corresponding": "Corresponding", "pubs_corrigendum": "corrigendum", "pubs_enlarged_figure": "Enlarged figure", "pubs_open_doi": "open DOI", "pubs_patent": "patent", "pubs_read_online": "read online", "theme_dark": "Dark theme", "theme_light": "Light theme"};</script>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>Laser Diagnostics of Surfaces and Plasma | Arseniy Kuzmin</title>
+    
+    <link rel="canonical" href="https://arseniykuzmin.github.io/projects/laser-diagnostics/">
+    <link rel="alternate" href="https://queezz.github.io/projects/laser-diagnostics/">
+
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/projects/laser-diagnostics/">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/projects/laser-diagnostics/">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/projects/laser-diagnostics/">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/projects/laser-diagnostics/">
+
+    
+    <meta name="description" content="Lasers that read plasma-exposed surfaces before air can change them, grow films, and probe the plasma&#39;s own atoms and molecules.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Arseniy Kuzmin">
+    <meta property="og:locale" content="en_US">
+
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:title" content="Laser Diagnostics of Surfaces and Plasma">
+    <meta property="og:description" content="Lasers that read plasma-exposed surfaces before air can change them, grow films, and probe the plasma&#39;s own atoms and molecules.">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-laser-diagnostics.jpg?v=1797764012">
+    <meta property="og:image:width" content="1008">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A photo of the lab&#39;s green laser optics, and a drawing of a 532 nm beam striking a film in vacuum, from which Raman light, the light of a spark and hydrogen gas come back.">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797764012">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles/project.css?v=1797764012" />
+
+</head>
+
+<body>
+<a class="skip-link" href="projects/laser-diagnostics/#content">Skip to content</a>
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/index.html">Arseniy Kuzmin</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top hidden>
+            Projects
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Menu">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="Primary">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Projects</a></li>
+                <li><a href="/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Publications</a></li>
+                <li><a href="/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Conferences</a></li>
+                <li><a href="/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="Language"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9s1.2-6.5 3.6-9z"/></svg><span class="visually-hidden">Language: </span><span class="lang-current-short" aria-hidden="true">EN</span><span class="lang-current-name">English</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/projects/laser-diagnostics/" hreflang="en" lang="en" aria-current="page">English</a></li>
+
+                            <li><a href="/ru/projects/laser-diagnostics/" hreflang="ru" lang="ru">Русский</a></li>
+
+                            <li><a href="/ja/projects/laser-diagnostics/" hreflang="ja" lang="ja">日本語</a></li>
+
+                            <li><a href="/ga/projects/laser-diagnostics/" hreflang="ga" lang="ga">Gaeilge</a></li>
+
+                        </ul>
+                    </details>
+                </li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Switch theme"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
+    if (toggleButton) {
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+    setupLanguageMenu();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797764012"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">Back to top</span>
+    </button>
+
+
+<div class="main-content" id="content" tabindex="-1">
+    
+    <section class="project-detail-page">
+        <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
+        <div class="project-shell">
+            <aside class="project-rail project-rail--left">
+                <a class="rail-back" href="projects.html#laser-diagnostics">← All projects</a>
+                <nav aria-label="Projects">
+                    <ul class="rail-project-list">
+
+                        <li><a href="projects/fleet/">Fleet: AI Agents Across My Research</a></li>
+
+                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
+
+                        <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
+
+                        <li><a href="projects/laser-diagnostics/" class="is-active" aria-current="page">Laser Diagnostics of Surfaces and Plasma</a></li>
+
+                        <li><a href="projects/pihti-setup/">PIHTI Experimental Setup</a></li>
+
+                        <li><a href="projects/plasma-device-control-unit/">Plasma Device Control Unit</a></li>
+
+                        <li><a href="projects/hydrogen-molecule-spectroscopy/">Hydrogen Molecule Spectroscopy</a></li>
+
+                        <li><a href="projects/cell-adhesion-study/">Cell Adhesion Study</a></li>
+
+                        <li><a href="projects/echelle-spectrometer-gui/">Echelle Spectrometer Image Processing</a></li>
+
+                        <li><a href="projects/carbon-impurity-flow-lhd/">Carbon Impurity Flow in LHD</a></li>
+
+                        <li><a href="projects/quest-permeation-experiments/">Permeation Experiments in QUEST</a></li>
+
+                        <li><a href="projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
+
+                        <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
+
+                        <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
+
+                        <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
+
+                        <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
+
+                        <li><a href="projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
+
+                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
+
+                    </ul>
+                </nav>
+            </aside>
+
+            <main class="project-main">
+                <div class="project-mobile-actions">
+                    <a href="projects.html#laser-diagnostics" class="back-link back-link--mobile">← Projects</a>
+                </div>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Laser diagnostics</p><h1 class="project-title">Laser Diagnostics of Surfaces and Plasma</h1><p class="project-subtitle">Lasers that read plasma-exposed surfaces before air can change them, grow films, and probe the plasma's own atoms and molecules.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A photo of the lab's green laser optics, and a drawing of a 532 nm beam striking a film in vacuum, from which Raman light, the light of a spark and hydrogen gas come back." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/laser-diagnostics.webp?v=1797764012" width="960"/><img alt="A photo of the lab's green laser optics, and a drawing of a 532 nm beam striking a film in vacuum, from which Raman light, the light of a spark and hydrogen gas come back." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/laser-diagnostics-dark.webp?v=1797764012" width="960"/><figcaption>Green laser light on a sample in vacuum. The light it scatters, the light of the spark it makes, and the gas it frees each tell what the plasma left on the surface.
+</figcaption></figure><article class="project-body"><p>A surface that has just faced a plasma starts to change the moment air reaches
+it. Since 2022 my students and I have read such surfaces with lasers while
+they are still in vacuum: the light of a laser spark (LIBS), the light a laser
+scatters (Raman), and the gas a laser pulse sets free (laser-induced
+desorption). The same lasers grow films for the plasma to act on, and with a
+dye laser they have probed the plasma's own atoms and molecules since 2021.</p></article></section><section class="project-more"><h2 id="the-lasers">The lasers</h2>
+<ul>
+<li><strong>A pulsed green laser.</strong> A frequency-doubled Nd:YAG laser, 532 nm, pulses
+  of a few nanoseconds, ten a second. Focused on a surface it makes a small
+  spark whose light names the elements there (LIBS). Aimed at a target it
+  ablates it onto a substrate (pulsed-laser deposition). Softer, it heats a
+  spot and frees the gas held there, which a mass spectrometer reads.</li>
+<li><strong>A dye laser.</strong> Pumped by the green pulses, it gives tunable red light:
+  converted to ultraviolet for TALIF, or paired with the green beam for CARS.</li>
+<li><strong>A continuous green laser.</strong> A 532 nm laser for Raman spectra, read by an
+  echelle spectrograph built in the lab. Raman tells how the atoms of a film
+  are bound, not only which atoms are there.</li>
+</ul>
+<h2 id="how-it-grew">How it grew</h2>
+<p><strong>2021–2024: lasers in the gas.</strong> The laser work began inside the plasma.
+In 2021 a master's project built two-photon laser-induced fluorescence
+(TALIF) on the early PIHTI rig, to count the hydrogen atoms that a probe
+would see: the dye laser's red light, doubled and mixed down to 205 nm, was
+to lift the atoms so that they glow in Balmer-α. The ultraviolet pulses came
+out too weak to show the atoms, and the pair of lasers turned to molecules.
+From 2022 a bachelor's and then a master's project built coherent
+anti-Stokes Raman scattering (CARS): the green pump and a red dye-laser beam,
+tuned to the vibration of H₂, make the molecules send out a blue beam of
+their own. Checked against hydrogen at room temperature, it read the
+populations of the lowest rotational levels of ground-state H₂ across a glow
+discharge, with a resolution of 50 µm across the beam.</p>
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Enlarge: TALIF: a dye laser, converted to 205 nm, to excite hydrogen atoms" class="thumb" type="button"><img alt="" data-full="/projects/laser-diagnostics/talif-layout.png" decoding="async" height="1521" loading="lazy" src="generated/pages/projects/laser-diagnostics/talif-layout.png.webp?v=1797764012" width="1040"/></button><figcaption>TALIF: a dye laser, converted to 205 nm, to excite hydrogen atoms</figcaption></figure><figure class="shot"><button aria-label="Enlarge: CARS: the glow-discharge cell, a six-way cross on a stage" class="thumb" type="button"><img alt="" decoding="async" height="493" loading="lazy" src="/projects/laser-diagnostics/cars-glow-cell.jpg" width="417"/></button><figcaption>CARS: the glow-discharge cell, a six-way cross on a stage</figcaption></figure></div><figcaption class="picture-row-caption">Lasers in the gas. Left, the TALIF layout: the Nd:YAG laser pumps a dye laser, whose red light is converted to 205 nm and sent through the plasma chamber. Right, the small glow-discharge cell built for CARS. Both from the students' master's theses.
+</figcaption></figure>
+<p><strong>2022–2024: oxygen on membranes.</strong> The next question was oxygen: does a
+little of it in a hydrogen plasma stay on a metal membrane? LIBS read the
+oxygen line on nickel right after the plasma, first in an open cell and from
+January 2024 through a gate in the new plasma box, so that the membrane never
+met air. Palladium membranes followed. Raman, still in air, found nickel
+oxide only where the plasma had oxidized the metal.</p>
+<figure class="md-figure"><img alt="Plan view of the plasma source and permeation chamber, with the pulsed laser focused through a window onto the membrane and the spark light collected by a fiber for a Czerny–Turner spectrometer." decoding="async" height="878" loading="lazy" src="generated/pages/projects/laser-diagnostics/libs-membrane-layout.png.webp?v=1797764012" width="1346"/><figcaption>LIBS on a membrane: the pulsed laser, focused by a scanned lens, reaches the membrane through the plasma box, and a fiber carries the spark's light to the spectrometer.</figcaption></figure>
+<p><strong>2025: a film that never meets air.</strong> In July 2025 a small measurement
+chamber gave the first Raman spectra of a freshly deposited boron film that
+had never been in air. In November LIBS moved into the new measurement cross.
+By December the whole sequence ran in one pump-down of about nine hours:
+deposit a film, expose it to a hydrogen–oxygen plasma, take its Raman
+spectrum, then its LIBS spectrum.</p>
+<p><strong>2025–2026: films grown by the laser.</strong> The pulsed laser ablated a hexagonal
+boron nitride target onto nickel membranes. The films came out boron-rich
+B-N-O with domains of h-BN, and in a hydrogen plasma they lowered the
+plasma-driven permeation through the nickel 56–75 times
+(<a href="https://arxiv.org/abs/2612.23638">arXiv:2612.23638</a>).</p>
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Enlarge: Pulsed-laser deposition, then plasma-driven permeation" class="thumb" type="button"><img alt="" data-full="/projects/laser-diagnostics/pld-permeation-apparatus.png" decoding="async" height="1042" loading="lazy" src="generated/pages/projects/laser-diagnostics/pld-permeation-apparatus.png.webp?v=1797764012" width="1346"/></button><figcaption>Pulsed-laser deposition, then plasma-driven permeation</figcaption></figure><figure class="shot"><button aria-label="Enlarge: The film's h-BN line, 8 cm⁻¹ below the target's" class="thumb" type="button"><img alt="" data-full="/projects/laser-diagnostics/bn-film-raman.png" decoding="async" height="1059" loading="lazy" src="generated/pages/projects/laser-diagnostics/bn-film-raman.png.webp?v=1797764012" width="946"/></button><figcaption>The film's h-BN line, 8 cm⁻¹ below the target's</figcaption></figure></div><figcaption class="picture-row-caption">Films grown by the laser. Left, the deposition chamber and the permeation rig; right, the Raman line of a B-N-O film beside that of the h-BN target. Both figures are from the published preprint.
+</figcaption></figure>
+<p><strong>2026: gas set free by the laser.</strong> Laser-induced desorption came into use in
+the autumn: a pulse heats a spot of the sample, and a mass spectrometer reads
+the hydrogen and other gases that leave it. In December the new bellows stage
+began carrying samples to the measurement cross, where Raman looks at the
+sample from the front and the desorption laser reaches it from the back.</p>
+<figure class="md-figure"><img alt="Drawing of the measurement cross from above: the transfer probe in the middle, Raman light collected from the front into the echelle spectrograph, the pulsed Nd:YAG laser entering from the back through a scanned lens, and the mass spectrometer on the top port." decoding="async" height="1284" loading="lazy" src="generated/pages/projects/laser-diagnostics/raman-lids-cross-layout.png.webp?v=1797764012" width="2320"/><figcaption>The measurement cross: Raman from the front, laser-induced desorption from the back, and the mass spectrometer on top. The transfer probe brings the sample in from the growth chamber.</figcaption></figure>
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Enlarge: The bellows stage installed on the rig" class="thumb" type="button"><img alt="" data-full="/projects/pihti-setup/pihti-2026-bellows-stage-installed.jpg" decoding="async" height="1125" loading="lazy" src="generated/pages/projects/pihti-setup/pihti-2026-bellows-stage-installed.jpg.webp?v=1797764012" width="1500"/></button><figcaption>The bellows stage installed on the rig</figcaption></figure><figure class="shot"><button aria-label="Enlarge: The Raman setup at work, its green laser lighting the optics" class="thumb" type="button"><img alt="" data-full="/projects/pihti-setup/pihti-2026-raman-setup.jpg" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/pihti-setup/pihti-2026-raman-setup.jpg.webp?v=1797764012" width="1600"/></button><figcaption>The Raman setup at work, its green laser lighting the optics</figcaption></figure></div><figcaption class="picture-row-caption">December 2026 — the bellows stage that brings samples to the lasers, and the Raman setup at work.
+</figcaption></figure>
+<p><strong>Next.</strong> Pulsed-laser deposition inside the cross, so that a film can be
+grown, exposed to the plasma and measured without ever leaving vacuum.</p>
+<h2 id="what-came-out-of-it">What came out of it</h2>
+<ul>
+<li><strong>A preprint on B-N-O films on nickel</strong>
+  (<a href="https://arxiv.org/abs/2612.23638">arXiv:2612.23638</a>, December 2026): the
+  laser-grown film lowers plasma-driven permeation 56–75 times.</li>
+<li><strong>A manuscript in preparation</strong> on in-situ Raman of boron films under
+  hydrogen–oxygen plasma.</li>
+<li><strong>Conference talks and posters:</strong> two at JPS 2023 (CARS, and LIBS of
+  oxygen on membranes), MRM2023, ICMSET 2024, JSPF 2024, JPS 2025, ICFRM-22
+  (2025) and JPS 2026.</li>
+<li><strong>Bachelor's and master's theses</strong> since 2022, each a piece of the method:
+  TALIF and CARS in the gas, LIBS of oxygen on membranes, Raman in vacuum,
+  pulsed-laser deposition, and laser-induced desorption.</li>
+<li><strong>The apparatus:</strong> <a href="/projects/pihti-setup/">PIHTI</a>, where most of this runs.</li>
+</ul></section></div>
+
+                <nav class="project-next" aria-label="More projects">
+                    <a class="project-next-card" href="projects/pihti-setup/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/pihti-setup.webp?v=1797764012" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/pihti-setup-dark.webp?v=1797764012" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>Next project</small>
+                            <strong>PIHTI Experimental Setup</strong>
+                            <span>Plasma-driven hydrogen permeation, thin films and in-situ Raman and LIBS in one vacuum apparatus, built since 2019.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="projects.html#laser-diagnostics">All 18 projects</a>
+                </nav>
+            </main>
+
+            <aside class="project-rail project-rail--right">
+                <div class="rail-card">
+                    <p class="rail-card-label">Category</p>
+                    <p class="rail-card-value">Laser diagnostics</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Details</p>
+
+                    <p class="rail-card-label">Period</p>
+                    <p class="rail-card-value">2021–present</p>
+
+
+                    <p class="rail-card-label">Lab</p>
+                    <p class="rail-card-value">Kyoto University</p>
+
+
+                </div>
+
+
+
+
+                <nav class="rail-outline" aria-label="On this page">
+                    <p class="rail-outline-title">On this page</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="projects/laser-diagnostics/#the-lasers">The lasers</a></li>
+
+                        <li class="lvl-2"><a href="projects/laser-diagnostics/#how-it-grew">How it grew</a></li>
+
+                        <li class="lvl-2"><a href="projects/laser-diagnostics/#what-came-out-of-it">What came out of it</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+
+        <div class="project-drawer" id="projectDetailsDrawer" aria-hidden="true">
+            <button class="project-drawer-backdrop" type="button" data-project-drawer-close aria-label="Close project details"></button>
+            <aside class="project-drawer-sheet" role="dialog" aria-modal="true" aria-labelledby="projectDetailsTitle" tabindex="-1">
+                <div class="project-drawer-header">
+                    <h2 id="projectDetailsTitle">Project Details</h2>
+                    <button class="project-drawer-close" type="button" data-project-drawer-close aria-label="Close project details">&times;</button>
+                </div>
+                <div class="rail-card">
+                    <p class="rail-card-label">Category</p>
+                    <p class="rail-card-value">Laser diagnostics</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Details</p>
+
+                    <p class="rail-card-label">Period</p>
+                    <p class="rail-card-value">2021–present</p>
+
+
+                    <p class="rail-card-label">Lab</p>
+                    <p class="rail-card-value">Kyoto University</p>
+
+
+                </div>
+
+
+
+
+                <nav class="rail-outline project-drawer-outline" aria-label="On this page">
+                    <p class="rail-outline-title">On this page</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="projects/laser-diagnostics/#the-lasers">The lasers</a></li>
+
+                        <li class="lvl-2"><a href="projects/laser-diagnostics/#how-it-grew">How it grew</a></li>
+
+                        <li class="lvl-2"><a href="projects/laser-diagnostics/#what-came-out-of-it">What came out of it</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+    </section>
+
+</div>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/index.html">Arseniy Kuzmin</a>, experimental physicist</p>
+    <p class="site-footer-links">
+        <button class="site-footer-icon" type="button" data-copy-text="arseniy.a.kuzmin" data-copy-domain="gmail.com" data-copy-note="site-footer-note" aria-label="Copy email address" title="Copy email address"><img src="img/email.svg" alt="" width="30" height="30" loading="lazy"></button>
+        <a class="site-footer-icon" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="img/github.svg" alt="" width="30" height="30" loading="lazy"></a>
+        <a class="site-footer-icon" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img class="site-footer-scholar" src="img/google-scholar.svg" alt="" width="32" height="32" loading="lazy"></a>
+    </p>
+    <p class="site-footer-note" id="site-footer-note" aria-live="polite"></p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
+
+            function markCopied() {
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (note) note.textContent = text;
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(note || button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797764012"></script>
+
+</body>
+
+</html>
