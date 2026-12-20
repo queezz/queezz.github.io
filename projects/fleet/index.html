@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "Close", "copied": "Copied: {text}", "done": "Done", "lightbox_label": "Enlarged picture", "lightbox_next": "Next image", "lightbox_prev": "Previous image", "pause": "Pause", "play": "Play", "pubs_corresponding": "Corresponding", "pubs_corrigendum": "corrigendum", "pubs_enlarged_figure": "Enlarged figure", "pubs_open_doi": "open DOI", "pubs_patent": "patent", "pubs_read_online": "read online", "theme_dark": "Dark theme", "theme_light": "Light theme"};</script>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>Fleet: AI Agents Across My Research | Arseniy Kuzmin</title>
+    
+    <link rel="canonical" href="https://arseniykuzmin.github.io/projects/fleet/">
+    <link rel="alternate" href="https://queezz.github.io/projects/fleet/">
+
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/projects/fleet/">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/projects/fleet/">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/projects/fleet/">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/projects/fleet/">
+
+    
+    <meta name="description" content="One map of over a hundred research repositories, shared house rules, and a crew of AI agents with names and roles.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Arseniy Kuzmin">
+    <meta property="og:locale" content="en_US">
+
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:title" content="Fleet: AI Agents Across My Research">
+    <meta property="og:description" content="One map of over a hundred research repositories, shared house rules, and a crew of AI agents with names and roles.">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-fleet.jpg?v=1797758041">
+    <meta property="og:image:width" content="1008">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A fleet of sailing ships at sunset, and two round crew portraits: Misha, a harbormaster in a navy coat, and Ivan Vasilievich in a fur hat.">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797758041">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles/project.css?v=1797758041" />
+
+</head>
+
+<body>
+<a class="skip-link" href="projects/fleet/#content">Skip to content</a>
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/index.html">Arseniy Kuzmin</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top hidden>
+            Projects
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Menu">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="Primary">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Projects</a></li>
+                <li><a href="/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Publications</a></li>
+                <li><a href="/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Conferences</a></li>
+                <li><a href="/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="Language"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9s1.2-6.5 3.6-9z"/></svg><span class="visually-hidden">Language: </span><span class="lang-current-short" aria-hidden="true">EN</span><span class="lang-current-name">English</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/projects/fleet/" hreflang="en" lang="en" aria-current="page">English</a></li>
+
+                            <li><a href="/ru/projects/fleet/" hreflang="ru" lang="ru">Русский</a></li>
+
+                            <li><a href="/ja/projects/fleet/" hreflang="ja" lang="ja">日本語</a></li>
+
+                            <li><a href="/ga/projects/fleet/" hreflang="ga" lang="ga">Gaeilge</a></li>
+
+                        </ul>
+                    </details>
+                </li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Switch theme"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
+    if (toggleButton) {
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+    setupLanguageMenu();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797758041"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">Back to top</span>
+    </button>
+
+
+<div class="main-content" id="content" tabindex="-1">
+    
+    <section class="project-detail-page">
+        <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
+        <div class="project-shell">
+            <aside class="project-rail project-rail--left">
+                <a class="rail-back" href="projects.html#fleet">← All projects</a>
+                <nav aria-label="Projects">
+                    <ul class="rail-project-list">
+
+                        <li><a href="projects/fleet/" class="is-active" aria-current="page">Fleet: AI Agents Across My Research</a></li>
+
+                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
+
+                        <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
+
+                        <li><a href="projects/pihti-setup/">PIHTI Experimental Setup</a></li>
+
+                        <li><a href="projects/plasma-device-control-unit/">Plasma Device Control Unit</a></li>
+
+                        <li><a href="projects/hydrogen-molecule-spectroscopy/">Hydrogen Molecule Spectroscopy</a></li>
+
+                        <li><a href="projects/cell-adhesion-study/">Cell Adhesion Study</a></li>
+
+                        <li><a href="projects/echelle-spectrometer-gui/">Echelle Spectrometer Image Processing</a></li>
+
+                        <li><a href="projects/carbon-impurity-flow-lhd/">Carbon Impurity Flow in LHD</a></li>
+
+                        <li><a href="projects/quest-permeation-experiments/">Permeation Experiments in QUEST</a></li>
+
+                        <li><a href="projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
+
+                        <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
+
+                        <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
+
+                        <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
+
+                        <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
+
+                        <li><a href="projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
+
+                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
+
+                    </ul>
+                </nav>
+            </aside>
+
+            <main class="project-main">
+                <div class="project-mobile-actions">
+                    <a href="projects.html#fleet" class="back-link back-link--mobile">← Projects</a>
+                </div>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Research infrastructure</p><h1 class="project-title">Fleet: AI Agents Across My Research</h1><p class="project-subtitle">One map of over a hundred research repositories, shared house rules, and a crew of AI agents with names and roles.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A fleet of sailing ships at sunset, and two round crew portraits: Misha, a harbormaster in a navy coat, and Ivan Vasilievich in a fur hat." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fleet.webp?v=1797758041" width="960"/><img alt="A fleet of sailing ships at sunset, and two round crew portraits: Misha, a harbormaster in a navy coat, and Ivan Vasilievich in a fur hat." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fleet-dark.webp?v=1797758041" width="960"/><figcaption>The fleet, with Misha and Ivan Vasilievich of its crew. All three pictures were made with an image model, for Fleet's own dashboard.
+</figcaption></figure><article class="project-body"><p>My research lives in well over a hundred git repositories: analysis code,
+papers, lectures, lab instruments and CAD. Much of the daily work in them is
+now done by AI coding agents. Fleet is how I keep that in hand: one map of
+every project, one set of house rules, and a crew.</p></article></section><section class="project-more"><h2 id="how-it-works">How it works</h2>
+<ul>
+<li><strong>A map.</strong> Every repository has an entry: what it is for, what state it is
+  in, and what it is waiting for. A small local dashboard shows the map and
+  the decisions that wait for me.</li>
+<li><strong>The same handoff everywhere.</strong> Each repository keeps notes for the next
+  agent, a changelog, its open questions and dated session logs. A new session
+  reads them and carries on where the last one stopped, instead of
+  rediscovering the project.</li>
+<li><strong>House rules.</strong> How to commit, test, version and hand over, and what stays
+  private. They were distilled from the repositories themselves, and every
+  repository follows them.</li>
+<li><strong>A harbor for new ideas.</strong> An idea is brainstormed, designed and cleared
+  before it gets a repository of its own. Then it is launched.</li>
+</ul>
+<figure class="picture-row picture-row--4"><div class="picture-row-set"><figure class="shot"><button aria-label="Enlarge: Brainstorm: a sketch" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-brainstorm.jpg" width="960"/></button><figcaption>Brainstorm: a sketch</figcaption></figure><figure class="shot"><button aria-label="Enlarge: Designed: a blueprint" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-designed.jpg" width="960"/></button><figcaption>Designed: a blueprint</figcaption></figure><figure class="shot"><button aria-label="Enlarge: Cleared: the gangway is down" class="thumb" type="button"><img alt="" data-full="/projects/fleet/harbor-cleared.jpg" decoding="async" height="540" loading="lazy" src="generated/pages/projects/fleet/harbor-cleared.jpg.webp?v=1797758041" width="960"/></button><figcaption>Cleared: the gangway is down</figcaption></figure><figure class="shot"><button aria-label="Enlarge: Launched: a repository at sea" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-launched.jpg" width="960"/></button><figcaption>Launched: a repository at sea</figcaption></figure></div><figcaption class="picture-row-caption">The four stages a new idea passes in the harbor before it becomes a repository. The dashboard shows each idea with the picture of its stage, made with an image model.
+</figcaption></figure>
+<h2 id="a-crew-not-a-toolbox">A crew, not a toolbox</h2>
+<p>The standing roles got names, characters and portraits, and two of them
+represent Fleet. Misha is the harbormaster: he watches over the map and the
+rules and sends work where it belongs. The watch passes from session to
+session, and whichever session takes it is Misha for that shift, numbered like
+a ship's watch. Ivan Vasilievich is called in when new agent tools have to be
+set up and brought to order; his banner says that unsettled automation
+requires a ruler.</p>
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Enlarge: Misha, the harbormaster, keeps the watch" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-misha.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-misha.jpg.webp?v=1797758041" width="800"/></button><figcaption>Misha, the harbormaster, keeps the watch</figcaption></figure><figure class="shot"><button aria-label="Enlarge: Ivan Vasilievich brings new tools to order" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-ivan.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-ivan.jpg.webp?v=1797758041" width="800"/></button><figcaption>Ivan Vasilievich brings new tools to order</figcaption></figure></div><figcaption class="picture-row-caption">Misha and Ivan Vasilievich, in the portraits they wore in autumn 2026, made with an image model.
+</figcaption></figure>
+<p>Two more roles come and go with the work. The shipwright is commissioned by
+the harbormaster for one bounded build, with its files, a definition of done
+and a stopping point. It builds, returns the work with its evidence, and the
+harbormaster reads the changes and signs the commit; one commission ends the
+role. The aide is summoned by me while a watch is already standing, often on
+another computer. It looks into one question, reports in a letter with its
+evidence, and changes nothing. One is a builder sent out with a job, the other
+a witness called in alongside the watch.</p>
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Enlarge: The shipwright builds one commissioned job" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-shipwright.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-shipwright.jpg.webp?v=1797758041" width="800"/></button><figcaption>The shipwright builds one commissioned job</figcaption></figure><figure class="shot"><button aria-label="Enlarge: The aide looks, judges and reports" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-aide.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-aide.jpg.webp?v=1797758041" width="800"/></button><figcaption>The aide looks, judges and reports</figcaption></figure></div><figcaption class="picture-row-caption">The shipwright and the aide, in their autumn 2026 portraits, made with an image model.
+</figcaption></figure>
+<p>The crew also has a lab: the room where local services are started and
+stopped. Every dashboard or test server an agent needs runs through it, out of
+sight, with a log and a clean way to stop it, so nothing is left running
+behind.</p>
+<figure class="md-figure"><img alt="A white laboratory on a space station: a glowing ring of plasma in a round vessel, a control desk, physics books and a sleeping cat." decoding="async" height="540" loading="lazy" src="generated/pages/projects/fleet/lab.jpg.webp?v=1797758041" width="960"/><figcaption>The lab, made with an image model like the portraits.</figcaption></figure>
+<p>Personality matters. An agent with a name and a clear job is easier to brief,
+and easier to keep to that job, than an anonymous tool. I have since stopped
+making portraits, but the point stands.</p>
+<p>Fleet itself stays private; this page gives the idea.</p></section></div>
+
+                <nav class="project-next" aria-label="More projects">
+                    <a class="project-next-card" href="projects/boron-powder-plasma-sputtering/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/boron-powder-plasma-sputtering.webp?v=1797758041" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/boron-powder-plasma-sputtering-dark.webp?v=1797758041" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>Next project</small>
+                            <strong>Boron Powder Plasma Sputtering</strong>
+                            <span>Plasma sputtering source for boron-film deposition and in-situ surface studies.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="projects.html#fleet">All 17 projects</a>
+                </nav>
+            </main>
+
+            <aside class="project-rail project-rail--right">
+                <div class="rail-card">
+                    <p class="rail-card-label">Category</p>
+                    <p class="rail-card-value">Research infrastructure</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Details</p>
+
+                    <p class="rail-card-label">Period</p>
+                    <p class="rail-card-value">2026–present</p>
+
+
+
+                </div>
+
+
+
+
+                <nav class="rail-outline" aria-label="On this page">
+                    <p class="rail-outline-title">On this page</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="projects/fleet/#how-it-works">How it works</a></li>
+
+                        <li class="lvl-2"><a href="projects/fleet/#a-crew-not-a-toolbox">A crew, not a toolbox</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+
+        <div class="project-drawer" id="projectDetailsDrawer" aria-hidden="true">
+            <button class="project-drawer-backdrop" type="button" data-project-drawer-close aria-label="Close project details"></button>
+            <aside class="project-drawer-sheet" role="dialog" aria-modal="true" aria-labelledby="projectDetailsTitle" tabindex="-1">
+                <div class="project-drawer-header">
+                    <h2 id="projectDetailsTitle">Project Details</h2>
+                    <button class="project-drawer-close" type="button" data-project-drawer-close aria-label="Close project details">&times;</button>
+                </div>
+                <div class="rail-card">
+                    <p class="rail-card-label">Category</p>
+                    <p class="rail-card-value">Research infrastructure</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Details</p>
+
+                    <p class="rail-card-label">Period</p>
+                    <p class="rail-card-value">2026–present</p>
+
+
+
+                </div>
+
+
+
+
+                <nav class="rail-outline project-drawer-outline" aria-label="On this page">
+                    <p class="rail-outline-title">On this page</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="projects/fleet/#how-it-works">How it works</a></li>
+
+                        <li class="lvl-2"><a href="projects/fleet/#a-crew-not-a-toolbox">A crew, not a toolbox</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+    </section>
+
+</div>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/index.html">Arseniy Kuzmin</a>, experimental physicist</p>
+    <p class="site-footer-links">
+        <button class="site-footer-icon" type="button" data-copy-text="arseniy.a.kuzmin" data-copy-domain="gmail.com" data-copy-note="site-footer-note" aria-label="Copy email address" title="Copy email address"><img src="img/email.svg" alt="" width="30" height="30" loading="lazy"></button>
+        <a class="site-footer-icon" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="img/github.svg" alt="" width="30" height="30" loading="lazy"></a>
+        <a class="site-footer-icon" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img class="site-footer-scholar" src="img/google-scholar.svg" alt="" width="32" height="32" loading="lazy"></a>
+    </p>
+    <p class="site-footer-note" id="site-footer-note" aria-live="polite"></p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
+
+            function markCopied() {
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (note) note.textContent = text;
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(note || button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797758041"></script>
+
+</body>
+
+</html>

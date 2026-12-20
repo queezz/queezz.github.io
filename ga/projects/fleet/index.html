@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="ga">
+
+<head>
+    <script>
+        (function () {
+            var storedTheme = null;
+            try {
+                storedTheme = localStorage.getItem('darkMode');
+            } catch (e) {
+                storedTheme = null;
+            }
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (storedTheme === '1' || (storedTheme === null && systemDark)) {
+                document.documentElement.classList.add('dark-mode');
+            }
+            document.documentElement.dataset.themeSource = storedTheme === null ? 'system' : 'manual';
+        })();
+    </script>
+    <style>html{background-color:#fff}html.dark-mode{background-color:#1c1c1c}</style>
+    <script>window.UI_TEXT = {"close": "D\u00fan", "copied": "C\u00f3ipe\u00e1ilte: {text}", "done": "D\u00e9anta", "lightbox_label": "Picti\u00far m\u00e9adaithe", "lightbox_next": "An ch\u00e9ad phicti\u00far eile", "lightbox_prev": "An picti\u00far roimhe seo", "pause": "Cuir ar sos", "play": "Seinn", "pubs_corresponding": "Comhfhreagrach", "pubs_corrigendum": "ceart\u00fach\u00e1n", "pubs_enlarged_figure": "F\u00edor mh\u00e9adaithe", "pubs_open_doi": "oscail an DOI", "pubs_patent": "paitinn", "pubs_read_online": "l\u00e9igh ar l\u00edne", "theme_dark": "T\u00e9ama dorcha", "theme_light": "T\u00e9ama geal"};</script>
+    <base href="/">
+    <meta charset="UTF-8">
+    <title>Fleet: gníomhairí IS ar fud mo thaighde | Arseniy Kuzmin</title>
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="https://arseniykuzmin.github.io/ga/projects/fleet/">
+    <link rel="alternate" href="https://queezz.github.io/ga/projects/fleet/">
+
+    <link rel="alternate" hreflang="en" href="https://arseniykuzmin.github.io/projects/fleet/">
+    <link rel="alternate" hreflang="ru" href="https://arseniykuzmin.github.io/ru/projects/fleet/">
+    <link rel="alternate" hreflang="ja" href="https://arseniykuzmin.github.io/ja/projects/fleet/">
+    <link rel="alternate" hreflang="x-default" href="https://arseniykuzmin.github.io/projects/fleet/">
+
+    
+    <meta name="description" content="Léarscáil amháin de bhreis is céad stórlann taighde, rialacha tí comhroinnte, agus criú gníomhairí IS a bhfuil ainmneacha agus róil acu.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Arseniy Kuzmin">
+    <meta property="og:locale" content="ga_IE">
+
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:title" content="Fleet: gníomhairí IS ar fud mo thaighde">
+    <meta property="og:description" content="Léarscáil amháin de bhreis is céad stórlann taighde, rialacha tí comhroinnte, agus criú gníomhairí IS a bhfuil ainmneacha agus róil acu.">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-fleet.jpg?v=1797758041">
+    <meta property="og:image:width" content="1008">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Cabhlach long seoil ag luí na gréine, agus dhá phortráid chruinne den chriú: Misha, máistir cuain i gcóta gorm, agus Ivan Vasilievich i hata fionnaidh.">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css?v=1797758041">
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
+    </script>
+    
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles/project.css?v=1797758041" />
+
+</head>
+
+<body>
+<a class="skip-link" href="ga/projects/fleet/#content">Léim go dtí an t-ábhar</a>
+
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="site-brand" href="/ga/index.html">Arseniy Kuzmin</a>
+        
+        <button class="site-section-title" type="button" data-scroll-top hidden>
+            Tionscadail
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Roghchlár">
+            <span class="nav-toggle-box"><span class="nav-toggle-inner"></span></span>
+        </button>
+        <nav class="primary-nav" aria-label="Príomhnascleanúint">
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="/ga/projects.html" class="is-active" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.9 18a2 2 0 0 0 1.7 3h10.8a2 2 0 0 0 1.7-3L14 9.2V3M7.6 14.5h8.8"/></svg>Tionscadail</a></li>
+                <li><a href="/ga/publications.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8.5L18.5 7v14H6zM14.5 3v4h4M9 12h6.5M9 16h6.5"/></svg>Foilseacháin</a></li>
+                <li><a href="/ga/conferences.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>Comhdhálacha</a></li>
+                <li><a href="/ga/cv.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.9-3.9 3.9-6 7.500-6s6.600 2.100 7.500 6"/></svg>CV</a></li>
+
+                <li class="nav-lang">
+                    
+                    <details class="lang-menu">
+                        <summary title="Teanga"><span class="lang-globe lang-icon" aria-hidden="true">☘️</span><span class="visually-hidden">Teanga: </span><span class="lang-current-short" aria-hidden="true">GA</span><span class="lang-current-name">Gaeilge</span></summary>
+                        <ul class="lang-list">
+
+                            <li><a href="/projects/fleet/" hreflang="en" lang="en">English</a></li>
+
+                            <li><a href="/ru/projects/fleet/" hreflang="ru" lang="ru">Русский</a></li>
+
+                            <li><a href="/ja/projects/fleet/" hreflang="ja" lang="ja">日本語</a></li>
+
+                            <li><a href="/ga/projects/fleet/" hreflang="ga" lang="ga" aria-current="page">Gaeilge</a></li>
+
+                        </ul>
+                    </details>
+                </li>
+                <li class="nav-theme"><button id="darkModeToggle" type="button" aria-label="Athraigh an téama"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label"></span></button></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <script>
+const THEME_QUERY = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+function storedThemePreference() {
+    try {
+        return localStorage.getItem('darkMode');
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredThemePreference(value) {
+    try {
+        localStorage.setItem('darkMode', value);
+    } catch (e) {
+        return;
+    }
+}
+
+function systemPrefersDark() {
+    return Boolean(THEME_QUERY && THEME_QUERY.matches);
+}
+
+function applyStoredOrSystemTheme() {
+    const stored = storedThemePreference();
+    const shouldUseDark = stored === '1' || (stored === null && systemPrefersDark());
+    document.documentElement.classList.toggle('dark-mode', shouldUseDark);
+    document.documentElement.dataset.themeSource = stored === null ? 'system' : 'manual';
+}
+
+function updateToggleIcon() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    const isDark = document.documentElement.classList.contains('dark-mode');
+    const words = window.UI_TEXT || {};
+    if (toggleButton) {
+        const action = isDark ? words.theme_light || 'Light theme' : words.theme_dark || 'Dark theme';
+        toggleButton.querySelector('.theme-icon').textContent = isDark ? '🌝' : '🌚';
+        toggleButton.querySelector('.theme-label').textContent = action;
+        toggleButton.setAttribute('aria-label', action);
+        toggleButton.title = action;
+    }
+}
+
+function setupDarkModeToggle() {
+    const toggleButton = document.getElementById('darkModeToggle');
+    if (!toggleButton) return;
+    toggleButton.addEventListener('click', () => {
+        const html = document.documentElement;
+        const nextDark = !html.classList.contains('dark-mode');
+        html.classList.toggle('dark-mode', nextDark);
+        html.dataset.themeSource = 'manual';
+        setStoredThemePreference(nextDark ? '1' : '0');
+        updateToggleIcon();
+    });
+    if (THEME_QUERY) {
+        const onSystemThemeChange = () => {
+            if (storedThemePreference() === null) {
+                applyStoredOrSystemTheme();
+                updateToggleIcon();
+            }
+        };
+        if (THEME_QUERY.addEventListener) {
+            THEME_QUERY.addEventListener('change', onSystemThemeChange);
+        } else if (THEME_QUERY.addListener) {
+            THEME_QUERY.addListener(onSystemThemeChange);
+        }
+    }
+    applyStoredOrSystemTheme();
+    updateToggleIcon();
+}
+
+function setupPrimaryNav() {
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-menu');
+    if (!toggle || !menu) return;
+
+    const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+    };
+    const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            close();
+            toggle.focus();
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        if (!menu.contains(e.target) && !toggle.contains(e.target)) close();
+    });
+
+    menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close();
+    });
+}
+
+function setupHeaderScrollTitle() {
+    const header = document.querySelector('.site-header');
+    const sectionTitle = document.querySelector('.site-section-title');
+    if (!header || !sectionTitle) return;
+
+    const updateHeaderHeight = () => {
+        document.documentElement.style.setProperty('--current-header-height', header.offsetHeight + 'px');
+    };
+
+    const update = () => {
+        const scrolled = window.scrollY > 96;
+        header.classList.toggle('is-scrolled', scrolled);
+        sectionTitle.hidden = !scrolled && !sectionTitle.hasAttribute('data-always');
+        window.requestAnimationFrame(updateHeaderHeight);
+    };
+
+    sectionTitle.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', updateHeaderHeight);
+}
+
+// The language list closes like a menu: a click elsewhere or Escape.
+function setupLanguageMenu() {
+    const menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary').focus();
+        }
+    });
+}
+
+function initNavbarChrome() {
+    setupDarkModeToggle();
+    setupPrimaryNav();
+    setupHeaderScrollTitle();
+    setupLanguageMenu();
+}
+
+if (document.readyState === 'loading' && !document.querySelector('.site-header')) {
+    document.addEventListener('DOMContentLoaded', initNavbarChrome, { once: true });
+} else {
+    initNavbarChrome();
+}
+    </script>
+    <script src="scripts/scroltotop.js?v=1797758041"></script>
+
+    <!-- Floating button to go back to the top -->
+    <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Ar ais go barr" aria-hidden="true">
+        <span class="scroll-to-top-arrow"></span>
+        <span class="scroll-to-top-label">Ar ais go barr</span>
+    </button>
+
+
+<div class="main-content" id="content" tabindex="-1">
+    
+    <section class="project-detail-page">
+        <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Sonraí</button>
+        <div class="project-shell">
+            <aside class="project-rail project-rail--left">
+                <a class="rail-back" href="/ga/projects.html#fleet">← Gach tionscadal</a>
+                <nav aria-label="Tionscadail">
+                    <ul class="rail-project-list">
+
+                        <li><a href="/ga/projects/fleet/" class="is-active" aria-current="page">Fleet: gníomhairí IS ar fud mo thaighde</a></li>
+
+                        <li><a href="/ga/projects/boron-powder-plasma-sputtering/">Spriúchadh plasma ar phúdar bóróin</a></li>
+
+                        <li><a href="/ga/projects/fulcher-alpha-analizer/">Anailíseoir astúcháin Fulcher-α</a></li>
+
+                        <li><a href="/ga/projects/pihti-setup/">Gléas turgnamhach PIHTI</a></li>
+
+                        <li><a href="/ga/projects/plasma-device-control-unit/">Aonad rialaithe do ghléas plasma</a></li>
+
+                        <li><a href="/ga/projects/hydrogen-molecule-spectroscopy/">Speictreascópacht mhóilíní hidrigine</a></li>
+
+                        <li><a href="/ga/projects/cell-adhesion-study/">Staidéar ar ghreamú ceall</a></li>
+
+                        <li><a href="/ga/projects/echelle-spectrometer-gui/">Próiseáil íomhánna speictriméadair echelle</a></li>
+
+                        <li><a href="/ga/projects/carbon-impurity-flow-lhd/">Sreabhadh eisíontais charbóin in LHD</a></li>
+
+                        <li><a href="/ga/projects/quest-permeation-experiments/">Turgnaimh tréscaoilte ar an tokamak QUEST</a></li>
+
+                        <li><a href="/ga/projects/x-ray-filter-inspection/">Scagaire X-ghathach d&#39;iniúchadh neamhscriosach</a></li>
+
+                        <li><a href="/ga/projects/deposition-device/">Gléas sil-leagain W–C</a></li>
+
+                        <li><a href="/ga/projects/wc-film-growth-model/">Samhail fáis scannán tungstain–carbóin</a></li>
+
+                        <li><a href="/ga/projects/oxygen-effect-hydrogen-retention/">Tionchar na hocsaigine ar choinneáil hidrigine i ngraifítí</a></li>
+
+                        <li><a href="/ga/projects/seawater-desalination-device/">Gléas díshalannaithe sáile</a></li>
+
+                        <li><a href="/ga/projects/oxygen-removal-graphite-wall/">Ocsaigin a bhaint de bhalla graifíte</a></li>
+
+                        <li><a href="/ga/projects/hydrogen-retention-tore-supra/">Coinneáil hidrigine i dtíleanna Tore Supra</a></li>
+
+                    </ul>
+                </nav>
+            </aside>
+
+            <main class="project-main">
+                <div class="project-mobile-actions">
+                    <a href="/ga/projects.html#fleet" class="back-link back-link--mobile">← Tionscadail</a>
+                </div>
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Bonneagar taighde</p><h1 class="project-title">Fleet: gníomhairí IS ar fud mo thaighde</h1><p class="project-subtitle">Léarscáil amháin de bhreis is céad stórlann taighde, rialacha tí comhroinnte, agus criú gníomhairí IS a bhfuil ainmneacha agus róil acu.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Cabhlach long seoil ag luí na gréine, agus dhá phortráid chruinne den chriú: Misha, máistir cuain i gcóta gorm, agus Ivan Vasilievich i hata fionnaidh." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fleet.webp?v=1797758041" width="960"/><img alt="Cabhlach long seoil ag luí na gréine, agus dhá phortráid chruinne den chriú: Misha, máistir cuain i gcóta gorm, agus Ivan Vasilievich i hata fionnaidh." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fleet-dark.webp?v=1797758041" width="960"/><figcaption>An cabhlach, le Misha agus Ivan Vasilievich óna chriú. Rinneadh na trí phictiúr ar fad le samhail ghiniúna íomhánna, do dheais Fleet féin.
+</figcaption></figure><article class="project-body"><p>Tá mo thaighde scaipthe ar bhreis mhaith is céad stórlann git: cód anailíse,
+páipéir, léachtaí, ionstraimí saotharlainne agus CAD. Is gníomhairí códaithe
+intleachta saorga (IS) a dhéanann cuid mhór den obair laethúil iontu anois. Is
+é Fleet an chaoi a gcoinním smacht air sin: léarscáil amháin de gach
+tionscadal, sraith amháin rialacha tí, agus criú.</p></article></section><section class="project-more"><h2 id="conas-a-oibríonn-sé">Conas a oibríonn sé</h2>
+<ul>
+<li><strong>Léarscáil.</strong> Tá iontráil ag gach stórlann: cad chuige í, cén staid ina
+  bhfuil sí, agus cad atá sí ag fanacht air. Taispeánann deais beag áitiúil
+  an léarscáil agus na cinntí atá ag fanacht liom.</li>
+<li><strong>An t-aistriú céanna i ngach áit.</strong> Coinníonn gach stórlann nótaí don
+  chéad ghníomhaire eile, loga athruithe, a ceisteanna oscailte agus logaí
+  seisiún dátaithe. Léann seisiún nua iad agus leanann sé ar aghaidh ón áit
+  ar stop an ceann deireanach, in ionad an tionscadal a fhoghlaim as an nua.</li>
+<li><strong>Rialacha tí.</strong> Conas tiomantais a dhéanamh, tástáil, leaganacha a
+  uimhriú agus obair a thabhairt ar aghaidh, agus cad a fhanann príobháideach.
+  Baineadh as na stórlanna féin iad, agus leanann gach stórlann iad.</li>
+<li><strong>Cuan do smaointe nua.</strong> Déantar smaointeoireacht ar smaoineamh, dearadh
+  agus ceadú sula bhfaigheann sé stórlann dá chuid féin. Ansin seoltar é.</li>
+</ul>
+<figure class="picture-row picture-row--4"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: Smaointeoireacht: sceitse" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-brainstorm.jpg" width="960"/></button><figcaption>Smaointeoireacht: sceitse</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Deartha: gormchló" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-designed.jpg" width="960"/></button><figcaption>Deartha: gormchló</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Ceadaithe: tá an droichead síos" class="thumb" type="button"><img alt="" data-full="/projects/fleet/harbor-cleared.jpg" decoding="async" height="540" loading="lazy" src="generated/pages/projects/fleet/harbor-cleared.jpg.webp?v=1797758041" width="960"/></button><figcaption>Ceadaithe: tá an droichead síos</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Seolta: stórlann ar muir" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-launched.jpg" width="960"/></button><figcaption>Seolta: stórlann ar muir</figcaption></figure></div><figcaption class="picture-row-caption">Na ceithre chéim a ghabhann smaoineamh nua tríd sa chuan sula ndéantar stórlann de. Taispeánann an deais gach smaoineamh le pictiúr a chéime, a rinneadh le samhail ghiniúna íomhánna.
+</figcaption></figure>
+<h2 id="criú-ní-bosca-uirlisí">Criú, ní bosca uirlisí</h2>
+<p>Fuair na róil bhuana ainmneacha, pearsantachtaí agus portráidí, agus
+seasann beirt acu do Fleet. Is é Misha an máistir cuain: coinníonn sé súil ar
+an léarscáil agus ar na rialacha, agus seolann sé obair chuig an áit cheart.
+Téann an fhaire ó sheisiún go seisiún; is é Misha gach seisiún a ghlacann í,
+ar feadh a sheala féin, agus uimhir air mar a bhíonn ar fhaire loinge. Glaoitear
+ar Ivan Vasilievich nuair is gá uirlisí nua gníomhairí a chur ar bun agus a
+chur in ord; deir a bhratach go dteastaíonn rialtóir ó uathoibriú
+neamhsheasmhach.</p>
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: Misha, an máistir cuain, ar faire" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-misha.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-misha.jpg.webp?v=1797758041" width="800"/></button><figcaption>Misha, an máistir cuain, ar faire</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Cuireann Ivan Vasilievich uirlisí nua in ord" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-ivan.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-ivan.jpg.webp?v=1797758041" width="800"/></button><figcaption>Cuireann Ivan Vasilievich uirlisí nua in ord</figcaption></figure></div><figcaption class="picture-row-caption">Misha agus Ivan Vasilievich, leis na portráidí a bhí acu i bhfómhar 2026, déanta le samhail ghiniúna íomhánna.
+</figcaption></figure>
+<p>Tagann dhá ról eile agus imíonn siad leis an obair. Coimisiúnaíonn an
+máistir cuain an saor loinge do thógáil theoranta amháin, lena comhaid,
+sainmhíniú ar chríoch agus pointe stoptha. Tógann sé, tugann sé an obair ar
+ais lena fianaise, agus léann an máistir cuain na hathruithe agus síníonn sé
+an tiomantas; críochnaíonn coimisiún amháin an ról. Glaoim féin ar an
+gcúntóir nuair atá faire ina seasamh cheana, go minic ar ríomhaire eile.
+Fiosraíonn sé ceist amháin, tuairiscíonn sé i litir lena fhianaise, agus ní
+athraíonn sé faic. Tógálaí is ea duine acu, a chuirtear amach le jab; finné
+is ea an duine eile, a ghlaoitear isteach taobh leis an bhfaire.</p>
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: Tógann an saor loinge jab amháin a coimisiúnaíodh" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-shipwright.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-shipwright.jpg.webp?v=1797758041" width="800"/></button><figcaption>Tógann an saor loinge jab amháin a coimisiúnaíodh</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Breathnaíonn an cúntóir, meánn sé agus tuairiscíonn sé" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-aide.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-aide.jpg.webp?v=1797758041" width="800"/></button><figcaption>Breathnaíonn an cúntóir, meánn sé agus tuairiscíonn sé</figcaption></figure></div><figcaption class="picture-row-caption">An saor loinge agus an cúntóir, ina bportráidí ó fhómhar 2026, déanta le samhail ghiniúna íomhánna.
+</figcaption></figure>
+<p>Tá saotharlann ag an gcriú freisin: an seomra ina gcuirtear seirbhísí
+áitiúla ag obair agus ina stoptar iad. Ritheann gach deais nó freastalaí
+tástála a theastaíonn ó ghníomhaire tríthi, as radharc, le loga agus bealach
+glan lena stopadh, ionas nach bhfágtar aon rud ag rith ina dhiaidh.</p>
+<figure class="md-figure"><img alt="Saotharlann bhán ar stáisiún spáis: fáinne lonrach plasma in árthach cruinn, deasc rialaithe, leabhair fhisice agus cat ina chodladh." decoding="async" height="540" loading="lazy" src="generated/pages/projects/fleet/lab.jpg.webp?v=1797758041" width="960"/><figcaption>An tsaotharlann, déanta le samhail ghiniúna íomhánna, cosúil leis na portráidí.</figcaption></figure>
+<p>Is tábhachtach an phearsantacht. Is fusa treoir a thabhairt do ghníomhaire a
+bhfuil ainm agus post soiléir aige, agus é a choinneáil leis an bpost sin, ná
+d'uirlis gan ainm. Stop mé ag déanamh portráidí ó shin, ach seasann an pointe.</p>
+<p>Tá Fleet féin príobháideach; tugann an leathanach seo an smaoineamh.</p></section></div>
+
+                <nav class="project-next" aria-label="Tuilleadh tionscadal">
+                    <a class="project-next-card" href="/ga/projects/boron-powder-plasma-sputtering/">
+                        <span class="project-next-picture">
+
+                            <img class="theme-light" src="generated/project-cards/boron-powder-plasma-sputtering.webp?v=1797758041" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                            <img class="theme-dark" src="generated/project-cards/boron-powder-plasma-sputtering-dark.webp?v=1797758041" alt="" width="960" height="600" loading="lazy" decoding="async">
+
+                        </span>
+                        <span class="project-next-words">
+                            <small>An chéad tionscadal eile</small>
+                            <strong>Spriúchadh plasma ar phúdar bóróin</strong>
+                            <span>Foinse spriúchta plasma chun scannáin bhóróin a leagan síos agus chun staidéar in situ a dhéanamh ar dhromchlaí.</span>
+                        </span>
+                    </a>
+                    <a class="project-next-all" href="/ga/projects.html#fleet">Gach tionscadal (17)</a>
+                </nav>
+            </main>
+
+            <aside class="project-rail project-rail--right">
+                <div class="rail-card">
+                    <p class="rail-card-label">Catagóir</p>
+                    <p class="rail-card-value">Bonneagar taighde</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Sonraí</p>
+
+                    <p class="rail-card-label">Tréimhse</p>
+                    <p class="rail-card-value">2026–anois</p>
+
+
+
+                </div>
+
+
+
+
+                <nav class="rail-outline" aria-label="Ar an leathanach seo">
+                    <p class="rail-outline-title">Ar an leathanach seo</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ga/projects/fleet/#conas-a-oibríonn-sé">Conas a oibríonn sé</a></li>
+
+                        <li class="lvl-2"><a href="/ga/projects/fleet/#criú-ní-bosca-uirlisí">Criú, ní bosca uirlisí</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+
+        <div class="project-drawer" id="projectDetailsDrawer" aria-hidden="true">
+            <button class="project-drawer-backdrop" type="button" data-project-drawer-close aria-label="Dún sonraí an tionscadail"></button>
+            <aside class="project-drawer-sheet" role="dialog" aria-modal="true" aria-labelledby="projectDetailsTitle" tabindex="-1">
+                <div class="project-drawer-header">
+                    <h2 id="projectDetailsTitle">Sonraí an tionscadail</h2>
+                    <button class="project-drawer-close" type="button" data-project-drawer-close aria-label="Dún sonraí an tionscadail">&times;</button>
+                </div>
+                <div class="rail-card">
+                    <p class="rail-card-label">Catagóir</p>
+                    <p class="rail-card-value">Bonneagar taighde</p>
+                </div>
+
+                <div class="rail-card rail-card--meta">
+                    <p class="rail-card-label">Sonraí</p>
+
+                    <p class="rail-card-label">Tréimhse</p>
+                    <p class="rail-card-value">2026–anois</p>
+
+
+
+                </div>
+
+
+
+
+                <nav class="rail-outline project-drawer-outline" aria-label="Ar an leathanach seo">
+                    <p class="rail-outline-title">Ar an leathanach seo</p>
+                    <ul>
+
+                        <li class="lvl-2"><a href="/ga/projects/fleet/#conas-a-oibríonn-sé">Conas a oibríonn sé</a></li>
+
+                        <li class="lvl-2"><a href="/ga/projects/fleet/#criú-ní-bosca-uirlisí">Criú, ní bosca uirlisí</a></li>
+
+                    </ul>
+                </nav>
+
+            </aside>
+        </div>
+    </section>
+
+</div>
+
+<footer class="site-footer">
+    <p><a class="site-footer-name" href="/ga/index.html">Arseniy Kuzmin</a>, fisiceoir turgnamhach</p>
+    <p class="site-footer-links">
+        <button class="site-footer-icon" type="button" data-copy-text="arseniy.a.kuzmin" data-copy-domain="gmail.com" data-copy-note="site-footer-note" aria-label="Cóipeáil an seoladh ríomhphoist" title="Cóipeáil an seoladh ríomhphoist"><img src="img/email.svg" alt="" width="30" height="30" loading="lazy"></button>
+        <a class="site-footer-icon" href="https://github.com/queezz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="img/github.svg" alt="" width="30" height="30" loading="lazy"></a>
+        <a class="site-footer-icon" href="https://scholar.google.co.jp/citations?user=pGPepnYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><img class="site-footer-scholar" src="img/google-scholar.svg" alt="" width="32" height="32" loading="lazy"></a>
+    </p>
+    <p class="site-footer-note" id="site-footer-note" aria-live="polite"></p>
+</footer>
+
+<script>
+(function () {
+    var copyButtons = document.querySelectorAll('button[data-copy-text]');
+    copyButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            var text = button.getAttribute('data-copy-text') || '';
+            if (!text) return;
+            // A button that shows no text copies the whole address and says so
+            // in a note: the address is put together only here, on a click.
+            var domain = button.getAttribute('data-copy-domain');
+            if (domain) text = text + '@' + domain;
+            var note = document.getElementById(button.getAttribute('data-copy-note') || '');
+
+            function markCopied() {
+                if (note) note.textContent = ((window.UI_TEXT && window.UI_TEXT.copied) || 'Copied: {text}').replace('{text}', text);
+                button.dataset.copied = 'true';
+                window.setTimeout(function () {
+                    delete button.dataset.copied;
+                }, 1200);
+            }
+
+            function selectButtonText() {
+                if (note) note.textContent = text;
+                if (!window.getSelection || !document.createRange) return;
+                var range = document.createRange();
+                range.selectNodeContents(note || button);
+                var selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            }
+
+            function fallbackCopy() {
+                var textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.left = '-9999px';
+                document.body.appendChild(textarea);
+                textarea.select();
+                var copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (e) {
+                    copied = false;
+                }
+                document.body.removeChild(textarea);
+                if (copied) {
+                    markCopied();
+                } else {
+                    selectButtonText();
+                }
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(markCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    });
+})();
+</script>
+
+
+  <script defer src="scripts/project_detail_ui.js?v=1797758041"></script>
+
+</body>
+
+</html>
