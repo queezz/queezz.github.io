@@ -42,20 +42,21 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Anailíseoir astúcháin Fulcher-α">
     <meta property="og:description" content="Pacáiste oscailte Python a fhaigheann teochtaí rothlacha agus creathúla H₂ agus D₂ ó speictrim Fulcher-α.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-fulcher-alpha-analizer.jpg?v=1797816095">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-fulcher-alpha-analizer.jpg?v=1797823290">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Téann línte speictreacha dearga hidrigine isteach sa ríomhchlár fulcheranalyzer, agus tugann cuar lúbtha trí sheacht bpointe dhá theocht, 750 K agus 4170 K.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797816095">
+    <link rel="stylesheet" href="styles/styles.css?v=1797823290">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797816095" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797823290" />
+    <link rel="stylesheet" href="styles/project.css?v=1797823290" />
 
 </head>
 
@@ -263,7 +264,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797816095"></script>
+    <script src="scripts/scroltotop.js?v=1797823290"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Ar ais go barr" aria-hidden="true">
@@ -276,57 +277,80 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Sonraí</button>
-        <div class="project-shell">
-            <aside class="project-rail project-rail--left">
-                <a class="rail-back" href="/ga/projects.html#fulcher-alpha-analizer">← Gach tionscadal</a>
-                <nav aria-label="Tionscadail">
-                    <ul class="rail-project-list">
+        <div class="rail-page project-frame">
 
-                        <li><a href="/ga/projects/pihti-setup/">Gléas turgnamhach PIHTI</a></li>
 
-                        <li><a href="/ga/projects/laser-diagnostics/">Diagnóisic léasair ar dhromchlaí agus ar phlasma</a></li>
 
-                        <li><a href="/ga/projects/boron-powder-plasma-sputtering/">Spriúchadh plasma ar phúdar bóróin</a></li>
+            <aside class="page-rail" id="page-rail" aria-label="Aimsigh tionscadail" data-all="18 tionscadal" data-of="{shown} as 18 tionscadal" data-of-short="{shown} as 18">
 
-                        <li><a href="/ga/projects/hydrogen-molecule-spectroscopy/">Speictreascópacht mhóilíní hidrigine</a></li>
+                <form class="rail-box" action="/ga/projects.html" method="get" role="search">
+                    <label class="rail-label" for="projectFilter">Aimsigh</label>
+                    <input type="search" id="projectFilter" class="rail-find" name="q" placeholder="Gléas, modh…" autocomplete="off" enterkeyhint="search">
+                    <div class="rail-state">
+                        <a class="rail-count" href="/ga/projects.html#fulcher-alpha-analizer">Gach tionscadal (18)</a>
+                        <button class="rail-clear rail-go" type="submit">Aimsigh</button>
+                    </div>
+                </form>
 
-                        <li><a href="/ga/projects/fulcher-alpha-analizer/" class="is-active" aria-current="page">Anailíseoir astúcháin Fulcher-α</a></li>
+                <nav class="rail-box" aria-labelledby="rail-places">
+                    <p class="rail-label" id="rail-places">Áiteanna</p>
+                    <ul class="rail-places">
 
-                        <li><a href="/ga/projects/plasma-device-control-unit/">Aonad rialaithe do ghléas plasma</a></li>
 
-                        <li><a href="/ga/projects/fleet/">Fleet: gníomhairí IS ar fud mo thaighde</a></li>
+                        <li class="is-open"><a href="/ga/projects.html#place-kyoto">Ollscoil Kyoto<small>2018–anois</small></a>
 
-                        <li><a href="/ga/projects/cell-adhesion-study/">Staidéar ar ghreamú ceall</a></li>
+                            <ul class="rail-place-projects">
 
-                        <li><a href="/ga/projects/echelle-spectrometer-gui/">Próiseáil íomhánna speictriméadair echelle</a></li>
+                                <li><a href="/ga/projects/pihti-setup/">Gléas turgnamhach PIHTI</a></li>
 
-                        <li><a href="/ga/projects/carbon-impurity-flow-lhd/">Sreabhadh eisíontais charbóin in LHD</a></li>
+                                <li><a href="/ga/projects/laser-diagnostics/">Diagnóisic léasair ar dhromchlaí agus ar phlasma</a></li>
 
-                        <li><a href="/ga/projects/quest-permeation-experiments/">Turgnaimh tréscaoilte ar an tokamak QUEST</a></li>
+                                <li><a href="/ga/projects/boron-powder-plasma-sputtering/">Spriúchadh plasma ar phúdar bóróin</a></li>
 
-                        <li><a href="/ga/projects/x-ray-filter-inspection/">Scagaire X-ghathach d&#39;iniúchadh neamhscriosach</a></li>
+                                <li><a href="/ga/projects/hydrogen-molecule-spectroscopy/">Speictreascópacht mhóilíní hidrigine</a></li>
 
-                        <li><a href="/ga/projects/deposition-device/">Gléas sil-leagain W–C</a></li>
+                                <li><a href="/ga/projects/fulcher-alpha-analizer/" aria-current="page">Anailíseoir astúcháin Fulcher-α</a></li>
 
-                        <li><a href="/ga/projects/wc-film-growth-model/">Samhail fáis scannán tungstain–carbóin</a></li>
+                                <li><a href="/ga/projects/plasma-device-control-unit/">Aonad rialaithe do ghléas plasma</a></li>
 
-                        <li><a href="/ga/projects/oxygen-effect-hydrogen-retention/">Tionchar na hocsaigine ar choinneáil hidrigine i ngraifítí</a></li>
+                                <li><a href="/ga/projects/fleet/">Fleet: gníomhairí IS ar fud mo thaighde</a></li>
 
-                        <li><a href="/ga/projects/seawater-desalination-device/">Gléas díshalannaithe sáile</a></li>
+                                <li><a href="/ga/projects/cell-adhesion-study/">Staidéar ar ghreamú ceall</a></li>
 
-                        <li><a href="/ga/projects/oxygen-removal-graphite-wall/">Ocsaigin a bhaint de bhalla graifíte</a></li>
+                            </ul>
 
-                        <li><a href="/ga/projects/hydrogen-retention-tore-supra/">Coinneáil hidrigine i dtíleanna Tore Supra</a></li>
+                        </li>
+
+
+                        <li><a href="/ga/projects.html#place-nifs">An Institiúid Náisiúnta um Eolaíocht an Chomhleá · LHD<small>2017–2018</small></a>
+
+                        </li>
+
+
+                        <li><a href="/ga/projects.html#place-quest">Ollscoil Kyushu · an tokamak QUEST<small>2013–2017</small></a>
+
+                        </li>
+
+
+                        <li><a href="/ga/projects.html#place-industry">Institiúid Taighde na Fisice Teicniúla agus an Uathoibrithe · NIITFA<small>2012–2013</small></a>
+
+                        </li>
+
+
+                        <li><a href="/ga/projects.html#place-mephi">Ollscoil Taighde Náisiúnta Núicléach MEPhI<small>2006–2012</small></a>
+
+                        </li>
 
                     </ul>
                 </nav>
+
             </aside>
 
             <main class="project-main">
                 <div class="project-mobile-actions">
                     <a href="/ga/projects.html#fulcher-alpha-analizer" class="back-link back-link--mobile">← Tionscadail</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Bogearraí anailíse</p><h1 class="project-title">Anailíseoir astúcháin Fulcher-α</h1><p class="project-subtitle">Pacáiste oscailte Python a fhaigheann teochtaí rothlacha agus creathúla H₂ agus D₂ ó speictrim Fulcher-α.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Téann línte speictreacha dearga hidrigine isteach sa ríomhchlár fulcheranalyzer, agus tugann cuar lúbtha trí sheacht bpointe dhá theocht, 750 K agus 4170 K." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fulcher-alpha-analizer.webp?v=1797816095" width="960"/><img alt="Téann línte speictreacha dearga hidrigine isteach sa ríomhchlár fulcheranalyzer, agus tugann cuar lúbtha trí sheacht bpointe dhá theocht, 750 K agus 4170 K." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fulcher-alpha-analizer-dark.webp?v=1797816095" width="960"/><figcaption>Déantar seacht bpointe de sheacht líne a tomhaiseadh i sampla an phacáiste, agus tugann oiriúint le cuid fhuar agus cuid the an dá theocht atá ag na móilíní hidrigine.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Bogearraí anailíse</p><h1 class="project-title">Anailíseoir astúcháin Fulcher-α</h1><p class="project-subtitle">Pacáiste oscailte Python a fhaigheann teochtaí rothlacha agus creathúla H₂ agus D₂ ó speictrim Fulcher-α.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Téann línte speictreacha dearga hidrigine isteach sa ríomhchlár fulcheranalyzer, agus tugann cuar lúbtha trí sheacht bpointe dhá theocht, 750 K agus 4170 K." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fulcher-alpha-analizer.webp?v=1797823290" width="960"/><img alt="Téann línte speictreacha dearga hidrigine isteach sa ríomhchlár fulcheranalyzer, agus tugann cuar lúbtha trí sheacht bpointe dhá theocht, 750 K agus 4170 K." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fulcher-alpha-analizer-dark.webp?v=1797823290" width="960"/><figcaption>Déantar seacht bpointe de sheacht líne a tomhaiseadh i sampla an phacáiste, agus tugann oiriúint le cuid fhuar agus cuid the an dá theocht atá ag na móilíní hidrigine.
 </figcaption></figure><article class="project-body"><p>Astaíonn móilíní hidrigine i bplasma banda de línte dearga, banda Fulcher-α,
 agus insíonn gile na línte seo cé chomh te is atá na móilíní. Déanann an
 pacáiste seo an anailís. Tógann sé breacthaí Boltzmann de dhéine na línte sa
@@ -357,9 +381,9 @@ creathúla H₂ agus D₂) agus seiceálann sí na huimhreacha a fhaigheann sí 
 aghaidh na n-uimhreacha foilsithe. Má athraíonn tairiseach fisiciúil, foirmle
 nó comhad sonraí de thimpiste, teipeann ar na tástálacha. Cuirtear na
 leaganacha a eisítear i gcartlann ar Zenodo le DOI, ionas gur féidir le
-páipéar an cód beacht a d'úsáid sé a lua.</p></section><h2 class="project-section-title" id="gailearaí">Gailearaí</h2><div class="gallery"><figure><button aria-label="Méadaigh: Speictrim Fulcher-α de phlasmaí hidrigine agus deoitéiriam in LHD. Taispeánann na marcanna na línte a úsáideadh san anailís. Sonraí ó Fhíor 5, JQSRT 2021." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/fulcher-spectra-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/fulcher-spectra-lhd.png.webp?v=1797816095" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/fulcher-spectra-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/fulcher-spectra-lhd-dark.png.webp?v=1797816095" width="1600"/></button><figcaption>Speictrim Fulcher-α de phlasmaí hidrigine agus deoitéiriam in LHD. Taispeánann na marcanna na línte a úsáideadh san anailís. Sonraí ó Fhíor 5, JQSRT 2021.
-</figcaption></figure><figure><button aria-label="Méadaigh: Pobail H₂ ó na línte seo, leis an oiriúint dhá theocht a foilsíodh (ceartúchán 2022). Is teochtaí na staide flosctha iad seo; i gcás móilíní sa bhunstaid, tá siad thart ar a dhá oiread chomh hard." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/boltzmann-h2-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-h2-lhd.png.webp?v=1797816095" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/boltzmann-h2-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-h2-lhd-dark.png.webp?v=1797816095" width="1600"/></button><figcaption>Pobail H₂ ó na línte seo, leis an oiriúint dhá theocht a foilsíodh (ceartúchán 2022). Is teochtaí na staide flosctha iad seo; i gcás móilíní sa bhunstaid, tá siad thart ar a dhá oiread chomh hard.
-</figcaption></figure><figure><button aria-label="Méadaigh: Mar an gcéanna do D₂, le línte ó cheithre leibhéal creathaidh." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/boltzmann-d2-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-d2-lhd.png.webp?v=1797816095" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/boltzmann-d2-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-d2-lhd-dark.png.webp?v=1797816095" width="1600"/></button><figcaption>Mar an gcéanna do D₂, le línte ó cheithre leibhéal creathaidh.</figcaption></figure></div></div>
+páipéar an cód beacht a d'úsáid sé a lua.</p></section><h2 class="project-section-title" id="gailearaí">Gailearaí</h2><div class="gallery"><figure><button aria-label="Méadaigh: Speictrim Fulcher-α de phlasmaí hidrigine agus deoitéiriam in LHD. Taispeánann na marcanna na línte a úsáideadh san anailís. Sonraí ó Fhíor 5, JQSRT 2021." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/fulcher-spectra-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/fulcher-spectra-lhd.png.webp?v=1797823290" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/fulcher-spectra-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/fulcher-spectra-lhd-dark.png.webp?v=1797823290" width="1600"/></button><figcaption>Speictrim Fulcher-α de phlasmaí hidrigine agus deoitéiriam in LHD. Taispeánann na marcanna na línte a úsáideadh san anailís. Sonraí ó Fhíor 5, JQSRT 2021.
+</figcaption></figure><figure><button aria-label="Méadaigh: Pobail H₂ ó na línte seo, leis an oiriúint dhá theocht a foilsíodh (ceartúchán 2022). Is teochtaí na staide flosctha iad seo; i gcás móilíní sa bhunstaid, tá siad thart ar a dhá oiread chomh hard." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/boltzmann-h2-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-h2-lhd.png.webp?v=1797823290" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/boltzmann-h2-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-h2-lhd-dark.png.webp?v=1797823290" width="1600"/></button><figcaption>Pobail H₂ ó na línte seo, leis an oiriúint dhá theocht a foilsíodh (ceartúchán 2022). Is teochtaí na staide flosctha iad seo; i gcás móilíní sa bhunstaid, tá siad thart ar a dhá oiread chomh hard.
+</figcaption></figure><figure><button aria-label="Méadaigh: Mar an gcéanna do D₂, le línte ó cheithre leibhéal creathaidh." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/boltzmann-d2-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-d2-lhd.png.webp?v=1797823290" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/boltzmann-d2-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-d2-lhd-dark.png.webp?v=1797823290" width="1600"/></button><figcaption>Mar an gcéanna do D₂, le línte ó cheithre leibhéal creathaidh.</figcaption></figure></div></div>
 
                 
                 <section class="project-end" aria-labelledby="project-end-title">
@@ -383,9 +407,9 @@ páipéar an cód beacht a d'úsáid sé a lua.</p></section><h2 class="project-
                     <a class="project-next-card" href="/ga/projects/plasma-device-control-unit/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/plasma-device-control-unit.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/plasma-device-control-unit.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/plasma-device-control-unit-dark.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/plasma-device-control-unit-dark.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -601,7 +625,7 @@ páipéar an cód beacht a d'úsáid sé a lua.</p></section><h2 class="project-
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797816095"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797823290"></script>
 
 </body>
 

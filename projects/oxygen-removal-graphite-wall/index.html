@@ -41,20 +41,21 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Oxygen Removal from Graphite Wall">
     <meta property="og:description" content="How energetic can cleaning ions be before they start burying the oxygen they are meant to remove? A part of my doctoral work.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-oxygen-removal-graphite-wall.jpg?v=1797816095">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-oxygen-removal-graphite-wall.jpg?v=1797823290">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797816095">
+    <link rel="stylesheet" href="styles/styles.css?v=1797823290">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797816095" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797823290" />
+    <link rel="stylesheet" href="styles/project.css?v=1797823290" />
 
 </head>
 
@@ -262,7 +263,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797816095"></script>
+    <script src="scripts/scroltotop.js?v=1797823290"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -275,57 +276,76 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
-        <div class="project-shell">
-            <aside class="project-rail project-rail--left">
-                <a class="rail-back" href="projects.html#oxygen-removal-graphite-wall">← All projects</a>
-                <nav aria-label="Projects">
-                    <ul class="rail-project-list">
+        <div class="rail-page project-frame">
 
-                        <li><a href="projects/pihti-setup/">PIHTI Experimental Setup</a></li>
 
-                        <li><a href="projects/laser-diagnostics/">Laser Diagnostics of Surfaces and Plasma</a></li>
 
-                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
+            <aside class="page-rail" id="page-rail" aria-label="Find projects" data-all="18 projects" data-of="{shown} of 18 projects" data-of-short="{shown} of 18">
 
-                        <li><a href="projects/hydrogen-molecule-spectroscopy/">Hydrogen Molecule Spectroscopy</a></li>
+                <form class="rail-box" action="projects.html" method="get" role="search">
+                    <label class="rail-label" for="projectFilter">Find</label>
+                    <input type="search" id="projectFilter" class="rail-find" name="q" placeholder="Device, method…" autocomplete="off" enterkeyhint="search">
+                    <div class="rail-state">
+                        <a class="rail-count" href="projects.html#oxygen-removal-graphite-wall">All 18 projects</a>
+                        <button class="rail-clear rail-go" type="submit">Find</button>
+                    </div>
+                </form>
 
-                        <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
+                <nav class="rail-box" aria-labelledby="rail-places">
+                    <p class="rail-label" id="rail-places">Places</p>
+                    <ul class="rail-places">
 
-                        <li><a href="projects/plasma-device-control-unit/">Plasma Device Control Unit</a></li>
 
-                        <li><a href="projects/fleet/">Fleet: AI Agents Across My Research</a></li>
+                        <li><a href="projects.html#place-kyoto">Kyoto University<small>2018–present</small></a>
 
-                        <li><a href="projects/cell-adhesion-study/">Cell Adhesion Study</a></li>
+                        </li>
 
-                        <li><a href="projects/echelle-spectrometer-gui/">Echelle Spectrometer Image Processing</a></li>
 
-                        <li><a href="projects/carbon-impurity-flow-lhd/">Carbon Impurity Flow in LHD</a></li>
+                        <li><a href="projects.html#place-nifs">National Institute for Fusion Science · LHD<small>2017–2018</small></a>
 
-                        <li><a href="projects/quest-permeation-experiments/">Permeation Experiments in QUEST</a></li>
+                        </li>
 
-                        <li><a href="projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
 
-                        <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
+                        <li><a href="projects.html#place-quest">Kyushu University · QUEST tokamak<small>2013–2017</small></a>
 
-                        <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
+                        </li>
 
-                        <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
 
-                        <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
+                        <li><a href="projects.html#place-industry">Research Institute of Technical Physics and Automation · NIITFA<small>2012–2013</small></a>
 
-                        <li><a href="projects/oxygen-removal-graphite-wall/" class="is-active" aria-current="page">Oxygen Removal from Graphite Wall</a></li>
+                        </li>
 
-                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
+
+                        <li class="is-open"><a href="projects.html#place-mephi">National Research Nuclear University MEPhI<small>2006–2012</small></a>
+
+                            <ul class="rail-place-projects">
+
+                                <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
+
+                                <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
+
+                                <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
+
+                                <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
+
+                                <li><a href="projects/oxygen-removal-graphite-wall/" aria-current="page">Oxygen Removal from Graphite Wall</a></li>
+
+                                <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
+
+                            </ul>
+
+                        </li>
 
                     </ul>
                 </nav>
+
             </aside>
 
             <main class="project-main">
                 <div class="project-mobile-actions">
                     <a href="projects.html#oxygen-removal-graphite-wall" class="back-link back-link--mobile">← Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Plasma cleaning</p><h1 class="project-title">Oxygen Removal from Graphite Wall</h1><p class="project-subtitle">Choosing the ion energy for glow-discharge cleaning of a carbon wall.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-removal-graphite-wall.webp?v=1797816095" width="960"/><img alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-removal-graphite-wall-dark.webp?v=1797816095" width="960"/><figcaption>Two processes compete during cleaning. Ions strip the carbon wall layer by layer and the oxygen leaves with it; the same ions also knock oxygen deeper. A 100 eV ion displaces 4–5 atoms, a 400 eV ion at least 11–16, so harsh cleaning is faster but has to strip twice as much. The depths in the drawing are schematic.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Plasma cleaning</p><h1 class="project-title">Oxygen Removal from Graphite Wall</h1><p class="project-subtitle">Choosing the ion energy for glow-discharge cleaning of a carbon wall.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-removal-graphite-wall.webp?v=1797823290" width="960"/><img alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-removal-graphite-wall-dark.webp?v=1797823290" width="960"/><figcaption>Two processes compete during cleaning. Ions strip the carbon wall layer by layer and the oxygen leaves with it; the same ions also knock oxygen deeper. A 100 eV ion displaces 4–5 atoms, a 400 eV ion at least 11–16, so harsh cleaning is faster but has to strip twice as much. The depths in the drawing are schematic.
 </figcaption></figure><article class="project-body"><p>How do you remove oxygen from the first wall of a tokamak? One way is to strip
 the surface with ions from a glow discharge. In my doctoral work I studied this
 cleaning for carbon walls. More energetic ions turned out not to be always
@@ -348,7 +368,7 @@ surface, so a layer of about 500 nm had to be sputtered away. Cleaning with
 sputtered the surface also drove oxygen deeper into the composite by collision
 cascades. The wall was being cleaned and mixed at the same time.</p>
 <p>The practical optimum is a compromise between the sputtering rate, the cleaning
-time, and how far the ions carry the oxygen into the wall.</p></article></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: Oxygen left in carbon-fiber composite during deuterium glow-discharge cleaning, against the thickness sputtered away. The energy of the cleaning ions decides: at high energy they sputter faster, but they also drive oxygen deeper, so a thicker layer must be removed." class="thumb" type="button"><img alt="" data-full="/img/CO2-m.png" decoding="async" height="639" loading="lazy" src="generated/pages/img/CO2-m.png.webp?v=1797816095" width="881"/></button><figcaption>Oxygen left in carbon-fiber composite during deuterium glow-discharge cleaning, against the thickness sputtered away. The energy of the cleaning ions decides: at high energy they sputter faster, but they also drive oxygen deeper, so a thicker layer must be removed.</figcaption></figure></div></div>
+time, and how far the ions carry the oxygen into the wall.</p></article></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: Oxygen left in carbon-fiber composite during deuterium glow-discharge cleaning, against the thickness sputtered away. The energy of the cleaning ions decides: at high energy they sputter faster, but they also drive oxygen deeper, so a thicker layer must be removed." class="thumb" type="button"><img alt="" data-full="/img/CO2-m.png" decoding="async" height="639" loading="lazy" src="generated/pages/img/CO2-m.png.webp?v=1797823290" width="881"/></button><figcaption>Oxygen left in carbon-fiber composite during deuterium glow-discharge cleaning, against the thickness sputtered away. The energy of the cleaning ions decides: at high energy they sputter faster, but they also drive oxygen deeper, so a thicker layer must be removed.</figcaption></figure></div></div>
 
                 
                 <section class="project-end" aria-labelledby="project-end-title">
@@ -368,9 +388,9 @@ time, and how far the ions carry the oxygen into the wall.</p></article></sectio
                     <a class="project-next-card" href="projects/hydrogen-retention-tore-supra/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/hydrogen-retention-tore-supra-dark.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/hydrogen-retention-tore-supra-dark.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -562,7 +582,7 @@ time, and how far the ions carry the oxygen into the wall.</p></article></sectio
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797816095"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797823290"></script>
 
 </body>
 

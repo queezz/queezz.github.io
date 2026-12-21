@@ -41,20 +41,21 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Анализатор излучения полосы Фулчера-α">
     <meta property="og:description" content="Открытый пакет на Python для определения вращательной и колебательной температур H₂ и D₂ по спектрам полосы Фулчера-α.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-fulcher-alpha-analizer.jpg?v=1797816095">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-fulcher-alpha-analizer.jpg?v=1797823290">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Красные спектральные линии водорода поступают в программу fulcheranalyzer, и изогнутая кривая через семь точек даёт две температуры: 750 К и 4170 К.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797816095">
+    <link rel="stylesheet" href="styles/styles.css?v=1797823290">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797816095" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797823290" />
+    <link rel="stylesheet" href="styles/project.css?v=1797823290" />
 
 </head>
 
@@ -262,7 +263,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797816095"></script>
+    <script src="scripts/scroltotop.js?v=1797823290"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Наверх" aria-hidden="true">
@@ -275,57 +276,80 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Подробнее</button>
-        <div class="project-shell">
-            <aside class="project-rail project-rail--left">
-                <a class="rail-back" href="/ru/projects.html#fulcher-alpha-analizer">← Все проекты</a>
-                <nav aria-label="Проекты">
-                    <ul class="rail-project-list">
+        <div class="rail-page project-frame">
 
-                        <li><a href="/ru/projects/pihti-setup/">Экспериментальная установка PIHTI</a></li>
 
-                        <li><a href="/ru/projects/laser-diagnostics/">Лазерная диагностика поверхностей и плазмы</a></li>
 
-                        <li><a href="/ru/projects/boron-powder-plasma-sputtering/">Плазменное распыление порошка бора</a></li>
+            <aside class="page-rail" id="page-rail" aria-label="Поиск проектов" data-all="18 проектов" data-of="{shown} из 18 проектов" data-of-short="{shown} из 18">
 
-                        <li><a href="/ru/projects/hydrogen-molecule-spectroscopy/">Спектроскопия молекул водорода</a></li>
+                <form class="rail-box" action="/ru/projects.html" method="get" role="search">
+                    <label class="rail-label" for="projectFilter">Поиск</label>
+                    <input type="search" id="projectFilter" class="rail-find" name="q" placeholder="Установка, метод…" autocomplete="off" enterkeyhint="search">
+                    <div class="rail-state">
+                        <a class="rail-count" href="/ru/projects.html#fulcher-alpha-analizer">Все проекты: 18</a>
+                        <button class="rail-clear rail-go" type="submit">Поиск</button>
+                    </div>
+                </form>
 
-                        <li><a href="/ru/projects/fulcher-alpha-analizer/" class="is-active" aria-current="page">Анализатор излучения полосы Фулчера-α</a></li>
+                <nav class="rail-box" aria-labelledby="rail-places">
+                    <p class="rail-label" id="rail-places">Места работы</p>
+                    <ul class="rail-places">
 
-                        <li><a href="/ru/projects/plasma-device-control-unit/">Блок управления плазменной установкой</a></li>
 
-                        <li><a href="/ru/projects/fleet/">Fleet: ИИ-агенты в моих исследованиях</a></li>
+                        <li class="is-open"><a href="/ru/projects.html#place-kyoto">Киотский университет<small>2018–н. в.</small></a>
 
-                        <li><a href="/ru/projects/cell-adhesion-study/">Измерение адгезии клеток</a></li>
+                            <ul class="rail-place-projects">
 
-                        <li><a href="/ru/projects/echelle-spectrometer-gui/">Обработка изображений эшелле-спектрометра</a></li>
+                                <li><a href="/ru/projects/pihti-setup/">Экспериментальная установка PIHTI</a></li>
 
-                        <li><a href="/ru/projects/carbon-impurity-flow-lhd/">Потоки углеродной примеси в LHD</a></li>
+                                <li><a href="/ru/projects/laser-diagnostics/">Лазерная диагностика поверхностей и плазмы</a></li>
 
-                        <li><a href="/ru/projects/quest-permeation-experiments/">Эксперименты по проникновению водорода на QUEST</a></li>
+                                <li><a href="/ru/projects/boron-powder-plasma-sputtering/">Плазменное распыление порошка бора</a></li>
 
-                        <li><a href="/ru/projects/x-ray-filter-inspection/">Рентгеновский фильтр для неразрушающего контроля</a></li>
+                                <li><a href="/ru/projects/hydrogen-molecule-spectroscopy/">Спектроскопия молекул водорода</a></li>
 
-                        <li><a href="/ru/projects/deposition-device/">Установка для осаждения плёнок W–C</a></li>
+                                <li><a href="/ru/projects/fulcher-alpha-analizer/" aria-current="page">Анализатор излучения полосы Фулчера-α</a></li>
 
-                        <li><a href="/ru/projects/wc-film-growth-model/">Модель роста плёнок вольфрам–углерод</a></li>
+                                <li><a href="/ru/projects/plasma-device-control-unit/">Блок управления плазменной установкой</a></li>
 
-                        <li><a href="/ru/projects/oxygen-effect-hydrogen-retention/">Влияние кислорода на накопление водорода в графитах</a></li>
+                                <li><a href="/ru/projects/fleet/">Fleet: ИИ-агенты в моих исследованиях</a></li>
 
-                        <li><a href="/ru/projects/seawater-desalination-device/">Опреснитель морской воды</a></li>
+                                <li><a href="/ru/projects/cell-adhesion-study/">Измерение адгезии клеток</a></li>
 
-                        <li><a href="/ru/projects/oxygen-removal-graphite-wall/">Удаление кислорода с графитовой стенки</a></li>
+                            </ul>
 
-                        <li><a href="/ru/projects/hydrogen-retention-tore-supra/">Накопление водорода в плитках Tore Supra</a></li>
+                        </li>
+
+
+                        <li><a href="/ru/projects.html#place-nifs">Национальный институт термоядерного синтеза · LHD<small>2017–2018</small></a>
+
+                        </li>
+
+
+                        <li><a href="/ru/projects.html#place-quest">Университет Кюсю · токамак QUEST<small>2013–2017</small></a>
+
+                        </li>
+
+
+                        <li><a href="/ru/projects.html#place-industry">НИИ технической физики и автоматизации · НИИТФА<small>2012–2013</small></a>
+
+                        </li>
+
+
+                        <li><a href="/ru/projects.html#place-mephi">Национальный исследовательский ядерный университет «МИФИ»<small>2006–2012</small></a>
+
+                        </li>
 
                     </ul>
                 </nav>
+
             </aside>
 
             <main class="project-main">
                 <div class="project-mobile-actions">
                     <a href="/ru/projects.html#fulcher-alpha-analizer" class="back-link back-link--mobile">← Проекты</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Программы для анализа</p><h1 class="project-title">Анализатор излучения полосы Фулчера-α</h1><p class="project-subtitle">Открытый пакет на Python для определения вращательной и колебательной температур H₂ и D₂ по спектрам полосы Фулчера-α.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Красные спектральные линии водорода поступают в программу fulcheranalyzer, и изогнутая кривая через семь точек даёт две температуры: 750 К и 4170 К." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fulcher-alpha-analizer.webp?v=1797816095" width="960"/><img alt="Красные спектральные линии водорода поступают в программу fulcheranalyzer, и изогнутая кривая через семь точек даёт две температуры: 750 К и 4170 К." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fulcher-alpha-analizer-dark.webp?v=1797816095" width="960"/><figcaption>Семь измеренных линий из примера в пакете превращаются в семь точек, а подгонка с холодной и горячей составляющими даёт две температуры молекул водорода.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Программы для анализа</p><h1 class="project-title">Анализатор излучения полосы Фулчера-α</h1><p class="project-subtitle">Открытый пакет на Python для определения вращательной и колебательной температур H₂ и D₂ по спектрам полосы Фулчера-α.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Красные спектральные линии водорода поступают в программу fulcheranalyzer, и изогнутая кривая через семь точек даёт две температуры: 750 К и 4170 К." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fulcher-alpha-analizer.webp?v=1797823290" width="960"/><img alt="Красные спектральные линии водорода поступают в программу fulcheranalyzer, и изогнутая кривая через семь точек даёт две температуры: 750 К и 4170 К." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fulcher-alpha-analizer-dark.webp?v=1797823290" width="960"/><figcaption>Семь измеренных линий из примера в пакете превращаются в семь точек, а подгонка с холодной и горячей составляющими даёт две температуры молекул водорода.
 </figcaption></figure><article class="project-body"><p>Молекулы водорода в плазме испускают полосу красных линий (полосу
 Фулчера-α), и по яркости этих линий можно узнать, насколько горячи молекулы.
 Этот пакет выполняет такой анализ. Он строит больцмановские графики
@@ -355,9 +379,9 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 заселённостях H₂ и D₂), и сверяет полученные числа с опубликованными. Если
 физическая константа, формула или файл данных случайно изменится, тесты не
 пройдут. Выпущенные версии архивируются на Zenodo с DOI, так что статья может
-сослаться ровно на тот код, который в ней использован.</p></section><h2 class="project-section-title" id="галерея">Галерея</h2><div class="gallery"><figure><button aria-label="Увеличить: Спектры полосы Фулчера-α водородной и дейтериевой плазмы в LHD. Метками отмечены линии, использованные в анализе. Данные рис. 5 из JQSRT 2021." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/fulcher-spectra-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/fulcher-spectra-lhd.png.webp?v=1797816095" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/fulcher-spectra-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/fulcher-spectra-lhd-dark.png.webp?v=1797816095" width="1600"/></button><figcaption>Спектры полосы Фулчера-α водородной и дейтериевой плазмы в LHD. Метками отмечены линии, использованные в анализе. Данные рис. 5 из JQSRT 2021.
-</figcaption></figure><figure><button aria-label="Увеличить: Заселённости H₂ по этим линиям с опубликованной двухтемпературной подгонкой (по исправлению к статье, 2022). Это температуры возбуждённого состояния; для молекул в основном состоянии они примерно вдвое выше." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/boltzmann-h2-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-h2-lhd.png.webp?v=1797816095" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/boltzmann-h2-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-h2-lhd-dark.png.webp?v=1797816095" width="1600"/></button><figcaption>Заселённости H₂ по этим линиям с опубликованной двухтемпературной подгонкой (по исправлению к статье, 2022). Это температуры возбуждённого состояния; для молекул в основном состоянии они примерно вдвое выше.
-</figcaption></figure><figure><button aria-label="Увеличить: То же для D₂, с линиями четырёх колебательных уровней." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/boltzmann-d2-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-d2-lhd.png.webp?v=1797816095" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/boltzmann-d2-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-d2-lhd-dark.png.webp?v=1797816095" width="1600"/></button><figcaption>То же для D₂, с линиями четырёх колебательных уровней.</figcaption></figure></div></div>
+сослаться ровно на тот код, который в ней использован.</p></section><h2 class="project-section-title" id="галерея">Галерея</h2><div class="gallery"><figure><button aria-label="Увеличить: Спектры полосы Фулчера-α водородной и дейтериевой плазмы в LHD. Метками отмечены линии, использованные в анализе. Данные рис. 5 из JQSRT 2021." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/fulcher-spectra-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/fulcher-spectra-lhd.png.webp?v=1797823290" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/fulcher-spectra-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/fulcher-spectra-lhd-dark.png.webp?v=1797823290" width="1600"/></button><figcaption>Спектры полосы Фулчера-α водородной и дейтериевой плазмы в LHD. Метками отмечены линии, использованные в анализе. Данные рис. 5 из JQSRT 2021.
+</figcaption></figure><figure><button aria-label="Увеличить: Заселённости H₂ по этим линиям с опубликованной двухтемпературной подгонкой (по исправлению к статье, 2022). Это температуры возбуждённого состояния; для молекул в основном состоянии они примерно вдвое выше." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/boltzmann-h2-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-h2-lhd.png.webp?v=1797823290" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/boltzmann-h2-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-h2-lhd-dark.png.webp?v=1797823290" width="1600"/></button><figcaption>Заселённости H₂ по этим линиям с опубликованной двухтемпературной подгонкой (по исправлению к статье, 2022). Это температуры возбуждённого состояния; для молекул в основном состоянии они примерно вдвое выше.
+</figcaption></figure><figure><button aria-label="Увеличить: То же для D₂, с линиями четырёх колебательных уровней." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/boltzmann-d2-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-d2-lhd.png.webp?v=1797823290" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/boltzmann-d2-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-d2-lhd-dark.png.webp?v=1797823290" width="1600"/></button><figcaption>То же для D₂, с линиями четырёх колебательных уровней.</figcaption></figure></div></div>
 
                 
                 <section class="project-end" aria-labelledby="project-end-title">
@@ -381,9 +405,9 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                     <a class="project-next-card" href="/ru/projects/plasma-device-control-unit/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/plasma-device-control-unit.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/plasma-device-control-unit.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/plasma-device-control-unit-dark.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/plasma-device-control-unit-dark.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -599,7 +623,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797816095"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797823290"></script>
 
 </body>
 

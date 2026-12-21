@@ -41,20 +41,21 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="X-ray Filter for Non-destructive Inspection">
     <meta property="og:description" content="MCNP simulation and patented filter design for radioisotope inspection of annular welded joints.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-x-ray-filter-inspection.jpg?v=1797816095">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-x-ray-filter-inspection.jpg?v=1797823290">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797816095">
+    <link rel="stylesheet" href="styles/styles.css?v=1797823290">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797816095" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797823290" />
+    <link rel="stylesheet" href="styles/project.css?v=1797823290" />
 
 </head>
 
@@ -262,7 +263,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797816095"></script>
+    <script src="scripts/scroltotop.js?v=1797823290"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -275,57 +276,66 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
-        <div class="project-shell">
-            <aside class="project-rail project-rail--left">
-                <a class="rail-back" href="projects.html#x-ray-filter-inspection">← All projects</a>
-                <nav aria-label="Projects">
-                    <ul class="rail-project-list">
+        <div class="rail-page project-frame">
 
-                        <li><a href="projects/pihti-setup/">PIHTI Experimental Setup</a></li>
 
-                        <li><a href="projects/laser-diagnostics/">Laser Diagnostics of Surfaces and Plasma</a></li>
 
-                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
+            <aside class="page-rail" id="page-rail" aria-label="Find projects" data-all="18 projects" data-of="{shown} of 18 projects" data-of-short="{shown} of 18">
 
-                        <li><a href="projects/hydrogen-molecule-spectroscopy/">Hydrogen Molecule Spectroscopy</a></li>
+                <form class="rail-box" action="projects.html" method="get" role="search">
+                    <label class="rail-label" for="projectFilter">Find</label>
+                    <input type="search" id="projectFilter" class="rail-find" name="q" placeholder="Device, method…" autocomplete="off" enterkeyhint="search">
+                    <div class="rail-state">
+                        <a class="rail-count" href="projects.html#x-ray-filter-inspection">All 18 projects</a>
+                        <button class="rail-clear rail-go" type="submit">Find</button>
+                    </div>
+                </form>
 
-                        <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
+                <nav class="rail-box" aria-labelledby="rail-places">
+                    <p class="rail-label" id="rail-places">Places</p>
+                    <ul class="rail-places">
 
-                        <li><a href="projects/plasma-device-control-unit/">Plasma Device Control Unit</a></li>
 
-                        <li><a href="projects/fleet/">Fleet: AI Agents Across My Research</a></li>
+                        <li><a href="projects.html#place-kyoto">Kyoto University<small>2018–present</small></a>
 
-                        <li><a href="projects/cell-adhesion-study/">Cell Adhesion Study</a></li>
+                        </li>
 
-                        <li><a href="projects/echelle-spectrometer-gui/">Echelle Spectrometer Image Processing</a></li>
 
-                        <li><a href="projects/carbon-impurity-flow-lhd/">Carbon Impurity Flow in LHD</a></li>
+                        <li><a href="projects.html#place-nifs">National Institute for Fusion Science · LHD<small>2017–2018</small></a>
 
-                        <li><a href="projects/quest-permeation-experiments/">Permeation Experiments in QUEST</a></li>
+                        </li>
 
-                        <li><a href="projects/x-ray-filter-inspection/" class="is-active" aria-current="page">X-ray Filter for Non-destructive Inspection</a></li>
 
-                        <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
+                        <li><a href="projects.html#place-quest">Kyushu University · QUEST tokamak<small>2013–2017</small></a>
 
-                        <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
+                        </li>
 
-                        <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
 
-                        <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
+                        <li class="is-open"><a href="projects.html#place-industry">Research Institute of Technical Physics and Automation · NIITFA<small>2012–2013</small></a>
 
-                        <li><a href="projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
+                            <ul class="rail-place-projects">
 
-                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
+                                <li><a href="projects/x-ray-filter-inspection/" aria-current="page">X-ray Filter for Non-destructive Inspection</a></li>
+
+                            </ul>
+
+                        </li>
+
+
+                        <li><a href="projects.html#place-mephi">National Research Nuclear University MEPhI<small>2006–2012</small></a>
+
+                        </li>
 
                     </ul>
                 </nav>
+
             </aside>
 
             <main class="project-main">
                 <div class="project-mobile-actions">
                     <a href="projects.html#x-ray-filter-inspection" class="back-link back-link--mobile">← Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Patent</p><h1 class="project-title">X-ray Filter for Non-destructive Inspection</h1><p class="project-subtitle">MCNP simulation and patented filter design for radioisotope inspection of annular welded joints.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/x-ray-filter-inspection.webp?v=1797816095" width="960"/><img alt="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797816095" width="960"/><figcaption>All holes of the filter point at the source, so direct rays reach the detector and scattered rays are stopped. The filter turns during the exposure. The recorded image is drawn after the simulation shown below.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Patent</p><h1 class="project-title">X-ray Filter for Non-destructive Inspection</h1><p class="project-subtitle">MCNP simulation and patented filter design for radioisotope inspection of annular welded joints.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/x-ray-filter-inspection.webp?v=1797823290" width="960"/><img alt="A gamma source inside a tube lights up a ring weld. A turning filter passes the direct rays and stops a stray one; a flaw in the weld appears on the detector as a bright spot." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797823290" width="960"/><figcaption>All holes of the filter point at the source, so direct rays reach the detector and scattered rays are stopped. The filter turns during the exposure. The recorded image is drawn after the simulation shown below.
 </figcaption></figure><article class="project-body"><p>How do you find a tiny defect in a welded joint without cutting the part open?
 At the Research Institute of Technical Physics and Automation
 (NIITFA) I worked on this question for ring-shaped welds, such as those in the
@@ -352,8 +362,8 @@ the scattered background.</p>
 the line profile shows it clearly. In the model, the new filter made it possible
 to detect defects smaller than 0.1 mm.</p>
 <p>The work later became part of Russian patent <a href="https://patents.google.com/patent/RU2530452C1/en?oq=RU2530452C1">RU2530452C1</a>, "Method and apparatus for radioisotope flaw detection of annular weld joints".</p></article></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: Concept of the perforated radiographic filter disk. The hexagonal channels shape the radiation field reaching the detector." class="thumb" type="button"><img alt="" decoding="async" height="555" loading="lazy" src="/img/Xrayfilter.jpg" width="592"/></button><figcaption>Concept of the perforated radiographic filter disk. The hexagonal channels shape the radiation field reaching the detector.
-</figcaption></figure><figure><button aria-label="Enlarge: MCNP geometry used to test the inspection concept: source, fuel pipe, weld, flange, defect, filter, and detector." class="thumb" type="button"><img alt="" data-full="/projects/x-ray-filter-inspection/mcnp-simulation-layout.png" decoding="async" height="784" loading="lazy" src="generated/pages/projects/x-ray-filter-inspection/mcnp-simulation-layout.png.webp?v=1797816095" width="1045"/></button><figcaption>MCNP geometry used to test the inspection concept: source, fuel pipe, weld, flange, defect, filter, and detector.
-</figcaption></figure><figure><button aria-label="Enlarge: Radiographic image calculated with the MCNP model. The artificial defect appears as a small local change in intensity and is also visible in the profile." class="thumb" type="button"><img alt="" data-full="/projects/x-ray-filter-inspection/mcnp-simulation-of-defect-detecton.png" decoding="async" height="2064" loading="lazy" src="generated/pages/projects/x-ray-filter-inspection/mcnp-simulation-of-defect-detecton.png.webp?v=1797816095" width="2752"/></button><figcaption>Radiographic image calculated with the MCNP model. The artificial defect appears as a small local change in intensity and is also visible in the profile.</figcaption></figure></div></div>
+</figcaption></figure><figure><button aria-label="Enlarge: MCNP geometry used to test the inspection concept: source, fuel pipe, weld, flange, defect, filter, and detector." class="thumb" type="button"><img alt="" data-full="/projects/x-ray-filter-inspection/mcnp-simulation-layout.png" decoding="async" height="784" loading="lazy" src="generated/pages/projects/x-ray-filter-inspection/mcnp-simulation-layout.png.webp?v=1797823290" width="1045"/></button><figcaption>MCNP geometry used to test the inspection concept: source, fuel pipe, weld, flange, defect, filter, and detector.
+</figcaption></figure><figure><button aria-label="Enlarge: Radiographic image calculated with the MCNP model. The artificial defect appears as a small local change in intensity and is also visible in the profile." class="thumb" type="button"><img alt="" data-full="/projects/x-ray-filter-inspection/mcnp-simulation-of-defect-detecton.png" decoding="async" height="2064" loading="lazy" src="generated/pages/projects/x-ray-filter-inspection/mcnp-simulation-of-defect-detecton.png.webp?v=1797823290" width="2752"/></button><figcaption>Radiographic image calculated with the MCNP model. The artificial defect appears as a small local change in intensity and is also visible in the profile.</figcaption></figure></div></div>
 
                 
                 <section class="project-end" aria-labelledby="project-end-title">
@@ -371,9 +381,9 @@ to detect defects smaller than 0.1 mm.</p>
                     <a class="project-next-card" href="projects/deposition-device/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/deposition-device.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/deposition-device.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/deposition-device-dark.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/deposition-device-dark.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -553,7 +563,7 @@ to detect defects smaller than 0.1 mm.</p>
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797816095"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797823290"></script>
 
 </body>
 

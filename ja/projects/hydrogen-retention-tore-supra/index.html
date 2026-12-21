@@ -41,20 +41,21 @@
     <meta property="og:locale:alternate" content="ru_RU">
     <meta property="og:title" content="Tore Supraのタイルにおける水素保持">
     <meta property="og:description" content="Tore Supraトカマクの2枚の壁タイルに、どれだけの水素がどの深さまで残っていたか。">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-hydrogen-retention-tore-supra.jpg?v=1797816095">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-hydrogen-retention-tore-supra.jpg?v=1797823290">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Tore Supraトカマクの内壁タイルの断面と深さの目盛り。捕捉された燃料の95 %は表層に集中しており、5 %はタイル全体に深さ9 mmまで広がっている。">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797816095">
+    <link rel="stylesheet" href="styles/styles.css?v=1797823290">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797816095" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797823290" />
+    <link rel="stylesheet" href="styles/project.css?v=1797823290" />
 
 </head>
 
@@ -262,7 +263,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797816095"></script>
+    <script src="scripts/scroltotop.js?v=1797823290"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="ページの先頭へ" aria-hidden="true">
@@ -275,57 +276,76 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">詳細</button>
-        <div class="project-shell">
-            <aside class="project-rail project-rail--left">
-                <a class="rail-back" href="/ja/projects.html#hydrogen-retention-tore-supra">← すべてのプロジェクト</a>
-                <nav aria-label="プロジェクト">
-                    <ul class="rail-project-list">
+        <div class="rail-page project-frame">
 
-                        <li><a href="/ja/projects/pihti-setup/">PIHTI実験装置</a></li>
 
-                        <li><a href="/ja/projects/laser-diagnostics/">表面とプラズマのレーザー計測</a></li>
 
-                        <li><a href="/ja/projects/boron-powder-plasma-sputtering/">ホウ素粉末のプラズマスパッタリング</a></li>
+            <aside class="page-rail" id="page-rail" aria-label="プロジェクトを検索" data-all="18件のプロジェクト" data-of="プロジェクト18件中{shown}件" data-of-short="18件中{shown}件">
 
-                        <li><a href="/ja/projects/hydrogen-molecule-spectroscopy/">水素分子分光</a></li>
+                <form class="rail-box" action="/ja/projects.html" method="get" role="search">
+                    <label class="rail-label" for="projectFilter">検索</label>
+                    <input type="search" id="projectFilter" class="rail-find" name="q" placeholder="装置、手法…" autocomplete="off" enterkeyhint="search">
+                    <div class="rail-state">
+                        <a class="rail-count" href="/ja/projects.html#hydrogen-retention-tore-supra">全18件のプロジェクト</a>
+                        <button class="rail-clear rail-go" type="submit">検索</button>
+                    </div>
+                </form>
 
-                        <li><a href="/ja/projects/fulcher-alpha-analizer/">Fulcher-α発光解析ツール</a></li>
+                <nav class="rail-box" aria-labelledby="rail-places">
+                    <p class="rail-label" id="rail-places">所属先</p>
+                    <ul class="rail-places">
 
-                        <li><a href="/ja/projects/plasma-device-control-unit/">プラズマ装置の制御ユニット</a></li>
 
-                        <li><a href="/ja/projects/fleet/">Fleet：研究を支えるAIエージェント</a></li>
+                        <li><a href="/ja/projects.html#place-kyoto">京都大学<small>2018–現在</small></a>
 
-                        <li><a href="/ja/projects/cell-adhesion-study/">細胞接着力の測定</a></li>
+                        </li>
 
-                        <li><a href="/ja/projects/echelle-spectrometer-gui/">エシェル分光器の画像処理</a></li>
 
-                        <li><a href="/ja/projects/carbon-impurity-flow-lhd/">LHDにおける炭素不純物の流れ</a></li>
+                        <li><a href="/ja/projects.html#place-nifs">核融合科学研究所 · LHD<small>2017–2018</small></a>
 
-                        <li><a href="/ja/projects/quest-permeation-experiments/">QUESTにおける水素透過実験</a></li>
+                        </li>
 
-                        <li><a href="/ja/projects/x-ray-filter-inspection/">非破壊検査用X線フィルタ</a></li>
 
-                        <li><a href="/ja/projects/deposition-device/">W–C膜の成膜装置</a></li>
+                        <li><a href="/ja/projects.html#place-quest">九州大学 · QUESTトカマク<small>2013–2017</small></a>
 
-                        <li><a href="/ja/projects/wc-film-growth-model/">タングステン–炭素膜の成長モデル</a></li>
+                        </li>
 
-                        <li><a href="/ja/projects/oxygen-effect-hydrogen-retention/">黒鉛の水素保持に及ぼす酸素の影響</a></li>
 
-                        <li><a href="/ja/projects/seawater-desalination-device/">海水淡水化装置</a></li>
+                        <li><a href="/ja/projects.html#place-industry">技術物理・自動化研究所（NIITFA）<small>2012–2013</small></a>
 
-                        <li><a href="/ja/projects/oxygen-removal-graphite-wall/">黒鉛壁からの酸素除去</a></li>
+                        </li>
 
-                        <li><a href="/ja/projects/hydrogen-retention-tore-supra/" class="is-active" aria-current="page">Tore Supraのタイルにおける水素保持</a></li>
+
+                        <li class="is-open"><a href="/ja/projects.html#place-mephi">MEPhI（国立研究原子力大学）<small>2006–2012</small></a>
+
+                            <ul class="rail-place-projects">
+
+                                <li><a href="/ja/projects/deposition-device/">W–C膜の成膜装置</a></li>
+
+                                <li><a href="/ja/projects/wc-film-growth-model/">タングステン–炭素膜の成長モデル</a></li>
+
+                                <li><a href="/ja/projects/oxygen-effect-hydrogen-retention/">黒鉛の水素保持に及ぼす酸素の影響</a></li>
+
+                                <li><a href="/ja/projects/seawater-desalination-device/">海水淡水化装置</a></li>
+
+                                <li><a href="/ja/projects/oxygen-removal-graphite-wall/">黒鉛壁からの酸素除去</a></li>
+
+                                <li><a href="/ja/projects/hydrogen-retention-tore-supra/" aria-current="page">Tore Supraのタイルにおける水素保持</a></li>
+
+                            </ul>
+
+                        </li>
 
                     </ul>
                 </nav>
+
             </aside>
 
             <main class="project-main">
                 <div class="project-mobile-actions">
                     <a href="/ja/projects.html#hydrogen-retention-tore-supra" class="back-link back-link--mobile">← プロジェクト</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">材料分析</p><h1 class="project-title">Tore Supraのタイルにおける水素保持</h1><p class="project-subtitle">Tore Supraトカマクの2枚の壁タイルに、どれだけの水素がどの深さまで残っていたか。</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Tore Supraトカマクの内壁タイルの断面と深さの目盛り。捕捉された燃料の95 %は表層に集中しており、5 %はタイル全体に深さ9 mmまで広がっている。" class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797816095" width="960"/><img alt="Tore Supraトカマクの内壁タイルの断面と深さの目盛り。捕捉された燃料の95 %は表層に集中しており、5 %はタイル全体に深さ9 mmまで広がっている。" class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-retention-tore-supra-dark.webp?v=1797816095" width="960"/><figcaption>壁タイルのさまざまな深さから切り出したスライスを加熱し、捕捉されたガスを追い出しました。核融合燃料である重水素の大部分は表面にありましたが、約5 %はバルク中にあり、深さ7.5–9 mmのスライスにさえ含まれていました。プラズマのイオン自体は約100 eVで、数ナノメートル以内で止まります。深さは実際の縮尺で、原子は模式的に描いています。
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">材料分析</p><h1 class="project-title">Tore Supraのタイルにおける水素保持</h1><p class="project-subtitle">Tore Supraトカマクの2枚の壁タイルに、どれだけの水素がどの深さまで残っていたか。</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Tore Supraトカマクの内壁タイルの断面と深さの目盛り。捕捉された燃料の95 %は表層に集中しており、5 %はタイル全体に深さ9 mmまで広がっている。" class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797823290" width="960"/><img alt="Tore Supraトカマクの内壁タイルの断面と深さの目盛り。捕捉された燃料の95 %は表層に集中しており、5 %はタイル全体に深さ9 mmまで広がっている。" class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-retention-tore-supra-dark.webp?v=1797823290" width="960"/><figcaption>壁タイルのさまざまな深さから切り出したスライスを加熱し、捕捉されたガスを追い出しました。核融合燃料である重水素の大部分は表面にありましたが、約5 %はバルク中にあり、深さ7.5–9 mmのスライスにさえ含まれていました。プラズマのイオン自体は約100 eVで、数ナノメートル以内で止まります。深さは実際の縮尺で、原子は模式的に描いています。
 </figcaption></figure><article class="project-body"><p>核融合装置の壁は、水素燃料の一部を取り込んだまま保持します。修士論文では、Tore Supraトカマクの黒鉛タイル2枚の中で、その水素がどこにあるのかを調べました。重水素の大部分は、タイル上の堆積層と最表面層にありました。しかし一部は、黒鉛の中へ数ミリメートルの深さまで拡散していました。表面から7.5–9 mm下で切り出した最も深いスライスにも、重水素が残っていたのです。</p></article></section><section class="project-more"><p>14番と20番のタイルは内側バンパーから取り出したもので、1995年から1999年まで、複数のプラズマ実験キャンペーンの間、装置内にありました。</p>
 <p>プラズマ側から見た結果については、<a href="https://doi.org/10.1016/j.jnucmat.2004.10.160">Tsitrone et al., J. Nucl. Mater. 337–339 (2005) 539</a>を参照してください。最長6分の放電で、壁は飽和する兆しを見せずに重水素を取り込み続けました。</p>
 <h2 id="照射条件のまとめ">照射条件のまとめ</h2>
@@ -371,7 +391,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 <td>6 × 10¹⁷ m⁻² s⁻¹</td>
 </tr>
 </tbody>
-</table></section><h2 class="project-section-title" id="ギャラリー">ギャラリー</h2><div class="gallery"><figure><button aria-label="拡大：Tore Supra（CEA Cadarache）の第一壁と、私たちが調べた2枚のタイル。2008年の私の修士論文に載せた図です。" class="thumb" type="button"><img alt="" data-full="/projects/hydrogen-retention-tore-supra/ToreSupra.png" decoding="async" height="534" loading="lazy" src="generated/pages/projects/hydrogen-retention-tore-supra/ToreSupra.png.webp?v=1797816095" width="673"/></button><figcaption>Tore Supra（CEA Cadarache）の第一壁と、私たちが調べた2枚のタイル。2008年の私の修士論文に載せた図です。
+</table></section><h2 class="project-section-title" id="ギャラリー">ギャラリー</h2><div class="gallery"><figure><button aria-label="拡大：Tore Supra（CEA Cadarache）の第一壁と、私たちが調べた2枚のタイル。2008年の私の修士論文に載せた図です。" class="thumb" type="button"><img alt="" data-full="/projects/hydrogen-retention-tore-supra/ToreSupra.png" decoding="async" height="534" loading="lazy" src="generated/pages/projects/hydrogen-retention-tore-supra/ToreSupra.png.webp?v=1797823290" width="673"/></button><figcaption>Tore Supra（CEA Cadarache）の第一壁と、私たちが調べた2枚のタイル。2008年の私の修士論文に載せた図です。
 </figcaption></figure><figure><button aria-label="拡大：走査電子顕微鏡で見た、タイル上の被膜の細部。" class="thumb" type="button"><img alt="" decoding="async" height="675" loading="lazy" src="/projects/hydrogen-retention-tore-supra/sem_1.jpg" width="483"/></button><figcaption>走査電子顕微鏡で見た、タイル上の被膜の細部。
 </figcaption></figure><figure><button aria-label="拡大：2枚のタイル中の水素（塗りつぶし記号）と重水素（白抜き記号）を、スライスの深さに対して示したもの。表面より下では重水素は約100分の1になりますが、どのスライスにも含まれています。" class="thumb" type="button"><img alt="" decoding="async" height="344" loading="lazy" src="/projects/hydrogen-retention-tore-supra/tds_summary.jpg" width="408"/></button><figcaption>2枚のタイル中の水素（塗りつぶし記号）と重水素（白抜き記号）を、スライスの深さに対して示したもの。表面より下では重水素は約100分の1になりますが、どのスライスにも含まれています。</figcaption></figure></div></div>
 
@@ -395,9 +415,9 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                     <a class="project-next-card" href="/ja/projects/pihti-setup/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/pihti-setup.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/pihti-setup.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/pihti-setup-dark.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/pihti-setup-dark.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -607,7 +627,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797816095"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797823290"></script>
 
 </body>
 

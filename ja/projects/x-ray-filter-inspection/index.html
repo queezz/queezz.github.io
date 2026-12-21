@@ -41,20 +41,21 @@
     <meta property="og:locale:alternate" content="ru_RU">
     <meta property="og:title" content="非破壊検査用X線フィルタ">
     <meta property="og:description" content="放射性同位元素を用いた環状溶接継手の検査のための、MCNPシミュレーションと特許取得済みのフィルタ設計。">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-x-ray-filter-inspection.jpg?v=1797816095">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-x-ray-filter-inspection.jpg?v=1797823290">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="管の内側にあるガンマ線源が環状の溶接部を照らす。回転するフィルタは直接線を通し、散乱線を止める。溶接部の欠陥は検出器上に明るい点として現れる。">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797816095">
+    <link rel="stylesheet" href="styles/styles.css?v=1797823290">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797816095" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797823290" />
+    <link rel="stylesheet" href="styles/project.css?v=1797823290" />
 
 </head>
 
@@ -262,7 +263,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797816095"></script>
+    <script src="scripts/scroltotop.js?v=1797823290"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="ページの先頭へ" aria-hidden="true">
@@ -275,57 +276,66 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">詳細</button>
-        <div class="project-shell">
-            <aside class="project-rail project-rail--left">
-                <a class="rail-back" href="/ja/projects.html#x-ray-filter-inspection">← すべてのプロジェクト</a>
-                <nav aria-label="プロジェクト">
-                    <ul class="rail-project-list">
+        <div class="rail-page project-frame">
 
-                        <li><a href="/ja/projects/pihti-setup/">PIHTI実験装置</a></li>
 
-                        <li><a href="/ja/projects/laser-diagnostics/">表面とプラズマのレーザー計測</a></li>
 
-                        <li><a href="/ja/projects/boron-powder-plasma-sputtering/">ホウ素粉末のプラズマスパッタリング</a></li>
+            <aside class="page-rail" id="page-rail" aria-label="プロジェクトを検索" data-all="18件のプロジェクト" data-of="プロジェクト18件中{shown}件" data-of-short="18件中{shown}件">
 
-                        <li><a href="/ja/projects/hydrogen-molecule-spectroscopy/">水素分子分光</a></li>
+                <form class="rail-box" action="/ja/projects.html" method="get" role="search">
+                    <label class="rail-label" for="projectFilter">検索</label>
+                    <input type="search" id="projectFilter" class="rail-find" name="q" placeholder="装置、手法…" autocomplete="off" enterkeyhint="search">
+                    <div class="rail-state">
+                        <a class="rail-count" href="/ja/projects.html#x-ray-filter-inspection">全18件のプロジェクト</a>
+                        <button class="rail-clear rail-go" type="submit">検索</button>
+                    </div>
+                </form>
 
-                        <li><a href="/ja/projects/fulcher-alpha-analizer/">Fulcher-α発光解析ツール</a></li>
+                <nav class="rail-box" aria-labelledby="rail-places">
+                    <p class="rail-label" id="rail-places">所属先</p>
+                    <ul class="rail-places">
 
-                        <li><a href="/ja/projects/plasma-device-control-unit/">プラズマ装置の制御ユニット</a></li>
 
-                        <li><a href="/ja/projects/fleet/">Fleet：研究を支えるAIエージェント</a></li>
+                        <li><a href="/ja/projects.html#place-kyoto">京都大学<small>2018–現在</small></a>
 
-                        <li><a href="/ja/projects/cell-adhesion-study/">細胞接着力の測定</a></li>
+                        </li>
 
-                        <li><a href="/ja/projects/echelle-spectrometer-gui/">エシェル分光器の画像処理</a></li>
 
-                        <li><a href="/ja/projects/carbon-impurity-flow-lhd/">LHDにおける炭素不純物の流れ</a></li>
+                        <li><a href="/ja/projects.html#place-nifs">核融合科学研究所 · LHD<small>2017–2018</small></a>
 
-                        <li><a href="/ja/projects/quest-permeation-experiments/">QUESTにおける水素透過実験</a></li>
+                        </li>
 
-                        <li><a href="/ja/projects/x-ray-filter-inspection/" class="is-active" aria-current="page">非破壊検査用X線フィルタ</a></li>
 
-                        <li><a href="/ja/projects/deposition-device/">W–C膜の成膜装置</a></li>
+                        <li><a href="/ja/projects.html#place-quest">九州大学 · QUESTトカマク<small>2013–2017</small></a>
 
-                        <li><a href="/ja/projects/wc-film-growth-model/">タングステン–炭素膜の成長モデル</a></li>
+                        </li>
 
-                        <li><a href="/ja/projects/oxygen-effect-hydrogen-retention/">黒鉛の水素保持に及ぼす酸素の影響</a></li>
 
-                        <li><a href="/ja/projects/seawater-desalination-device/">海水淡水化装置</a></li>
+                        <li class="is-open"><a href="/ja/projects.html#place-industry">技術物理・自動化研究所（NIITFA）<small>2012–2013</small></a>
 
-                        <li><a href="/ja/projects/oxygen-removal-graphite-wall/">黒鉛壁からの酸素除去</a></li>
+                            <ul class="rail-place-projects">
 
-                        <li><a href="/ja/projects/hydrogen-retention-tore-supra/">Tore Supraのタイルにおける水素保持</a></li>
+                                <li><a href="/ja/projects/x-ray-filter-inspection/" aria-current="page">非破壊検査用X線フィルタ</a></li>
+
+                            </ul>
+
+                        </li>
+
+
+                        <li><a href="/ja/projects.html#place-mephi">MEPhI（国立研究原子力大学）<small>2006–2012</small></a>
+
+                        </li>
 
                     </ul>
                 </nav>
+
             </aside>
 
             <main class="project-main">
                 <div class="project-mobile-actions">
                     <a href="/ja/projects.html#x-ray-filter-inspection" class="back-link back-link--mobile">← プロジェクト</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">特許</p><h1 class="project-title">非破壊検査用X線フィルタ</h1><p class="project-subtitle">放射性同位元素を用いた環状溶接継手の検査のための、MCNPシミュレーションと特許取得済みのフィルタ設計。</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="管の内側にあるガンマ線源が環状の溶接部を照らす。回転するフィルタは直接線を通し、散乱線を止める。溶接部の欠陥は検出器上に明るい点として現れる。" class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/x-ray-filter-inspection.webp?v=1797816095" width="960"/><img alt="管の内側にあるガンマ線源が環状の溶接部を照らす。回転するフィルタは直接線を通し、散乱線を止める。溶接部の欠陥は検出器上に明るい点として現れる。" class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797816095" width="960"/><figcaption>フィルタの穴はすべて線源の方を向いているので、直接線は検出器に届き、散乱線は遮られます。フィルタは撮影中に回転します。記録された画像は、下に示すシミュレーションをもとに描いたものです。
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">特許</p><h1 class="project-title">非破壊検査用X線フィルタ</h1><p class="project-subtitle">放射性同位元素を用いた環状溶接継手の検査のための、MCNPシミュレーションと特許取得済みのフィルタ設計。</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="管の内側にあるガンマ線源が環状の溶接部を照らす。回転するフィルタは直接線を通し、散乱線を止める。溶接部の欠陥は検出器上に明るい点として現れる。" class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/x-ray-filter-inspection.webp?v=1797823290" width="960"/><img alt="管の内側にあるガンマ線源が環状の溶接部を照らす。回転するフィルタは直接線を通し、散乱線を止める。溶接部の欠陥は検出器上に明るい点として現れる。" class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797823290" width="960"/><figcaption>フィルタの穴はすべて線源の方を向いているので、直接線は検出器に届き、散乱線は遮られます。フィルタは撮影中に回転します。記録された画像は、下に示すシミュレーションをもとに描いたものです。
 </figcaption></figure><article class="project-body"><p>部品を切断せずに、溶接継手の小さな欠陥を見つけるにはどうすればよいでしょうか。技術物理・自動化研究所（NIITFA）で、私は原子炉の燃料集合体にあるような環状の溶接部について、この問題に取り組みました。その成果が、小さな欠陥を見やすくする特許取得済みのフィルタです。</p>
 <p>通常の方法は、放射性同位元素を使ったラジオグラフィです。構造物の内側にガンマ線源を置き、外側に透過してくる放射線を記録します。</p>
 <p>難しいのは配置です。線源ホルダー、管、フランジ、溶接部、検出器、そして周囲の部品が、すべて非常に近接しています。有用な信号は溶接部の情報を運びますが、その密集した金属部品自体も放射線を散乱させます。これがコントラストを下げ、小さな欠陥を見えにくくします。</p>
@@ -333,8 +343,8 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 <p>フィルタは放射線を通さない薄いディスクで、六角形のチャンネルが規則的に並んでいます。撮影中はディスクが回転または揺動するので、検出器には穴のパターンではなく、時間平均が記録されます。狙いは単純です。有用な方向の情報をより多く残し、散乱によるバックグラウンドの一部を抑えることです。</p>
 <p>シミュレーション画像では、欠陥は強度の局所的な変化として現れ、ラインプロファイルにもはっきり表れます。モデルでは、新しいフィルタによって0.1 mmより小さい欠陥を検出できるようになりました。</p>
 <p>この研究はのちに、ロシア特許<a href="https://patents.google.com/patent/RU2530452C1/en?oq=RU2530452C1">RU2530452C1</a>「Method and apparatus for radioisotope flaw detection of annular weld joints」の一部となりました。</p></article></section><h2 class="project-section-title" id="ギャラリー">ギャラリー</h2><div class="gallery"><figure><button aria-label="拡大：穴あきの放射線透過撮影用フィルタディスクの概念図。六角形のチャンネルが、検出器に届く放射線場を整形します。" class="thumb" type="button"><img alt="" decoding="async" height="555" loading="lazy" src="/img/Xrayfilter.jpg" width="592"/></button><figcaption>穴あきの放射線透過撮影用フィルタディスクの概念図。六角形のチャンネルが、検出器に届く放射線場を整形します。
-</figcaption></figure><figure><button aria-label="拡大：検査の考え方を検証するのに使ったMCNPの計算体系。線源、燃料管、溶接部、フランジ、欠陥、フィルタ、検出器。" class="thumb" type="button"><img alt="" data-full="/projects/x-ray-filter-inspection/mcnp-simulation-layout.png" decoding="async" height="784" loading="lazy" src="generated/pages/projects/x-ray-filter-inspection/mcnp-simulation-layout.png.webp?v=1797816095" width="1045"/></button><figcaption>検査の考え方を検証するのに使ったMCNPの計算体系。線源、燃料管、溶接部、フランジ、欠陥、フィルタ、検出器。
-</figcaption></figure><figure><button aria-label="拡大：MCNPモデルで計算した透過画像。人工欠陥は強度の小さな局所的変化として現れ、プロファイルにも見えています。" class="thumb" type="button"><img alt="" data-full="/projects/x-ray-filter-inspection/mcnp-simulation-of-defect-detecton.png" decoding="async" height="2064" loading="lazy" src="generated/pages/projects/x-ray-filter-inspection/mcnp-simulation-of-defect-detecton.png.webp?v=1797816095" width="2752"/></button><figcaption>MCNPモデルで計算した透過画像。人工欠陥は強度の小さな局所的変化として現れ、プロファイルにも見えています。</figcaption></figure></div></div>
+</figcaption></figure><figure><button aria-label="拡大：検査の考え方を検証するのに使ったMCNPの計算体系。線源、燃料管、溶接部、フランジ、欠陥、フィルタ、検出器。" class="thumb" type="button"><img alt="" data-full="/projects/x-ray-filter-inspection/mcnp-simulation-layout.png" decoding="async" height="784" loading="lazy" src="generated/pages/projects/x-ray-filter-inspection/mcnp-simulation-layout.png.webp?v=1797823290" width="1045"/></button><figcaption>検査の考え方を検証するのに使ったMCNPの計算体系。線源、燃料管、溶接部、フランジ、欠陥、フィルタ、検出器。
+</figcaption></figure><figure><button aria-label="拡大：MCNPモデルで計算した透過画像。人工欠陥は強度の小さな局所的変化として現れ、プロファイルにも見えています。" class="thumb" type="button"><img alt="" data-full="/projects/x-ray-filter-inspection/mcnp-simulation-of-defect-detecton.png" decoding="async" height="2064" loading="lazy" src="generated/pages/projects/x-ray-filter-inspection/mcnp-simulation-of-defect-detecton.png.webp?v=1797823290" width="2752"/></button><figcaption>MCNPモデルで計算した透過画像。人工欠陥は強度の小さな局所的変化として現れ、プロファイルにも見えています。</figcaption></figure></div></div>
 
                 
                 <section class="project-end" aria-labelledby="project-end-title">
@@ -352,9 +362,9 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                     <a class="project-next-card" href="/ja/projects/deposition-device/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/deposition-device.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/deposition-device.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/deposition-device-dark.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/deposition-device-dark.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -534,7 +544,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797816095"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797823290"></script>
 
 </body>
 

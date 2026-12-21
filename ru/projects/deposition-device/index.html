@@ -41,20 +41,21 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Установка для осаждения плёнок W–C">
     <meta property="og:description" content="Установка, которая осаждает вольфрам и углерод вместе, единой тонкой плёнкой.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-deposition-device.jpg?v=1797816095">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-deposition-device.jpg?v=1797823290">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Работающая установка для осаждения с раскалённым докрасна нагревателем, а рядом — схема: ионы плазмы выбивают атомы из графитового диска и вольфрамового кольца, и те летят на нагретые образцы.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797816095">
+    <link rel="stylesheet" href="styles/styles.css?v=1797823290">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797816095" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797823290" />
+    <link rel="stylesheet" href="styles/project.css?v=1797823290" />
 
 </head>
 
@@ -262,7 +263,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797816095"></script>
+    <script src="scripts/scroltotop.js?v=1797823290"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Наверх" aria-hidden="true">
@@ -275,57 +276,76 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Подробнее</button>
-        <div class="project-shell">
-            <aside class="project-rail project-rail--left">
-                <a class="rail-back" href="/ru/projects.html#deposition-device">← Все проекты</a>
-                <nav aria-label="Проекты">
-                    <ul class="rail-project-list">
+        <div class="rail-page project-frame">
 
-                        <li><a href="/ru/projects/pihti-setup/">Экспериментальная установка PIHTI</a></li>
 
-                        <li><a href="/ru/projects/laser-diagnostics/">Лазерная диагностика поверхностей и плазмы</a></li>
 
-                        <li><a href="/ru/projects/boron-powder-plasma-sputtering/">Плазменное распыление порошка бора</a></li>
+            <aside class="page-rail" id="page-rail" aria-label="Поиск проектов" data-all="18 проектов" data-of="{shown} из 18 проектов" data-of-short="{shown} из 18">
 
-                        <li><a href="/ru/projects/hydrogen-molecule-spectroscopy/">Спектроскопия молекул водорода</a></li>
+                <form class="rail-box" action="/ru/projects.html" method="get" role="search">
+                    <label class="rail-label" for="projectFilter">Поиск</label>
+                    <input type="search" id="projectFilter" class="rail-find" name="q" placeholder="Установка, метод…" autocomplete="off" enterkeyhint="search">
+                    <div class="rail-state">
+                        <a class="rail-count" href="/ru/projects.html#deposition-device">Все проекты: 18</a>
+                        <button class="rail-clear rail-go" type="submit">Поиск</button>
+                    </div>
+                </form>
 
-                        <li><a href="/ru/projects/fulcher-alpha-analizer/">Анализатор излучения полосы Фулчера-α</a></li>
+                <nav class="rail-box" aria-labelledby="rail-places">
+                    <p class="rail-label" id="rail-places">Места работы</p>
+                    <ul class="rail-places">
 
-                        <li><a href="/ru/projects/plasma-device-control-unit/">Блок управления плазменной установкой</a></li>
 
-                        <li><a href="/ru/projects/fleet/">Fleet: ИИ-агенты в моих исследованиях</a></li>
+                        <li><a href="/ru/projects.html#place-kyoto">Киотский университет<small>2018–н. в.</small></a>
 
-                        <li><a href="/ru/projects/cell-adhesion-study/">Измерение адгезии клеток</a></li>
+                        </li>
 
-                        <li><a href="/ru/projects/echelle-spectrometer-gui/">Обработка изображений эшелле-спектрометра</a></li>
 
-                        <li><a href="/ru/projects/carbon-impurity-flow-lhd/">Потоки углеродной примеси в LHD</a></li>
+                        <li><a href="/ru/projects.html#place-nifs">Национальный институт термоядерного синтеза · LHD<small>2017–2018</small></a>
 
-                        <li><a href="/ru/projects/quest-permeation-experiments/">Эксперименты по проникновению водорода на QUEST</a></li>
+                        </li>
 
-                        <li><a href="/ru/projects/x-ray-filter-inspection/">Рентгеновский фильтр для неразрушающего контроля</a></li>
 
-                        <li><a href="/ru/projects/deposition-device/" class="is-active" aria-current="page">Установка для осаждения плёнок W–C</a></li>
+                        <li><a href="/ru/projects.html#place-quest">Университет Кюсю · токамак QUEST<small>2013–2017</small></a>
 
-                        <li><a href="/ru/projects/wc-film-growth-model/">Модель роста плёнок вольфрам–углерод</a></li>
+                        </li>
 
-                        <li><a href="/ru/projects/oxygen-effect-hydrogen-retention/">Влияние кислорода на накопление водорода в графитах</a></li>
 
-                        <li><a href="/ru/projects/seawater-desalination-device/">Опреснитель морской воды</a></li>
+                        <li><a href="/ru/projects.html#place-industry">НИИ технической физики и автоматизации · НИИТФА<small>2012–2013</small></a>
 
-                        <li><a href="/ru/projects/oxygen-removal-graphite-wall/">Удаление кислорода с графитовой стенки</a></li>
+                        </li>
 
-                        <li><a href="/ru/projects/hydrogen-retention-tore-supra/">Накопление водорода в плитках Tore Supra</a></li>
+
+                        <li class="is-open"><a href="/ru/projects.html#place-mephi">Национальный исследовательский ядерный университет «МИФИ»<small>2006–2012</small></a>
+
+                            <ul class="rail-place-projects">
+
+                                <li><a href="/ru/projects/deposition-device/" aria-current="page">Установка для осаждения плёнок W–C</a></li>
+
+                                <li><a href="/ru/projects/wc-film-growth-model/">Модель роста плёнок вольфрам–углерод</a></li>
+
+                                <li><a href="/ru/projects/oxygen-effect-hydrogen-retention/">Влияние кислорода на накопление водорода в графитах</a></li>
+
+                                <li><a href="/ru/projects/seawater-desalination-device/">Опреснитель морской воды</a></li>
+
+                                <li><a href="/ru/projects/oxygen-removal-graphite-wall/">Удаление кислорода с графитовой стенки</a></li>
+
+                                <li><a href="/ru/projects/hydrogen-retention-tore-supra/">Накопление водорода в плитках Tore Supra</a></li>
+
+                            </ul>
+
+                        </li>
 
                     </ul>
                 </nav>
+
             </aside>
 
             <main class="project-main">
                 <div class="project-mobile-actions">
                     <a href="/ru/projects.html#deposition-device" class="back-link back-link--mobile">← Проекты</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Экспериментальная установка</p><h1 class="project-title">Установка для осаждения плёнок W–C</h1><p class="project-subtitle">Установка, которая осаждает вольфрам и углерод вместе, единой тонкой плёнкой.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Работающая установка для осаждения с раскалённым докрасна нагревателем, а рядом — схема: ионы плазмы выбивают атомы из графитового диска и вольфрамового кольца, и те летят на нагретые образцы." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/deposition-device.webp?v=1797816095" width="960"/><img alt="Работающая установка для осаждения с раскалённым докрасна нагревателем, а рядом — схема: ионы плазмы выбивают атомы из графитового диска и вольфрамового кольца, и те летят на нагретые образцы." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/deposition-device-dark.webp?v=1797816095" width="960"/><figcaption>Установка в работе в 2011 году и то, что происходит внутри. Ионы плазмы выбивают атомы из графитового диска и окружающего его вольфрамового кольца, и те и другие оседают на нагретых образцах единой плёнкой.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Экспериментальная установка</p><h1 class="project-title">Установка для осаждения плёнок W–C</h1><p class="project-subtitle">Установка, которая осаждает вольфрам и углерод вместе, единой тонкой плёнкой.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Работающая установка для осаждения с раскалённым докрасна нагревателем, а рядом — схема: ионы плазмы выбивают атомы из графитового диска и вольфрамового кольца, и те летят на нагретые образцы." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/deposition-device.webp?v=1797823290" width="960"/><img alt="Работающая установка для осаждения с раскалённым докрасна нагревателем, а рядом — схема: ионы плазмы выбивают атомы из графитового диска и вольфрамового кольца, и те летят на нагретые образцы." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/deposition-device-dark.webp?v=1797823290" width="960"/><figcaption>Установка в работе в 2011 году и то, что происходит внутри. Ионы плазмы выбивают атомы из графитового диска и окружающего его вольфрамового кольца, и те и другие оседают на нагретых образцах единой плёнкой.
 </figcaption></figure><article class="project-body"><p>Я сконструировал эту установку, чтобы целенаправленно выращивать смешанные
 плёнки вольфрама и углерода. Термоядерные установки переходили от графитовых
 стенок к вольфраму и бериллию, но в некоторых графит оставался в диверторе,
@@ -372,10 +392,10 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 <li><strong>Плёнки.</strong> Они растут со скоростью 0,04–0,7 нм с⁻¹ в течение 20–200 мин до
   толщины от 20 нм до 2,5 мкм. Во время осаждения образцы обычно находятся при
   450 К, а после него их можно отжигать при температуре до 1200 К.</li>
-</ul></section><h2 class="project-section-title" id="галерея">Галерея</h2><div class="gallery"><figure><button aria-label="Увеличить: CAD-модель установки в разрезе. Графитовый диск (1) и вольфрамовое кольцо (2) обращены к нагретым образцам (3). Накалённый катод (12) находится внизу, в медном корпусе с водяным охлаждением." class="thumb" type="button"><img alt="" data-full="/projects/deposition-device/wc_maker_cad.png" decoding="async" height="710" loading="lazy" src="generated/pages/projects/deposition-device/wc_maker_cad.png.webp?v=1797816095" width="608"/></button><figcaption>CAD-модель установки в разрезе. Графитовый диск (1) и вольфрамовое кольцо (2) обращены к нагретым образцам (3). Накалённый катод (12) находится внизу, в медном корпусе с водяным охлаждением.
+</ul></section><h2 class="project-section-title" id="галерея">Галерея</h2><div class="gallery"><figure><button aria-label="Увеличить: CAD-модель установки в разрезе. Графитовый диск (1) и вольфрамовое кольцо (2) обращены к нагретым образцам (3). Накалённый катод (12) находится внизу, в медном корпусе с водяным охлаждением." class="thumb" type="button"><img alt="" data-full="/projects/deposition-device/wc_maker_cad.png" decoding="async" height="710" loading="lazy" src="generated/pages/projects/deposition-device/wc_maker_cad.png.webp?v=1797823290" width="608"/></button><figcaption>CAD-модель установки в разрезе. Графитовый диск (1) и вольфрамовое кольцо (2) обращены к нагретым образцам (3). Накалённый катод (12) находится внизу, в медном корпусе с водяным охлаждением.
 </figcaption></figure><figure><button aria-label="Увеличить: Установка в работе. Нагреватель образцов светится красным, плазма — фиолетовым." class="thumb" type="button"><img alt="" decoding="async" height="608" loading="lazy" src="/projects/deposition-device/samples_heated.jpg" width="913"/></button><figcaption>Установка в работе. Нагреватель образцов светится красным, плазма — фиолетовым.
-</figcaption></figure><figure><button aria-label="Увеличить: Установка с открытой вакуумной камерой. Мишень — чёрный графитовый диск внутри полированного вольфрамового кольца." class="thumb" type="button"><img alt="" data-full="/projects/deposition-device/vup2-metal.jpg" decoding="async" height="1709" loading="lazy" src="generated/pages/projects/deposition-device/vup2-metal.jpg.webp?v=1797816095" width="1709"/></button><figcaption>Установка с открытой вакуумной камерой. Мишень — чёрный графитовый диск внутри полированного вольфрамового кольца.
-</figcaption></figure><figure><button aria-label="Увеличить: Поверхность плёнки W–C в сканирующем электронном микроскопе, октябрь 2010 года. Масштабная метка — 50 мкм." class="thumb" type="button"><img alt="" data-full="/projects/deposition-device/wc-film.jpg" decoding="async" height="878" loading="lazy" src="generated/pages/projects/deposition-device/wc-film.jpg.webp?v=1797816095" width="1081"/></button><figcaption>Поверхность плёнки W–C в сканирующем электронном микроскопе, октябрь 2010 года. Масштабная метка — 50 мкм.</figcaption></figure></div></div>
+</figcaption></figure><figure><button aria-label="Увеличить: Установка с открытой вакуумной камерой. Мишень — чёрный графитовый диск внутри полированного вольфрамового кольца." class="thumb" type="button"><img alt="" data-full="/projects/deposition-device/vup2-metal.jpg" decoding="async" height="1709" loading="lazy" src="generated/pages/projects/deposition-device/vup2-metal.jpg.webp?v=1797823290" width="1709"/></button><figcaption>Установка с открытой вакуумной камерой. Мишень — чёрный графитовый диск внутри полированного вольфрамового кольца.
+</figcaption></figure><figure><button aria-label="Увеличить: Поверхность плёнки W–C в сканирующем электронном микроскопе, октябрь 2010 года. Масштабная метка — 50 мкм." class="thumb" type="button"><img alt="" data-full="/projects/deposition-device/wc-film.jpg" decoding="async" height="878" loading="lazy" src="generated/pages/projects/deposition-device/wc-film.jpg.webp?v=1797823290" width="1081"/></button><figcaption>Поверхность плёнки W–C в сканирующем электронном микроскопе, октябрь 2010 года. Масштабная метка — 50 мкм.</figcaption></figure></div></div>
 
                 
                 <section class="project-end" aria-labelledby="project-end-title">
@@ -393,9 +413,9 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                     <a class="project-next-card" href="/ru/projects/wc-film-growth-model/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/wc-film-growth-model.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/wc-film-growth-model.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/wc-film-growth-model-dark.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/wc-film-growth-model-dark.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -581,7 +601,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797816095"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797823290"></script>
 
 </body>
 

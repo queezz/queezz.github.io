@@ -41,20 +41,21 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Oxygen Effect on Hydrogen Retention in Graphites">
     <meta property="og:description" content="Small oxygen additions make graphite retain much more hydrogen.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-oxygen-effect-hydrogen-retention.jpg?v=1797816095">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-oxygen-effect-hydrogen-retention.jpg?v=1797823290">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797816095">
+    <link rel="stylesheet" href="styles/styles.css?v=1797823290">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797816095" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797823290" />
+    <link rel="stylesheet" href="styles/project.css?v=1797823290" />
 
 </head>
 
@@ -262,7 +263,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797816095"></script>
+    <script src="scripts/scroltotop.js?v=1797823290"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -275,57 +276,76 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
-        <div class="project-shell">
-            <aside class="project-rail project-rail--left">
-                <a class="rail-back" href="projects.html#oxygen-effect-hydrogen-retention">← All projects</a>
-                <nav aria-label="Projects">
-                    <ul class="rail-project-list">
+        <div class="rail-page project-frame">
 
-                        <li><a href="projects/pihti-setup/">PIHTI Experimental Setup</a></li>
 
-                        <li><a href="projects/laser-diagnostics/">Laser Diagnostics of Surfaces and Plasma</a></li>
 
-                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
+            <aside class="page-rail" id="page-rail" aria-label="Find projects" data-all="18 projects" data-of="{shown} of 18 projects" data-of-short="{shown} of 18">
 
-                        <li><a href="projects/hydrogen-molecule-spectroscopy/">Hydrogen Molecule Spectroscopy</a></li>
+                <form class="rail-box" action="projects.html" method="get" role="search">
+                    <label class="rail-label" for="projectFilter">Find</label>
+                    <input type="search" id="projectFilter" class="rail-find" name="q" placeholder="Device, method…" autocomplete="off" enterkeyhint="search">
+                    <div class="rail-state">
+                        <a class="rail-count" href="projects.html#oxygen-effect-hydrogen-retention">All 18 projects</a>
+                        <button class="rail-clear rail-go" type="submit">Find</button>
+                    </div>
+                </form>
 
-                        <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
+                <nav class="rail-box" aria-labelledby="rail-places">
+                    <p class="rail-label" id="rail-places">Places</p>
+                    <ul class="rail-places">
 
-                        <li><a href="projects/plasma-device-control-unit/">Plasma Device Control Unit</a></li>
 
-                        <li><a href="projects/fleet/">Fleet: AI Agents Across My Research</a></li>
+                        <li><a href="projects.html#place-kyoto">Kyoto University<small>2018–present</small></a>
 
-                        <li><a href="projects/cell-adhesion-study/">Cell Adhesion Study</a></li>
+                        </li>
 
-                        <li><a href="projects/echelle-spectrometer-gui/">Echelle Spectrometer Image Processing</a></li>
 
-                        <li><a href="projects/carbon-impurity-flow-lhd/">Carbon Impurity Flow in LHD</a></li>
+                        <li><a href="projects.html#place-nifs">National Institute for Fusion Science · LHD<small>2017–2018</small></a>
 
-                        <li><a href="projects/quest-permeation-experiments/">Permeation Experiments in QUEST</a></li>
+                        </li>
 
-                        <li><a href="projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
 
-                        <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
+                        <li><a href="projects.html#place-quest">Kyushu University · QUEST tokamak<small>2013–2017</small></a>
 
-                        <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
+                        </li>
 
-                        <li><a href="projects/oxygen-effect-hydrogen-retention/" class="is-active" aria-current="page">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
 
-                        <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
+                        <li><a href="projects.html#place-industry">Research Institute of Technical Physics and Automation · NIITFA<small>2012–2013</small></a>
 
-                        <li><a href="projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
+                        </li>
 
-                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
+
+                        <li class="is-open"><a href="projects.html#place-mephi">National Research Nuclear University MEPhI<small>2006–2012</small></a>
+
+                            <ul class="rail-place-projects">
+
+                                <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
+
+                                <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
+
+                                <li><a href="projects/oxygen-effect-hydrogen-retention/" aria-current="page">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
+
+                                <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
+
+                                <li><a href="projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
+
+                                <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
+
+                            </ul>
+
+                        </li>
 
                     </ul>
                 </nav>
+
             </aside>
 
             <main class="project-main">
                 <div class="project-mobile-actions">
                     <a href="projects.html#oxygen-effect-hydrogen-retention" class="back-link back-link--mobile">← Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Retention study</p><h1 class="project-title">Oxygen Effect on Hydrogen Retention in Graphites</h1><p class="project-subtitle">Small oxygen additions make graphite retain much more hydrogen.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-effect-hydrogen-retention.webp?v=1797816095" width="960"/><img alt="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-effect-hydrogen-retention-dark.webp?v=1797816095" width="960"/><figcaption>The same carbon-fiber composite after pure deuterium plasma and after plasma with 4.3 % oxygen. With 100 eV ions the oxygen raises the trapped deuterium about five times; at 800 eV, about 1.6 times. The positions of the trapped atoms are schematic.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Retention study</p><h1 class="project-title">Oxygen Effect on Hydrogen Retention in Graphites</h1><p class="project-subtitle">Small oxygen additions make graphite retain much more hydrogen.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-effect-hydrogen-retention.webp?v=1797823290" width="960"/><img alt="The same graphite under hydrogen plasma, and under plasma with 4.3 % oxygen, where five times more hydrogen is trapped between the carbon layers." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-effect-hydrogen-retention-dark.webp?v=1797823290" width="960"/><figcaption>The same carbon-fiber composite after pure deuterium plasma and after plasma with 4.3 % oxygen. With 100 eV ions the oxygen raises the trapped deuterium about five times; at 800 eV, about 1.6 times. The positions of the trapped atoms are schematic.
 </figcaption></figure><article class="project-body"><p>There is oxygen in the carbon wall of a tokamak such as Tore Supra. It comes
 from residual water, oxides, leaks and the history of the wall. Once a hydrogen
 plasma touches that wall, the problem is no longer hydrogen on clean graphite.</p>
@@ -370,9 +390,9 @@ hydrogen inventory problem.</p></article></section><h2 class="project-section-ti
                     <a class="project-next-card" href="projects/seawater-desalination-device/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/seawater-desalination-device.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/seawater-desalination-device.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/seawater-desalination-device-dark.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/seawater-desalination-device-dark.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -564,7 +584,7 @@ hydrogen inventory problem.</p></article></section><h2 class="project-section-ti
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797816095"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797823290"></script>
 
 </body>
 

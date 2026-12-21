@@ -41,20 +41,21 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Накопление водорода в плитках Tore Supra">
     <meta property="og:description" content="Сколько водорода осталось в двух плитках стенки токамака Tore Supra и как глубоко он проник.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-hydrogen-retention-tore-supra.jpg?v=1797816095">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-hydrogen-retention-tore-supra.jpg?v=1797823290">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Плитка с внутренней стенки токамака Tore Supra в разрезе, со шкалой глубины: 95 % захваченного топлива сосредоточено в поверхностном слое, а 5 % распределено по плитке на глубину до 9 мм.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797816095">
+    <link rel="stylesheet" href="styles/styles.css?v=1797823290">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797816095" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797823290" />
+    <link rel="stylesheet" href="styles/project.css?v=1797823290" />
 
 </head>
 
@@ -262,7 +263,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797816095"></script>
+    <script src="scripts/scroltotop.js?v=1797823290"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Наверх" aria-hidden="true">
@@ -275,57 +276,76 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Подробнее</button>
-        <div class="project-shell">
-            <aside class="project-rail project-rail--left">
-                <a class="rail-back" href="/ru/projects.html#hydrogen-retention-tore-supra">← Все проекты</a>
-                <nav aria-label="Проекты">
-                    <ul class="rail-project-list">
+        <div class="rail-page project-frame">
 
-                        <li><a href="/ru/projects/pihti-setup/">Экспериментальная установка PIHTI</a></li>
 
-                        <li><a href="/ru/projects/laser-diagnostics/">Лазерная диагностика поверхностей и плазмы</a></li>
 
-                        <li><a href="/ru/projects/boron-powder-plasma-sputtering/">Плазменное распыление порошка бора</a></li>
+            <aside class="page-rail" id="page-rail" aria-label="Поиск проектов" data-all="18 проектов" data-of="{shown} из 18 проектов" data-of-short="{shown} из 18">
 
-                        <li><a href="/ru/projects/hydrogen-molecule-spectroscopy/">Спектроскопия молекул водорода</a></li>
+                <form class="rail-box" action="/ru/projects.html" method="get" role="search">
+                    <label class="rail-label" for="projectFilter">Поиск</label>
+                    <input type="search" id="projectFilter" class="rail-find" name="q" placeholder="Установка, метод…" autocomplete="off" enterkeyhint="search">
+                    <div class="rail-state">
+                        <a class="rail-count" href="/ru/projects.html#hydrogen-retention-tore-supra">Все проекты: 18</a>
+                        <button class="rail-clear rail-go" type="submit">Поиск</button>
+                    </div>
+                </form>
 
-                        <li><a href="/ru/projects/fulcher-alpha-analizer/">Анализатор излучения полосы Фулчера-α</a></li>
+                <nav class="rail-box" aria-labelledby="rail-places">
+                    <p class="rail-label" id="rail-places">Места работы</p>
+                    <ul class="rail-places">
 
-                        <li><a href="/ru/projects/plasma-device-control-unit/">Блок управления плазменной установкой</a></li>
 
-                        <li><a href="/ru/projects/fleet/">Fleet: ИИ-агенты в моих исследованиях</a></li>
+                        <li><a href="/ru/projects.html#place-kyoto">Киотский университет<small>2018–н. в.</small></a>
 
-                        <li><a href="/ru/projects/cell-adhesion-study/">Измерение адгезии клеток</a></li>
+                        </li>
 
-                        <li><a href="/ru/projects/echelle-spectrometer-gui/">Обработка изображений эшелле-спектрометра</a></li>
 
-                        <li><a href="/ru/projects/carbon-impurity-flow-lhd/">Потоки углеродной примеси в LHD</a></li>
+                        <li><a href="/ru/projects.html#place-nifs">Национальный институт термоядерного синтеза · LHD<small>2017–2018</small></a>
 
-                        <li><a href="/ru/projects/quest-permeation-experiments/">Эксперименты по проникновению водорода на QUEST</a></li>
+                        </li>
 
-                        <li><a href="/ru/projects/x-ray-filter-inspection/">Рентгеновский фильтр для неразрушающего контроля</a></li>
 
-                        <li><a href="/ru/projects/deposition-device/">Установка для осаждения плёнок W–C</a></li>
+                        <li><a href="/ru/projects.html#place-quest">Университет Кюсю · токамак QUEST<small>2013–2017</small></a>
 
-                        <li><a href="/ru/projects/wc-film-growth-model/">Модель роста плёнок вольфрам–углерод</a></li>
+                        </li>
 
-                        <li><a href="/ru/projects/oxygen-effect-hydrogen-retention/">Влияние кислорода на накопление водорода в графитах</a></li>
 
-                        <li><a href="/ru/projects/seawater-desalination-device/">Опреснитель морской воды</a></li>
+                        <li><a href="/ru/projects.html#place-industry">НИИ технической физики и автоматизации · НИИТФА<small>2012–2013</small></a>
 
-                        <li><a href="/ru/projects/oxygen-removal-graphite-wall/">Удаление кислорода с графитовой стенки</a></li>
+                        </li>
 
-                        <li><a href="/ru/projects/hydrogen-retention-tore-supra/" class="is-active" aria-current="page">Накопление водорода в плитках Tore Supra</a></li>
+
+                        <li class="is-open"><a href="/ru/projects.html#place-mephi">Национальный исследовательский ядерный университет «МИФИ»<small>2006–2012</small></a>
+
+                            <ul class="rail-place-projects">
+
+                                <li><a href="/ru/projects/deposition-device/">Установка для осаждения плёнок W–C</a></li>
+
+                                <li><a href="/ru/projects/wc-film-growth-model/">Модель роста плёнок вольфрам–углерод</a></li>
+
+                                <li><a href="/ru/projects/oxygen-effect-hydrogen-retention/">Влияние кислорода на накопление водорода в графитах</a></li>
+
+                                <li><a href="/ru/projects/seawater-desalination-device/">Опреснитель морской воды</a></li>
+
+                                <li><a href="/ru/projects/oxygen-removal-graphite-wall/">Удаление кислорода с графитовой стенки</a></li>
+
+                                <li><a href="/ru/projects/hydrogen-retention-tore-supra/" aria-current="page">Накопление водорода в плитках Tore Supra</a></li>
+
+                            </ul>
+
+                        </li>
 
                     </ul>
                 </nav>
+
             </aside>
 
             <main class="project-main">
                 <div class="project-mobile-actions">
                     <a href="/ru/projects.html#hydrogen-retention-tore-supra" class="back-link back-link--mobile">← Проекты</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Анализ материалов</p><h1 class="project-title">Накопление водорода в плитках Tore Supra</h1><p class="project-subtitle">Сколько водорода осталось в двух плитках стенки токамака Tore Supra и как глубоко он проник.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Плитка с внутренней стенки токамака Tore Supra в разрезе, со шкалой глубины: 95 % захваченного топлива сосредоточено в поверхностном слое, а 5 % распределено по плитке на глубину до 9 мм." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797816095" width="960"/><img alt="Плитка с внутренней стенки токамака Tore Supra в разрезе, со шкалой глубины: 95 % захваченного топлива сосредоточено в поверхностном слое, а 5 % распределено по плитке на глубину до 9 мм." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-retention-tore-supra-dark.webp?v=1797816095" width="960"/><figcaption>Срезы, взятые с разной глубины плиток стенки, нагревали, чтобы выгнать захваченный газ. Большая часть дейтерия — термоядерного топлива — находилась у поверхности, но около 5 % было в объёме, и даже срез с глубины 7,5–9 мм содержал его. Сами ионы плазмы с энергией около 100 эВ тормозятся на глубине нескольких нанометров. Глубина показана в масштабе, атомы — схематично.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Анализ материалов</p><h1 class="project-title">Накопление водорода в плитках Tore Supra</h1><p class="project-subtitle">Сколько водорода осталось в двух плитках стенки токамака Tore Supra и как глубоко он проник.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Плитка с внутренней стенки токамака Tore Supra в разрезе, со шкалой глубины: 95 % захваченного топлива сосредоточено в поверхностном слое, а 5 % распределено по плитке на глубину до 9 мм." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797823290" width="960"/><img alt="Плитка с внутренней стенки токамака Tore Supra в разрезе, со шкалой глубины: 95 % захваченного топлива сосредоточено в поверхностном слое, а 5 % распределено по плитке на глубину до 9 мм." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/hydrogen-retention-tore-supra-dark.webp?v=1797823290" width="960"/><figcaption>Срезы, взятые с разной глубины плиток стенки, нагревали, чтобы выгнать захваченный газ. Большая часть дейтерия — термоядерного топлива — находилась у поверхности, но около 5 % было в объёме, и даже срез с глубины 7,5–9 мм содержал его. Сами ионы плазмы с энергией около 100 эВ тормозятся на глубине нескольких нанометров. Глубина показана в масштабе, атомы — схематично.
 </figcaption></figure><article class="project-body"><p>Стенка термоядерной установки удерживает часть водородного топлива. Для
 магистерской диссертации я искал его в двух графитовых плитках токамака Tore
 Supra. Большая часть дейтерия находилась в отложениях на плитках и в верхнем
@@ -378,7 +398,7 @@ Supra. Большая часть дейтерия находилась в отл
 <td>6 × 10¹⁷ м⁻² с⁻¹</td>
 </tr>
 </tbody>
-</table></section><h2 class="project-section-title" id="галерея">Галерея</h2><div class="gallery"><figure><button aria-label="Увеличить: Первая стенка Tore Supra (CEA Cadarache) и две изученные нами плитки — так, как они показаны в моей магистерской диссертации 2008 года." class="thumb" type="button"><img alt="" data-full="/projects/hydrogen-retention-tore-supra/ToreSupra.png" decoding="async" height="534" loading="lazy" src="generated/pages/projects/hydrogen-retention-tore-supra/ToreSupra.png.webp?v=1797816095" width="673"/></button><figcaption>Первая стенка Tore Supra (CEA Cadarache) и две изученные нами плитки — так, как они показаны в моей магистерской диссертации 2008 года.
+</table></section><h2 class="project-section-title" id="галерея">Галерея</h2><div class="gallery"><figure><button aria-label="Увеличить: Первая стенка Tore Supra (CEA Cadarache) и две изученные нами плитки — так, как они показаны в моей магистерской диссертации 2008 года." class="thumb" type="button"><img alt="" data-full="/projects/hydrogen-retention-tore-supra/ToreSupra.png" decoding="async" height="534" loading="lazy" src="generated/pages/projects/hydrogen-retention-tore-supra/ToreSupra.png.webp?v=1797823290" width="673"/></button><figcaption>Первая стенка Tore Supra (CEA Cadarache) и две изученные нами плитки — так, как они показаны в моей магистерской диссертации 2008 года.
 </figcaption></figure><figure><button aria-label="Увеличить: Фрагмент покрытия на плитке в сканирующем электронном микроскопе." class="thumb" type="button"><img alt="" decoding="async" height="675" loading="lazy" src="/projects/hydrogen-retention-tore-supra/sem_1.jpg" width="483"/></button><figcaption>Фрагмент покрытия на плитке в сканирующем электронном микроскопе.
 </figcaption></figure><figure><button aria-label="Увеличить: Водород (закрашенные символы) и дейтерий (пустые символы) в двух плитках в зависимости от глубины среза. Под поверхностью дейтерия примерно в сто раз меньше, но он есть в каждом срезе." class="thumb" type="button"><img alt="" decoding="async" height="344" loading="lazy" src="/projects/hydrogen-retention-tore-supra/tds_summary.jpg" width="408"/></button><figcaption>Водород (закрашенные символы) и дейтерий (пустые символы) в двух плитках в зависимости от глубины среза. Под поверхностью дейтерия примерно в сто раз меньше, но он есть в каждом срезе.</figcaption></figure></div></div>
 
@@ -402,9 +422,9 @@ Supra. Большая часть дейтерия находилась в отл
                     <a class="project-next-card" href="/ru/projects/pihti-setup/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/pihti-setup.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/pihti-setup.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/pihti-setup-dark.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/pihti-setup-dark.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -614,7 +634,7 @@ Supra. Большая часть дейтерия находилась в отл
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797816095"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797823290"></script>
 
 </body>
 

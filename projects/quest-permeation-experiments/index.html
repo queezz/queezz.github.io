@@ -41,20 +41,21 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Permeation Experiments in QUEST">
     <meta property="og:description" content="Hydrogen flux measurements with membrane probes in the QUEST tokamak.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-quest-permeation-experiments.jpg?v=1797816095">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-quest-permeation-experiments.jpg?v=1797823290">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="The author inside the QUEST vacuum vessel, the tokamak in section with its wall probes, and a probe that counts the hydrogen atoms passing through its membrane.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797816095">
+    <link rel="stylesheet" href="styles/styles.css?v=1797823290">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797816095" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797823290" />
+    <link rel="stylesheet" href="styles/project.css?v=1797823290" />
 
 </head>
 
@@ -262,7 +263,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797816095"></script>
+    <script src="scripts/scroltotop.js?v=1797823290"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -275,57 +276,66 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
-        <div class="project-shell">
-            <aside class="project-rail project-rail--left">
-                <a class="rail-back" href="projects.html#quest-permeation-experiments">← All projects</a>
-                <nav aria-label="Projects">
-                    <ul class="rail-project-list">
+        <div class="rail-page project-frame">
 
-                        <li><a href="projects/pihti-setup/">PIHTI Experimental Setup</a></li>
 
-                        <li><a href="projects/laser-diagnostics/">Laser Diagnostics of Surfaces and Plasma</a></li>
 
-                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
+            <aside class="page-rail" id="page-rail" aria-label="Find projects" data-all="18 projects" data-of="{shown} of 18 projects" data-of-short="{shown} of 18">
 
-                        <li><a href="projects/hydrogen-molecule-spectroscopy/">Hydrogen Molecule Spectroscopy</a></li>
+                <form class="rail-box" action="projects.html" method="get" role="search">
+                    <label class="rail-label" for="projectFilter">Find</label>
+                    <input type="search" id="projectFilter" class="rail-find" name="q" placeholder="Device, method…" autocomplete="off" enterkeyhint="search">
+                    <div class="rail-state">
+                        <a class="rail-count" href="projects.html#quest-permeation-experiments">All 18 projects</a>
+                        <button class="rail-clear rail-go" type="submit">Find</button>
+                    </div>
+                </form>
 
-                        <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
+                <nav class="rail-box" aria-labelledby="rail-places">
+                    <p class="rail-label" id="rail-places">Places</p>
+                    <ul class="rail-places">
 
-                        <li><a href="projects/plasma-device-control-unit/">Plasma Device Control Unit</a></li>
 
-                        <li><a href="projects/fleet/">Fleet: AI Agents Across My Research</a></li>
+                        <li><a href="projects.html#place-kyoto">Kyoto University<small>2018–present</small></a>
 
-                        <li><a href="projects/cell-adhesion-study/">Cell Adhesion Study</a></li>
+                        </li>
 
-                        <li><a href="projects/echelle-spectrometer-gui/">Echelle Spectrometer Image Processing</a></li>
 
-                        <li><a href="projects/carbon-impurity-flow-lhd/">Carbon Impurity Flow in LHD</a></li>
+                        <li><a href="projects.html#place-nifs">National Institute for Fusion Science · LHD<small>2017–2018</small></a>
 
-                        <li><a href="projects/quest-permeation-experiments/" class="is-active" aria-current="page">Permeation Experiments in QUEST</a></li>
+                        </li>
 
-                        <li><a href="projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
 
-                        <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
+                        <li class="is-open"><a href="projects.html#place-quest">Kyushu University · QUEST tokamak<small>2013–2017</small></a>
 
-                        <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
+                            <ul class="rail-place-projects">
 
-                        <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
+                                <li><a href="projects/quest-permeation-experiments/" aria-current="page">Permeation Experiments in QUEST</a></li>
 
-                        <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
+                            </ul>
 
-                        <li><a href="projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
+                        </li>
 
-                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
+
+                        <li><a href="projects.html#place-industry">Research Institute of Technical Physics and Automation · NIITFA<small>2012–2013</small></a>
+
+                        </li>
+
+
+                        <li><a href="projects.html#place-mephi">National Research Nuclear University MEPhI<small>2006–2012</small></a>
+
+                        </li>
 
                     </ul>
                 </nav>
+
             </aside>
 
             <main class="project-main">
                 <div class="project-mobile-actions">
                     <a href="projects.html#quest-permeation-experiments" class="back-link back-link--mobile">← Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Tokamak diagnostic</p><h1 class="project-title">Permeation Experiments in QUEST</h1><p class="project-subtitle">Measuring the atomic and ionic hydrogen flux that reaches the walls of a steady-state tokamak.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="The author inside the QUEST vacuum vessel, the tokamak in section with its wall probes, and a probe that counts the hydrogen atoms passing through its membrane." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/quest-permeation-experiments.webp?v=1797816095" width="960"/><img alt="The author inside the QUEST vacuum vessel, the tokamak in section with its wall probes, and a probe that counts the hydrogen atoms passing through its membrane." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/quest-permeation-experiments-dark.webp?v=1797816095" width="960"/><figcaption>Membrane probes in the wall of QUEST catch the hydrogen that reaches it. Left: inside the vessel in 2014, during the installation of a probe. Vessel and probe positions are drawn to scale.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Tokamak diagnostic</p><h1 class="project-title">Permeation Experiments in QUEST</h1><p class="project-subtitle">Measuring the atomic and ionic hydrogen flux that reaches the walls of a steady-state tokamak.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="The author inside the QUEST vacuum vessel, the tokamak in section with its wall probes, and a probe that counts the hydrogen atoms passing through its membrane." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/quest-permeation-experiments.webp?v=1797823290" width="960"/><img alt="The author inside the QUEST vacuum vessel, the tokamak in section with its wall probes, and a probe that counts the hydrogen atoms passing through its membrane." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/quest-permeation-experiments-dark.webp?v=1797823290" width="960"/><figcaption>Membrane probes in the wall of QUEST catch the hydrogen that reaches it. Left: inside the vessel in 2014, during the installation of a probe. Vessel and probe positions are drawn to scale.
 </figcaption></figure><article class="project-body"><p>From 2013 to 2017 I was a member of the QUEST spherical tokamak team at
 Kyushu University. My work there was about one question: how much hydrogen is
 the wall really taking in, and where? To answer it I used permeation membrane
@@ -377,7 +387,7 @@ one head: a monitor for both the atomic and the ionic hydrogen flux to
 plasma-facing components. It covers fluxes from 10¹⁶ to more than
 10²⁰ H m⁻² s⁻¹ with a 0.1–0.5 s response. A preparation chamber cleans the
 membrane with argon plasma, and visible spectroscopy gives an absolute
-calibration.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: Inside the QUEST vacuum vessel." class="thumb" type="button"><img alt="" data-full="/projects/quest-permeation-experiments/quest-vessel-2014.jpg" decoding="async" height="1067" loading="lazy" src="generated/pages/projects/quest-permeation-experiments/quest-vessel-2014.jpg.webp?v=1797816095" width="1600"/></button><figcaption>Inside the QUEST vacuum vessel.</figcaption></figure></div></div>
+calibration.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: Inside the QUEST vacuum vessel." class="thumb" type="button"><img alt="" data-full="/projects/quest-permeation-experiments/quest-vessel-2014.jpg" decoding="async" height="1067" loading="lazy" src="generated/pages/projects/quest-permeation-experiments/quest-vessel-2014.jpg.webp?v=1797823290" width="1600"/></button><figcaption>Inside the QUEST vacuum vessel.</figcaption></figure></div></div>
 
                 
                 <section class="project-end" aria-labelledby="project-end-title">
@@ -417,9 +427,9 @@ calibration.</p></section><h2 class="project-section-title" id="gallery">Gallery
                     <a class="project-next-card" href="projects/x-ray-filter-inspection/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/x-ray-filter-inspection.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/x-ray-filter-inspection.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -735,7 +745,7 @@ calibration.</p></section><h2 class="project-section-title" id="gallery">Gallery
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797816095"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797823290"></script>
 
 </body>
 

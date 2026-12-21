@@ -41,20 +41,21 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Echelle Spectrometer Image Processing">
     <meta property="og:description" content="Open PyQt toolchain that turns 2D echelle images into calibrated LHD spectra.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-echelle-spectrometer-gui.jpg?v=1797816095">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-echelle-spectrometer-gui.jpg?v=1797823290">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797816095">
+    <link rel="stylesheet" href="styles/styles.css?v=1797823290">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/project.css?v=1797816095" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797823290" />
+    <link rel="stylesheet" href="styles/project.css?v=1797823290" />
 
 </head>
 
@@ -262,7 +263,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797816095"></script>
+    <script src="scripts/scroltotop.js?v=1797823290"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -275,57 +276,68 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     
     <section class="project-detail-page">
         <button class="project-details-button" type="button" data-project-drawer-open aria-controls="projectDetailsDrawer" aria-expanded="false">Details</button>
-        <div class="project-shell">
-            <aside class="project-rail project-rail--left">
-                <a class="rail-back" href="projects.html#echelle-spectrometer-gui">← All projects</a>
-                <nav aria-label="Projects">
-                    <ul class="rail-project-list">
+        <div class="rail-page project-frame">
 
-                        <li><a href="projects/pihti-setup/">PIHTI Experimental Setup</a></li>
 
-                        <li><a href="projects/laser-diagnostics/">Laser Diagnostics of Surfaces and Plasma</a></li>
 
-                        <li><a href="projects/boron-powder-plasma-sputtering/">Boron Powder Plasma Sputtering</a></li>
+            <aside class="page-rail" id="page-rail" aria-label="Find projects" data-all="18 projects" data-of="{shown} of 18 projects" data-of-short="{shown} of 18">
 
-                        <li><a href="projects/hydrogen-molecule-spectroscopy/">Hydrogen Molecule Spectroscopy</a></li>
+                <form class="rail-box" action="projects.html" method="get" role="search">
+                    <label class="rail-label" for="projectFilter">Find</label>
+                    <input type="search" id="projectFilter" class="rail-find" name="q" placeholder="Device, method…" autocomplete="off" enterkeyhint="search">
+                    <div class="rail-state">
+                        <a class="rail-count" href="projects.html#echelle-spectrometer-gui">All 18 projects</a>
+                        <button class="rail-clear rail-go" type="submit">Find</button>
+                    </div>
+                </form>
 
-                        <li><a href="projects/fulcher-alpha-analizer/">Fulcher-α Emission Analyzer</a></li>
+                <nav class="rail-box" aria-labelledby="rail-places">
+                    <p class="rail-label" id="rail-places">Places</p>
+                    <ul class="rail-places">
 
-                        <li><a href="projects/plasma-device-control-unit/">Plasma Device Control Unit</a></li>
 
-                        <li><a href="projects/fleet/">Fleet: AI Agents Across My Research</a></li>
+                        <li><a href="projects.html#place-kyoto">Kyoto University<small>2018–present</small></a>
 
-                        <li><a href="projects/cell-adhesion-study/">Cell Adhesion Study</a></li>
+                        </li>
 
-                        <li><a href="projects/echelle-spectrometer-gui/" class="is-active" aria-current="page">Echelle Spectrometer Image Processing</a></li>
 
-                        <li><a href="projects/carbon-impurity-flow-lhd/">Carbon Impurity Flow in LHD</a></li>
+                        <li class="is-open"><a href="projects.html#place-nifs">National Institute for Fusion Science · LHD<small>2017–2018</small></a>
 
-                        <li><a href="projects/quest-permeation-experiments/">Permeation Experiments in QUEST</a></li>
+                            <ul class="rail-place-projects">
 
-                        <li><a href="projects/x-ray-filter-inspection/">X-ray Filter for Non-destructive Inspection</a></li>
+                                <li><a href="projects/echelle-spectrometer-gui/" aria-current="page">Echelle Spectrometer Image Processing</a></li>
 
-                        <li><a href="projects/deposition-device/">W–C Deposition Device</a></li>
+                                <li><a href="projects/carbon-impurity-flow-lhd/">Carbon Impurity Flow in LHD</a></li>
 
-                        <li><a href="projects/wc-film-growth-model/">Tungsten–Carbon Film Growth Model</a></li>
+                            </ul>
 
-                        <li><a href="projects/oxygen-effect-hydrogen-retention/">Oxygen Effect on Hydrogen Retention in Graphites</a></li>
+                        </li>
 
-                        <li><a href="projects/seawater-desalination-device/">Seawater Desalination Device</a></li>
 
-                        <li><a href="projects/oxygen-removal-graphite-wall/">Oxygen Removal from Graphite Wall</a></li>
+                        <li><a href="projects.html#place-quest">Kyushu University · QUEST tokamak<small>2013–2017</small></a>
 
-                        <li><a href="projects/hydrogen-retention-tore-supra/">Hydrogen Retention in Tore Supra Tiles</a></li>
+                        </li>
+
+
+                        <li><a href="projects.html#place-industry">Research Institute of Technical Physics and Automation · NIITFA<small>2012–2013</small></a>
+
+                        </li>
+
+
+                        <li><a href="projects.html#place-mephi">National Research Nuclear University MEPhI<small>2006–2012</small></a>
+
+                        </li>
 
                     </ul>
                 </nav>
+
             </aside>
 
             <main class="project-main">
                 <div class="project-mobile-actions">
                     <a href="projects.html#echelle-spectrometer-gui" class="back-link back-link--mobile">← Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Analysis software</p><h1 class="project-title">Echelle Spectrometer Image Processing</h1><p class="project-subtitle">From raw 2D echelle frames to calibrated spectra, for the LHD divertor spectrometer.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/echelle-spectrometer-gui.webp?v=1797816095" width="960"/><img alt="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/echelle-spectrometer-gui-dark.webp?v=1797816095" width="960"/><figcaption>A real frame from the LHD spectrometer with its 28 curved orders, colored by wavelength, and the single spectrum the software makes of it. The intensity scale is logarithmic.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Analysis software</p><h1 class="project-title">Echelle Spectrometer Image Processing</h1><p class="project-subtitle">From raw 2D echelle frames to calibrated spectra, for the LHD divertor spectrometer.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/echelle-spectrometer-gui.webp?v=1797823290" width="960"/><img alt="A camera frame with 28 curved rainbow stripes, and the single spectrum from 409 to 801 nm made from it, with the bright red hydrogen line." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/echelle-spectrometer-gui-dark.webp?v=1797823290" width="960"/><figcaption>A real frame from the LHD spectrometer with its 28 curved orders, colored by wavelength, and the single spectrum the software makes of it. The intensity scale is logarithmic.
 </figcaption></figure><article class="project-body"><p>An echelle spectrometer packs a wide, high-resolution spectrum into a 2D
 image of curved diffraction orders. Getting calibrated spectra out of it means
 finding the orders, calibrating wavelength, and extracting every order
@@ -362,7 +374,7 @@ after the grating, pulls these orders apart across the sensor, and they land
 as the curved stripes of the frame at the top of this page. The measurements
 in <a href="publications.html#paper-10-1016-j-jqsrt-2021-107592">Ishihara et al., JQSRT
 2021</a> were made with it.</p>
-<figure class="md-figure"><button aria-label="Enlarge: The spectrometer in plan, drawn to scale from M. Shinohara's CAD file; below, the box of correcting optics seen from the side. The curvature of the mirrors is exaggerated." class="thumb" type="button"><img alt="Plan of the echelle spectrometer, drawn to scale. Light from an optical fiber enters a small box of correcting optics, passes a slit and crosses the main box to a collimating mirror. It then goes through a prism to the echelle grating, back through the prism, and to a focusing mirror that images it onto the camera." class="theme-light" data-full="/projects/echelle-spectrometer-gui/nifs-echelle-plan.png" decoding="async" height="1458" loading="lazy" src="generated/pages/projects/echelle-spectrometer-gui/nifs-echelle-plan.png.webp?v=1797816095" width="1872"/><img alt="Plan of the echelle spectrometer, drawn to scale. Light from an optical fiber enters a small box of correcting optics, passes a slit and crosses the main box to a collimating mirror. It then goes through a prism to the echelle grating, back through the prism, and to a focusing mirror that images it onto the camera." class="theme-dark" data-full="/projects/echelle-spectrometer-gui/nifs-echelle-plan-dark.png" decoding="async" height="1458" loading="lazy" src="generated/pages/projects/echelle-spectrometer-gui/nifs-echelle-plan-dark.png.webp?v=1797816095" width="1872"/></button><figcaption>The spectrometer in plan, drawn to scale from M. Shinohara's CAD file; below, the box of correcting optics seen from the side. The curvature of the mirrors is exaggerated.</figcaption></figure>
+<figure class="md-figure"><button aria-label="Enlarge: The spectrometer in plan, drawn to scale from M. Shinohara's CAD file; below, the box of correcting optics seen from the side. The curvature of the mirrors is exaggerated." class="thumb" type="button"><img alt="Plan of the echelle spectrometer, drawn to scale. Light from an optical fiber enters a small box of correcting optics, passes a slit and crosses the main box to a collimating mirror. It then goes through a prism to the echelle grating, back through the prism, and to a focusing mirror that images it onto the camera." class="theme-light" data-full="/projects/echelle-spectrometer-gui/nifs-echelle-plan.png" decoding="async" height="1458" loading="lazy" src="generated/pages/projects/echelle-spectrometer-gui/nifs-echelle-plan.png.webp?v=1797823290" width="1872"/><img alt="Plan of the echelle spectrometer, drawn to scale. Light from an optical fiber enters a small box of correcting optics, passes a slit and crosses the main box to a collimating mirror. It then goes through a prism to the echelle grating, back through the prism, and to a focusing mirror that images it onto the camera." class="theme-dark" data-full="/projects/echelle-spectrometer-gui/nifs-echelle-plan-dark.png" decoding="async" height="1458" loading="lazy" src="generated/pages/projects/echelle-spectrometer-gui/nifs-echelle-plan-dark.png.webp?v=1797823290" width="1872"/></button><figcaption>The spectrometer in plan, drawn to scale from M. Shinohara's CAD file; below, the box of correcting optics seen from the side. The curvature of the mirrors is exaggerated.</figcaption></figure>
 <h2 id="one-discharge-from-frame-to-spectrum">One discharge, from frame to spectrum</h2>
 <p>The film below runs these steps on one discharge, while boron powder falls
 into the plasma. The raw camera frame comes apart into
@@ -370,7 +382,7 @@ its curved stripes, which straighten and join into one spectrum from 400 to
 800 nm. Then the calibrated spectrum plays through the discharge, slowed down,
 and the boron line at 703 nm grows beside the hydrogen line. The colors stand
 for wavelength.</p>
-<figure class="film film-two"><video aria-label="A camera frame of colored stripes unfolds into a spectrum, which then changes through the discharge as a boron line grows beside hydrogen." class="film-tall" controls="" data-film="" data-srcset="/projects/echelle-spectrometer-gui/boron-powder-reel.mp4 720w, /projects/echelle-spectrometer-gui/boron-powder-reel-1080.mp4 1080w" height="1280" loop="" muted="" playsinline="" poster="/projects/echelle-spectrometer-gui/boron-powder-reel.webp" preload="none" src="/projects/echelle-spectrometer-gui/boron-powder-reel.mp4" width="720"></video><video aria-label="A camera frame of colored stripes unfolds into a spectrum, which then changes through the discharge as a boron line grows beside hydrogen." class="film-wide" controls="" data-film="" data-srcset="/projects/echelle-spectrometer-gui/boron-powder-reel-wide.mp4 1280w, /projects/echelle-spectrometer-gui/boron-powder-reel-wide-1080.mp4 1920w" height="720" loop="" muted="" playsinline="" poster="/projects/echelle-spectrometer-gui/boron-powder-reel-wide.webp" preload="none" src="/projects/echelle-spectrometer-gui/boron-powder-reel-wide.mp4" width="1280"></video><figcaption>One discharge, slowed down. The intensity scale is logarithmic; the gray spectrum behind is the one just before the powder arrived.<span class="film-licence">Film by Arseniy Kuzmin, free to reuse with credit: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></span></figcaption></figure></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: The single-frame viewer with a raw LHD frame and the spectra extracted from it." class="thumb" type="button"><img alt="" data-full="/img/echellegui.png" decoding="async" height="929" loading="lazy" src="generated/pages/img/echellegui.png.webp?v=1797816095" width="999"/></button><figcaption>The single-frame viewer with a raw LHD frame and the spectra extracted from it.</figcaption></figure></div></div>
+<figure class="film film-two"><video aria-label="A camera frame of colored stripes unfolds into a spectrum, which then changes through the discharge as a boron line grows beside hydrogen." class="film-tall" controls="" data-film="" data-srcset="/projects/echelle-spectrometer-gui/boron-powder-reel.mp4 720w, /projects/echelle-spectrometer-gui/boron-powder-reel-1080.mp4 1080w" height="1280" loop="" muted="" playsinline="" poster="/projects/echelle-spectrometer-gui/boron-powder-reel.webp" preload="none" src="/projects/echelle-spectrometer-gui/boron-powder-reel.mp4" width="720"></video><video aria-label="A camera frame of colored stripes unfolds into a spectrum, which then changes through the discharge as a boron line grows beside hydrogen." class="film-wide" controls="" data-film="" data-srcset="/projects/echelle-spectrometer-gui/boron-powder-reel-wide.mp4 1280w, /projects/echelle-spectrometer-gui/boron-powder-reel-wide-1080.mp4 1920w" height="720" loop="" muted="" playsinline="" poster="/projects/echelle-spectrometer-gui/boron-powder-reel-wide.webp" preload="none" src="/projects/echelle-spectrometer-gui/boron-powder-reel-wide.mp4" width="1280"></video><figcaption>One discharge, slowed down. The intensity scale is logarithmic; the gray spectrum behind is the one just before the powder arrived.<span class="film-licence">Film by Arseniy Kuzmin, free to reuse with credit: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></span></figcaption></figure></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: The single-frame viewer with a raw LHD frame and the spectra extracted from it." class="thumb" type="button"><img alt="" data-full="/img/echellegui.png" decoding="async" height="929" loading="lazy" src="generated/pages/img/echellegui.png.webp?v=1797823290" width="999"/></button><figcaption>The single-frame viewer with a raw LHD frame and the spectra extracted from it.</figcaption></figure></div></div>
 
                 
                 <section class="project-end" aria-labelledby="project-end-title">
@@ -392,9 +404,9 @@ for wavelength.</p>
                     <a class="project-next-card" href="projects/carbon-impurity-flow-lhd/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/carbon-impurity-flow-lhd.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/carbon-impurity-flow-lhd.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/carbon-impurity-flow-lhd-dark.webp?v=1797816095" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/carbon-impurity-flow-lhd-dark.webp?v=1797823290" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -590,7 +602,7 @@ for wavelength.</p>
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797816095"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797823290"></script>
 
 </body>
 
