@@ -2,6 +2,7 @@
 <html lang="ja">
 
 <head>
+
     <script>
         (function () {
             var storedTheme = null;
@@ -41,21 +42,21 @@
     <meta property="og:locale:alternate" content="ru_RU">
     <meta property="og:title" content="QUESTにおける水素透過実験">
     <meta property="og:description" content="QUESTトカマクにおける透過プローブを用いた水素粒子束の測定。">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-quest-permeation-experiments.jpg?v=1797909369">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-quest-permeation-experiments.jpg?v=1797911834">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="QUESTの真空容器の中にいる筆者、壁のプローブを示したトカマクの断面、そして膜を透過する水素原子を数えるプローブ。">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797909369">
+    <link rel="stylesheet" href="styles/styles.css?v=1797911834">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/rail.css?v=1797909369" />
-    <link rel="stylesheet" href="styles/project.css?v=1797909369" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797911834" />
+    <link rel="stylesheet" href="styles/project.css?v=1797911834" />
 
 </head>
 
@@ -235,10 +236,22 @@ function setupHeaderScrollTitle() {
     window.addEventListener('resize', updateHeaderHeight);
 }
 
-// The language list closes like a menu: a click elsewhere or Escape.
+// The language list closes like a menu: a click elsewhere or Escape. A language picked in it is kept for the
+// next visits (partials/language_pick.html); the middle button, which opens a new tab, counts as a pick too.
 function setupLanguageMenu() {
     const menu = document.querySelector('.lang-menu');
     if (!menu) return;
+    const keep = (e) => {
+        const link = e.target.closest('.lang-list a');
+        if (!link || e.button > 1) return;
+        try {
+            localStorage.setItem('cvLang', link.hreflang);
+        } catch (err) {
+            return;
+        }
+    };
+    menu.addEventListener('click', keep);
+    menu.addEventListener('auxclick', keep);
     document.addEventListener('click', (e) => {
         if (menu.open && !menu.contains(e.target)) menu.open = false;
     });
@@ -263,7 +276,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797909369"></script>
+    <script src="scripts/scroltotop.js?v=1797911834"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="ページの先頭へ" aria-hidden="true">
@@ -335,7 +348,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="project-mobile-actions">
                     <a href="/ja/projects.html#quest-permeation-experiments" class="back-link back-link--mobile">← プロジェクト</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">トカマク計測</p><h1 class="project-title">QUESTにおける水素透過実験</h1><p class="project-subtitle">定常運転トカマクの壁に届く、水素原子とイオンの粒子束の測定。</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="QUESTの真空容器の中にいる筆者、壁のプローブを示したトカマクの断面、そして膜を透過する水素原子を数えるプローブ。" class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/quest-permeation-experiments.webp?v=1797909369" width="960"/><img alt="QUESTの真空容器の中にいる筆者、壁のプローブを示したトカマクの断面、そして膜を透過する水素原子を数えるプローブ。" class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/quest-permeation-experiments-dark.webp?v=1797909369" width="960"/><figcaption>QUESTの壁に設けた透過プローブが、壁に届く水素をとらえます。左：2014年、プローブ設置作業中の容器内部。容器とプローブの位置は縮尺どおりに描いています。
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">トカマク計測</p><h1 class="project-title">QUESTにおける水素透過実験</h1><p class="project-subtitle">定常運転トカマクの壁に届く、水素原子とイオンの粒子束の測定。</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="QUESTの真空容器の中にいる筆者、壁のプローブを示したトカマクの断面、そして膜を透過する水素原子を数えるプローブ。" class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/quest-permeation-experiments.webp?v=1797911834" width="960"/><img alt="QUESTの真空容器の中にいる筆者、壁のプローブを示したトカマクの断面、そして膜を透過する水素原子を数えるプローブ。" class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/quest-permeation-experiments-dark.webp?v=1797911834" width="960"/><figcaption>QUESTの壁に設けた透過プローブが、壁に届く水素をとらえます。左：2014年、プローブ設置作業中の容器内部。容器とプローブの位置は縮尺どおりに描いています。
 </figcaption></figure><article class="project-body"><p>2013年から2017年まで、私は九州大学のQUEST球状トカマクのチームの一員でした。そこで取り組んだのは、「壁は実際にどれだけの水素を、どこで取り込んでいるのか」という一つの問いです。この問いに答えるため、装置の壁に届く水素原子とイオンの粒子束を直接測る透過プローブを使いました。</p></article></section><section class="project-more"><h2 id="なぜ壁で直接測るのか">なぜ壁で直接測るのか</h2>
 <p>QUESTは、全金属で温度制御された壁のもとで、長時間の完全非誘導電流駆動放電（最長820 s）を行います。全体のガスバランスからは、定常運転中に壁が水素を排気していることがわかりました。導入したH₂の70–80 %がプラズマ対向材料に保持されうること、そしてプラズマが終わった直後には放出率が約10¹⁹ H s⁻¹に跳ね上がることです。全体のバランスからは、どれだけ保持されたかはわかります。しかし、どこに、どの経路で保持されたかはわかりません。壁に置いたプローブなら、それがわかります。</p>
 <h2 id="プローブ">プローブ</h2>
@@ -354,7 +367,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 <li>こうした壁側での測定は、長時間放電での水素リサイクリングについて、チームの粒子バランスモデルと壁モデルに取り入れられました。</li>
 </ul>
 <h2 id="リサイクリングモニタ">リサイクリングモニタ</h2>
-<p>最後の改良では、透過膜とラングミュアプローブをひとつのヘッドにまとめました。プラズマ対向機器に向かう水素原子とイオンの両方の粒子束を測るモニタです。10¹⁶から10²⁰ H m⁻² s⁻¹を超える粒子束までを、0.1–0.5 sの応答で測れます。前処理室でアルゴンプラズマにより膜を清浄化し、可視分光で絶対較正を行います。</p></section><h2 class="project-section-title" id="ギャラリー">ギャラリー</h2><div class="gallery"><figure><button aria-label="拡大：QUESTの真空容器の内部。" class="thumb" type="button"><img alt="" data-full="/projects/quest-permeation-experiments/quest-vessel-2014.jpg" decoding="async" height="1067" loading="lazy" src="generated/pages/projects/quest-permeation-experiments/quest-vessel-2014.jpg.webp?v=1797909369" width="1600"/></button><figcaption>QUESTの真空容器の内部。</figcaption></figure></div></div>
+<p>最後の改良では、透過膜とラングミュアプローブをひとつのヘッドにまとめました。プラズマ対向機器に向かう水素原子とイオンの両方の粒子束を測るモニタです。10¹⁶から10²⁰ H m⁻² s⁻¹を超える粒子束までを、0.1–0.5 sの応答で測れます。前処理室でアルゴンプラズマにより膜を清浄化し、可視分光で絶対較正を行います。</p></section><h2 class="project-section-title" id="ギャラリー">ギャラリー</h2><div class="gallery"><figure><button aria-label="拡大：QUESTの真空容器の内部。" class="thumb" type="button"><img alt="" data-full="/projects/quest-permeation-experiments/quest-vessel-2014.jpg" decoding="async" height="1067" loading="lazy" src="generated/pages/projects/quest-permeation-experiments/quest-vessel-2014.jpg.webp?v=1797911834" width="1600"/></button><figcaption>QUESTの真空容器の内部。</figcaption></figure></div></div>
 
                 
                 <section class="project-end" aria-labelledby="project-end-title">
@@ -394,9 +407,9 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                     <a class="project-next-card" href="/ja/projects/x-ray-filter-inspection/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/x-ray-filter-inspection.webp?v=1797909369" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/x-ray-filter-inspection.webp?v=1797911834" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797909369" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797911834" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -712,7 +725,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797909369"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797911834"></script>
 
 </body>
 

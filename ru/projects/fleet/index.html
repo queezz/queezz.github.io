@@ -2,6 +2,7 @@
 <html lang="ru">
 
 <head>
+
     <script>
         (function () {
             var storedTheme = null;
@@ -41,21 +42,21 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Fleet: ИИ-агенты в моих исследованиях">
     <meta property="og:description" content="Одна карта более чем сотни исследовательских репозиториев, общие правила и команда ИИ-агентов с именами и ролями.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-fleet.jpg?v=1797909369">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-fleet.jpg?v=1797911834">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Флот парусников на закате и два круглых портрета команды: Миша, капитан порта в морском сюртуке, и Иван Васильевич в меховой шапке.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797909369">
+    <link rel="stylesheet" href="styles/styles.css?v=1797911834">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/rail.css?v=1797909369" />
-    <link rel="stylesheet" href="styles/project.css?v=1797909369" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797911834" />
+    <link rel="stylesheet" href="styles/project.css?v=1797911834" />
 
 </head>
 
@@ -235,10 +236,22 @@ function setupHeaderScrollTitle() {
     window.addEventListener('resize', updateHeaderHeight);
 }
 
-// The language list closes like a menu: a click elsewhere or Escape.
+// The language list closes like a menu: a click elsewhere or Escape. A language picked in it is kept for the
+// next visits (partials/language_pick.html); the middle button, which opens a new tab, counts as a pick too.
 function setupLanguageMenu() {
     const menu = document.querySelector('.lang-menu');
     if (!menu) return;
+    const keep = (e) => {
+        const link = e.target.closest('.lang-list a');
+        if (!link || e.button > 1) return;
+        try {
+            localStorage.setItem('cvLang', link.hreflang);
+        } catch (err) {
+            return;
+        }
+    };
+    menu.addEventListener('click', keep);
+    menu.addEventListener('auxclick', keep);
     document.addEventListener('click', (e) => {
         if (menu.open && !menu.contains(e.target)) menu.open = false;
     });
@@ -263,7 +276,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797909369"></script>
+    <script src="scripts/scroltotop.js?v=1797911834"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Наверх" aria-hidden="true">
@@ -349,7 +362,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="project-mobile-actions">
                     <a href="/ru/projects.html#fleet" class="back-link back-link--mobile">← Проекты</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Исследовательская инфраструктура</p><h1 class="project-title">Fleet: ИИ-агенты в моих исследованиях</h1><p class="project-subtitle">Одна карта более чем сотни исследовательских репозиториев, общие правила и команда ИИ-агентов с именами и ролями.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Флот парусников на закате и два круглых портрета команды: Миша, капитан порта в морском сюртуке, и Иван Васильевич в меховой шапке." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fleet.webp?v=1797909369" width="960"/><img alt="Флот парусников на закате и два круглых портрета команды: Миша, капитан порта в морском сюртуке, и Иван Васильевич в меховой шапке." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fleet-dark.webp?v=1797909369" width="960"/><figcaption>Флот и двое из его команды, Миша и Иван Васильевич. Все три картинки сделаны нейросетью для собственной панели Fleet.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Исследовательская инфраструктура</p><h1 class="project-title">Fleet: ИИ-агенты в моих исследованиях</h1><p class="project-subtitle">Одна карта более чем сотни исследовательских репозиториев, общие правила и команда ИИ-агентов с именами и ролями.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Флот парусников на закате и два круглых портрета команды: Миша, капитан порта в морском сюртуке, и Иван Васильевич в меховой шапке." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fleet.webp?v=1797911834" width="960"/><img alt="Флот парусников на закате и два круглых портрета команды: Миша, капитан порта в морском сюртуке, и Иван Васильевич в меховой шапке." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fleet-dark.webp?v=1797911834" width="960"/><figcaption>Флот и двое из его команды, Миша и Иван Васильевич. Все три картинки сделаны нейросетью для собственной панели Fleet.
 </figcaption></figure><article class="project-body"><p>Мои исследования живут в git-репозиториях, которых заметно больше сотни: код
 для анализа, статьи, лекции, лабораторные приборы и CAD. Значительную часть
 повседневной работы в них теперь делают ИИ-агенты для программирования.
@@ -370,7 +383,7 @@ Fleet — это то, как я держу всё это в руках: одн�
   прежде чем у неё появится собственный репозиторий. Потом её спускают на
   воду.</li>
 </ul>
-<figure class="picture-row picture-row--4"><div class="picture-row-set"><figure class="shot"><button aria-label="Увеличить: Мозговой штурм: набросок" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-brainstorm.jpg" width="960"/></button><figcaption>Мозговой штурм: набросок</figcaption></figure><figure class="shot"><button aria-label="Увеличить: Спроектировано: чертёж" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-designed.jpg" width="960"/></button><figcaption>Спроектировано: чертёж</figcaption></figure><figure class="shot"><button aria-label="Увеличить: Допущено: трап опущен" class="thumb" type="button"><img alt="" data-full="/projects/fleet/harbor-cleared.jpg" decoding="async" height="540" loading="lazy" src="generated/pages/projects/fleet/harbor-cleared.jpg.webp?v=1797909369" width="960"/></button><figcaption>Допущено: трап опущен</figcaption></figure><figure class="shot"><button aria-label="Увеличить: Спущено на воду: репозиторий в море" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-launched.jpg" width="960"/></button><figcaption>Спущено на воду: репозиторий в море</figcaption></figure></div><figcaption class="picture-row-caption">Четыре стадии, которые новая идея проходит в гавани, прежде чем стать репозиторием. Панель показывает каждую идею с картинкой её стадии, сделанной нейросетью.
+<figure class="picture-row picture-row--4"><div class="picture-row-set"><figure class="shot"><button aria-label="Увеличить: Мозговой штурм: набросок" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-brainstorm.jpg" width="960"/></button><figcaption>Мозговой штурм: набросок</figcaption></figure><figure class="shot"><button aria-label="Увеличить: Спроектировано: чертёж" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-designed.jpg" width="960"/></button><figcaption>Спроектировано: чертёж</figcaption></figure><figure class="shot"><button aria-label="Увеличить: Допущено: трап опущен" class="thumb" type="button"><img alt="" data-full="/projects/fleet/harbor-cleared.jpg" decoding="async" height="540" loading="lazy" src="generated/pages/projects/fleet/harbor-cleared.jpg.webp?v=1797911834" width="960"/></button><figcaption>Допущено: трап опущен</figcaption></figure><figure class="shot"><button aria-label="Увеличить: Спущено на воду: репозиторий в море" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-launched.jpg" width="960"/></button><figcaption>Спущено на воду: репозиторий в море</figcaption></figure></div><figcaption class="picture-row-caption">Четыре стадии, которые новая идея проходит в гавани, прежде чем стать репозиторием. Панель показывает каждую идею с картинкой её стадии, сделанной нейросетью.
 </figcaption></figure>
 <h2 id="команда-а-не-набор-инструментов">Команда, а не набор инструментов</h2>
 <p>Постоянные роли получили имена, характеры и портреты, и двое из них
@@ -380,7 +393,7 @@ Fleet — это то, как я держу всё это в руках: одн�
 корабельной вахты. Иван Васильевич приходит, когда новые инструменты для
 агентов надо настроить и привести к порядку; на его знамени написано, что
 неустоявшейся автоматизации нужен государь.</p>
-<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Увеличить: Миша, капитан порта, несёт вахту" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-misha.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-misha.jpg.webp?v=1797909369" width="800"/></button><figcaption>Миша, капитан порта, несёт вахту</figcaption></figure><figure class="shot"><button aria-label="Увеличить: Иван Васильевич приводит новые инструменты к порядку" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-ivan.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-ivan.jpg.webp?v=1797909369" width="800"/></button><figcaption>Иван Васильевич приводит новые инструменты к порядку</figcaption></figure></div><figcaption class="picture-row-caption">Миша и Иван Васильевич с портретами, которые были у них осенью 2026 года; портреты сделаны нейросетью.
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Увеличить: Миша, капитан порта, несёт вахту" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-misha.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-misha.jpg.webp?v=1797911834" width="800"/></button><figcaption>Миша, капитан порта, несёт вахту</figcaption></figure><figure class="shot"><button aria-label="Увеличить: Иван Васильевич приводит новые инструменты к порядку" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-ivan.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-ivan.jpg.webp?v=1797911834" width="800"/></button><figcaption>Иван Васильевич приводит новые инструменты к порядку</figcaption></figure></div><figcaption class="picture-row-caption">Миша и Иван Васильевич с портретами, которые были у них осенью 2026 года; портреты сделаны нейросетью.
 </figcaption></figure>
 <p>Ещё две роли приходят и уходят вместе с работой. Корабела капитан порта
 нанимает на одну ограниченную постройку: с заданными файлами, критерием
@@ -391,13 +404,13 @@ Fleet — это то, как я держу всё это в руках: одн�
 докладывает письмом с доказательствами и ничего не меняет. Один — строитель,
 которого посылают с заданием, другой — свидетель, которого зовут встать рядом
 с вахтой.</p>
-<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Увеличить: Корабел строит одну заказанную работу" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-shipwright.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-shipwright.jpg.webp?v=1797909369" width="800"/></button><figcaption>Корабел строит одну заказанную работу</figcaption></figure><figure class="shot"><button aria-label="Увеличить: Адъютант смотрит, оценивает и докладывает" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-aide.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-aide.jpg.webp?v=1797909369" width="800"/></button><figcaption>Адъютант смотрит, оценивает и докладывает</figcaption></figure></div><figcaption class="picture-row-caption">Корабел и адъютант с портретами осени 2026 года, сделанными нейросетью.
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Увеличить: Корабел строит одну заказанную работу" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-shipwright.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-shipwright.jpg.webp?v=1797911834" width="800"/></button><figcaption>Корабел строит одну заказанную работу</figcaption></figure><figure class="shot"><button aria-label="Увеличить: Адъютант смотрит, оценивает и докладывает" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-aide.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-aide.jpg.webp?v=1797911834" width="800"/></button><figcaption>Адъютант смотрит, оценивает и докладывает</figcaption></figure></div><figcaption class="picture-row-caption">Корабел и адъютант с портретами осени 2026 года, сделанными нейросетью.
 </figcaption></figure>
 <p>А ещё у команды есть лаборатория: комната, где запускают и останавливают
 локальные сервисы. Любая панель или тестовый сервер, нужные агенту, работают
 через неё, без лишних окон, с журналом и понятным способом остановки, чтобы
 ничего не оставалось работать без присмотра.</p>
-<figure class="md-figure"><button aria-label="Увеличить: Лаборатория, как и портреты, сделана нейросетью." class="thumb" type="button"><img alt="Белая лаборатория на космической станции: светящееся кольцо плазмы в круглой камере, пульт, книги по физике и спящий кот." data-full="/projects/fleet/lab.jpg" decoding="async" height="540" loading="lazy" src="generated/pages/projects/fleet/lab.jpg.webp?v=1797909369" width="960"/></button><figcaption>Лаборатория, как и портреты, сделана нейросетью.</figcaption></figure>
+<figure class="md-figure"><button aria-label="Увеличить: Лаборатория, как и портреты, сделана нейросетью." class="thumb" type="button"><img alt="Белая лаборатория на космической станции: светящееся кольцо плазмы в круглой камере, пульт, книги по физике и спящий кот." data-full="/projects/fleet/lab.jpg" decoding="async" height="540" loading="lazy" src="generated/pages/projects/fleet/lab.jpg.webp?v=1797911834" width="960"/></button><figcaption>Лаборатория, как и портреты, сделана нейросетью.</figcaption></figure>
 <p>Характер важен. Агента с именем и понятной работой проще ввести в курс дела и
 проще удержать в рамках этой работы, чем безымянный инструмент. Портреты я с
 тех пор больше не делаю, но мысль остаётся в силе.</p>
@@ -407,9 +420,9 @@ Fleet — это то, как я держу всё это в руках: одн�
                     <a class="project-next-card" href="/ru/projects/cell-adhesion-study/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/cell-adhesion-study.webp?v=1797909369" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/cell-adhesion-study.webp?v=1797911834" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/cell-adhesion-study-dark.webp?v=1797909369" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/cell-adhesion-study-dark.webp?v=1797911834" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -571,7 +584,7 @@ Fleet — это то, как я держу всё это в руках: одн�
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797909369"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797911834"></script>
 
 </body>
 

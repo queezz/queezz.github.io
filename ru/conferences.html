@@ -2,6 +2,7 @@
 <html lang="ru">
 
 <head>
+
     <script>
         (function () {
             var storedTheme = null;
@@ -41,20 +42,20 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Арсений Кузьмин: конференции">
     <meta property="og:description" content="Доклады на конференциях о взаимодействии плазмы с поверхностью, о водороде и спектроскопии: международные — 22, национальные — 17, а также доклады студентов — 13.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/conferences.jpg?v=1797909369">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/conferences.jpg?v=1797911834">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Арсений Кузьмин: бейдж участника конференции с портретом на фоне глобуса с точкой для каждой страны">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797909369">
+    <link rel="stylesheet" href="styles/styles.css?v=1797911834">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
-    <link rel="stylesheet" href="styles/rail.css?v=1797909369">
-    <link rel="stylesheet" href="styles/citations.css?v=1797909369">
+    <link rel="stylesheet" href="styles/rail.css?v=1797911834">
+    <link rel="stylesheet" href="styles/citations.css?v=1797911834">
     <meta name="keywords" content="physics, fusion, hydrogen, oxygen, tokamak">
     <meta name="viewport" content="width=device-width">
 
@@ -237,10 +238,22 @@ function setupHeaderScrollTitle() {
     window.addEventListener('resize', updateHeaderHeight);
 }
 
-// The language list closes like a menu: a click elsewhere or Escape.
+// The language list closes like a menu: a click elsewhere or Escape. A language picked in it is kept for the
+// next visits (partials/language_pick.html); the middle button, which opens a new tab, counts as a pick too.
 function setupLanguageMenu() {
     const menu = document.querySelector('.lang-menu');
     if (!menu) return;
+    const keep = (e) => {
+        const link = e.target.closest('.lang-list a');
+        if (!link || e.button > 1) return;
+        try {
+            localStorage.setItem('cvLang', link.hreflang);
+        } catch (err) {
+            return;
+        }
+    };
+    menu.addEventListener('click', keep);
+    menu.addEventListener('auxclick', keep);
     document.addEventListener('click', (e) => {
         if (menu.open && !menu.contains(e.target)) menu.open = false;
     });
@@ -265,7 +278,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797909369"></script>
+    <script src="scripts/scroltotop.js?v=1797911834"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Наверх" aria-hidden="true">

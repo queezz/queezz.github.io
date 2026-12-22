@@ -2,6 +2,34 @@
 <html lang="en">
 
 <head>
+
+    <script>
+        // Someone arriving at an English address gets the language they once picked in the menu, or else the first
+        // one of their browser's that the site has. Links inside the site, Back, Forward and a reload change
+        // nothing, and an address that names its language (/ru/, /ja/, /ga/) has no such script.
+        (function (pages, offered) {
+            var visit = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+            if (visit && visit.type !== 'navigate') return;
+            if (document.referrer.indexOf(location.origin + '/') === 0) return;
+            var picked = null;
+            try {
+                picked = localStorage.getItem('cvLang');
+            } catch (e) {
+                picked = null;
+            }
+            if (!Object.prototype.hasOwnProperty.call(pages, picked)) {
+                picked = (navigator.languages || [navigator.language || '']).map(function (code) {
+                    return code.toLowerCase().split('-')[0];
+                }).filter(function (code) {
+                    return offered.indexOf(code) !== -1;
+                })[0];
+            }
+            if (picked && picked !== document.documentElement.lang) {
+                location.replace(pages[picked] + location.search + location.hash);
+            }
+        })({"en": "/projects/fulcher-alpha-analizer/", "ga": "/ga/projects/fulcher-alpha-analizer/", "ja": "/ja/projects/fulcher-alpha-analizer/", "ru": "/ru/projects/fulcher-alpha-analizer/"}, ["en", "ru", "ja"]);
+    </script>
+
     <script>
         (function () {
             var storedTheme = null;
@@ -41,21 +69,21 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Fulcher-α Emission Analyzer">
     <meta property="og:description" content="Open Python package for H₂ and D₂ rotational and vibrational temperatures from Fulcher-α spectra.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-fulcher-alpha-analizer.jpg?v=1797909369">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-fulcher-alpha-analizer.jpg?v=1797911834">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Red spectral lines of hydrogen go into the fulcheranalyzer program, and a bent curve through seven points gives two temperatures, 750 K and 4170 K.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797909369">
+    <link rel="stylesheet" href="styles/styles.css?v=1797911834">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/rail.css?v=1797909369" />
-    <link rel="stylesheet" href="styles/project.css?v=1797909369" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797911834" />
+    <link rel="stylesheet" href="styles/project.css?v=1797911834" />
 
 </head>
 
@@ -235,10 +263,22 @@ function setupHeaderScrollTitle() {
     window.addEventListener('resize', updateHeaderHeight);
 }
 
-// The language list closes like a menu: a click elsewhere or Escape.
+// The language list closes like a menu: a click elsewhere or Escape. A language picked in it is kept for the
+// next visits (partials/language_pick.html); the middle button, which opens a new tab, counts as a pick too.
 function setupLanguageMenu() {
     const menu = document.querySelector('.lang-menu');
     if (!menu) return;
+    const keep = (e) => {
+        const link = e.target.closest('.lang-list a');
+        if (!link || e.button > 1) return;
+        try {
+            localStorage.setItem('cvLang', link.hreflang);
+        } catch (err) {
+            return;
+        }
+    };
+    menu.addEventListener('click', keep);
+    menu.addEventListener('auxclick', keep);
     document.addEventListener('click', (e) => {
         if (menu.open && !menu.contains(e.target)) menu.open = false;
     });
@@ -263,7 +303,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797909369"></script>
+    <script src="scripts/scroltotop.js?v=1797911834"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -349,7 +389,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="project-mobile-actions">
                     <a href="projects.html#fulcher-alpha-analizer" class="back-link back-link--mobile">← Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Analysis software</p><h1 class="project-title">Fulcher-α Emission Analyzer</h1><p class="project-subtitle">Open Python package for rotational and vibrational temperatures of H₂ and D₂ from Fulcher-α spectra.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Red spectral lines of hydrogen go into the fulcheranalyzer program, and a bent curve through seven points gives two temperatures, 750 K and 4170 K." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fulcher-alpha-analizer.webp?v=1797909369" width="960"/><img alt="Red spectral lines of hydrogen go into the fulcheranalyzer program, and a bent curve through seven points gives two temperatures, 750 K and 4170 K." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fulcher-alpha-analizer-dark.webp?v=1797909369" width="960"/><figcaption>Seven measured lines from the package's example become seven points, and a fit with a cold and a hot part gives the two temperatures of the hydrogen molecules.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Analysis software</p><h1 class="project-title">Fulcher-α Emission Analyzer</h1><p class="project-subtitle">Open Python package for rotational and vibrational temperatures of H₂ and D₂ from Fulcher-α spectra.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Red spectral lines of hydrogen go into the fulcheranalyzer program, and a bent curve through seven points gives two temperatures, 750 K and 4170 K." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fulcher-alpha-analizer.webp?v=1797911834" width="960"/><img alt="Red spectral lines of hydrogen go into the fulcheranalyzer program, and a bent curve through seven points gives two temperatures, 750 K and 4170 K." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fulcher-alpha-analizer-dark.webp?v=1797911834" width="960"/><figcaption>Seven measured lines from the package's example become seven points, and a fit with a cold and a hot part gives the two temperatures of the hydrogen molecules.
 </figcaption></figure><article class="project-body"><p>Hydrogen molecules in a plasma give off a band of red lines, the Fulcher-α
 band, and the brightness of these lines tells how hot the molecules are. This
 package does the analysis. It builds Boltzmann plots of Q-branch line
@@ -377,9 +417,9 @@ the Boltzmann plot of those counts splits into a cold and a hot part.</p>
 the numbers it gets against the published ones. If a physics constant, a
 formula, or a data file changes by accident, the tests fail. Released
 versions are archived on Zenodo with a DOI, so a paper can cite the exact
-code it used.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: Fulcher-α spectra of hydrogen and deuterium plasmas in LHD. The marks show the lines used in the analysis. Data of Fig. 5, JQSRT 2021." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/fulcher-spectra-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/fulcher-spectra-lhd.png.webp?v=1797909369" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/fulcher-spectra-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/fulcher-spectra-lhd-dark.png.webp?v=1797909369" width="1600"/></button><figcaption>Fulcher-α spectra of hydrogen and deuterium plasmas in LHD. The marks show the lines used in the analysis. Data of Fig. 5, JQSRT 2021.
-</figcaption></figure><figure><button aria-label="Enlarge: H₂ populations from these lines, with the published two-temperature fit (2022 corrigendum). These are temperatures of the excited state; for molecules in the ground state they are about twice as high." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/boltzmann-h2-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-h2-lhd.png.webp?v=1797909369" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/boltzmann-h2-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-h2-lhd-dark.png.webp?v=1797909369" width="1600"/></button><figcaption>H₂ populations from these lines, with the published two-temperature fit (2022 corrigendum). These are temperatures of the excited state; for molecules in the ground state they are about twice as high.
-</figcaption></figure><figure><button aria-label="Enlarge: The same for D₂, with lines from four vibration levels." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/boltzmann-d2-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-d2-lhd.png.webp?v=1797909369" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/boltzmann-d2-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-d2-lhd-dark.png.webp?v=1797909369" width="1600"/></button><figcaption>The same for D₂, with lines from four vibration levels.</figcaption></figure></div></div>
+code it used.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: Fulcher-α spectra of hydrogen and deuterium plasmas in LHD. The marks show the lines used in the analysis. Data of Fig. 5, JQSRT 2021." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/fulcher-spectra-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/fulcher-spectra-lhd.png.webp?v=1797911834" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/fulcher-spectra-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/fulcher-spectra-lhd-dark.png.webp?v=1797911834" width="1600"/></button><figcaption>Fulcher-α spectra of hydrogen and deuterium plasmas in LHD. The marks show the lines used in the analysis. Data of Fig. 5, JQSRT 2021.
+</figcaption></figure><figure><button aria-label="Enlarge: H₂ populations from these lines, with the published two-temperature fit (2022 corrigendum). These are temperatures of the excited state; for molecules in the ground state they are about twice as high." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/boltzmann-h2-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-h2-lhd.png.webp?v=1797911834" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/boltzmann-h2-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-h2-lhd-dark.png.webp?v=1797911834" width="1600"/></button><figcaption>H₂ populations from these lines, with the published two-temperature fit (2022 corrigendum). These are temperatures of the excited state; for molecules in the ground state they are about twice as high.
+</figcaption></figure><figure><button aria-label="Enlarge: The same for D₂, with lines from four vibration levels." class="thumb" type="button"><img alt="" class="theme-light" data-full="/projects/fulcher-alpha-analizer/boltzmann-d2-lhd.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-d2-lhd.png.webp?v=1797911834" width="1600"/><img alt="" class="theme-dark" data-full="/projects/fulcher-alpha-analizer/boltzmann-d2-lhd-dark.png" decoding="async" height="1200" loading="lazy" src="generated/pages/projects/fulcher-alpha-analizer/boltzmann-d2-lhd-dark.png.webp?v=1797911834" width="1600"/></button><figcaption>The same for D₂, with lines from four vibration levels.</figcaption></figure></div></div>
 
                 
                 <section class="project-end" aria-labelledby="project-end-title">
@@ -403,9 +443,9 @@ code it used.</p></section><h2 class="project-section-title" id="gallery">Galler
                     <a class="project-next-card" href="projects/plasma-device-control-unit/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/plasma-device-control-unit.webp?v=1797909369" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/plasma-device-control-unit.webp?v=1797911834" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/plasma-device-control-unit-dark.webp?v=1797909369" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/plasma-device-control-unit-dark.webp?v=1797911834" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -621,7 +661,7 @@ code it used.</p></section><h2 class="project-section-title" id="gallery">Galler
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797909369"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797911834"></script>
 
 </body>
 

@@ -2,6 +2,34 @@
 <html lang="en">
 
 <head>
+
+    <script>
+        // Someone arriving at an English address gets the language they once picked in the menu, or else the first
+        // one of their browser's that the site has. Links inside the site, Back, Forward and a reload change
+        // nothing, and an address that names its language (/ru/, /ja/, /ga/) has no such script.
+        (function (pages, offered) {
+            var visit = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+            if (visit && visit.type !== 'navigate') return;
+            if (document.referrer.indexOf(location.origin + '/') === 0) return;
+            var picked = null;
+            try {
+                picked = localStorage.getItem('cvLang');
+            } catch (e) {
+                picked = null;
+            }
+            if (!Object.prototype.hasOwnProperty.call(pages, picked)) {
+                picked = (navigator.languages || [navigator.language || '']).map(function (code) {
+                    return code.toLowerCase().split('-')[0];
+                }).filter(function (code) {
+                    return offered.indexOf(code) !== -1;
+                })[0];
+            }
+            if (picked && picked !== document.documentElement.lang) {
+                location.replace(pages[picked] + location.search + location.hash);
+            }
+        })({"en": "/cv.html", "ga": "/ga/cv.html", "ja": "/ja/cv.html", "ru": "/ru/cv.html"}, ["en", "ru", "ja"]);
+    </script>
+
     <script>
         (function () {
             var storedTheme = null;
@@ -41,19 +69,19 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Arseniy Kuzmin: CV">
     <meta property="og:description" content="Experimental physicist: plasma–surface interactions and spectroscopy. Kyoto University, Kyoto, Japan.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/about.jpg?v=1797909369">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/about.jpg?v=1797911834">
     <meta property="og:image:width" content="630">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Portrait of Arseniy Kuzmin">
     <meta name="twitter:card" content="summary">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797909369">
+    <link rel="stylesheet" href="styles/styles.css?v=1797911834">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
-    <link rel="stylesheet" href="styles/about.css?v=1797909369">
+    <link rel="stylesheet" href="styles/about.css?v=1797911834">
     <meta name="keywords" content="physics, fusion, hydrogen, oxygen, tokamak">
     <meta name="viewport" content="width=device-width">
 
@@ -235,10 +263,22 @@ function setupHeaderScrollTitle() {
     window.addEventListener('resize', updateHeaderHeight);
 }
 
-// The language list closes like a menu: a click elsewhere or Escape.
+// The language list closes like a menu: a click elsewhere or Escape. A language picked in it is kept for the
+// next visits (partials/language_pick.html); the middle button, which opens a new tab, counts as a pick too.
 function setupLanguageMenu() {
     const menu = document.querySelector('.lang-menu');
     if (!menu) return;
+    const keep = (e) => {
+        const link = e.target.closest('.lang-list a');
+        if (!link || e.button > 1) return;
+        try {
+            localStorage.setItem('cvLang', link.hreflang);
+        } catch (err) {
+            return;
+        }
+    };
+    menu.addEventListener('click', keep);
+    menu.addEventListener('auxclick', keep);
     document.addEventListener('click', (e) => {
         if (menu.open && !menu.contains(e.target)) menu.open = false;
     });
@@ -263,7 +303,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797909369"></script>
+    <script src="scripts/scroltotop.js?v=1797911834"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -280,7 +320,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="photo-frame">
 
                     <picture>
-                        <source srcset="generated/about/kaa-480.webp?v=1797909369" type="image/webp">
+                        <source srcset="generated/about/kaa-480.webp?v=1797911834" type="image/webp">
                         <img src="static/kaa.png" alt="Arseniy Kuzmin" width="480" height="594" decoding="async" fetchpriority="high">
                     </picture>
 

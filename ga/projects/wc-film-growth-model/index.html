@@ -2,6 +2,7 @@
 <html lang="ga">
 
 <head>
+
     <script>
         (function () {
             var storedTheme = null;
@@ -42,21 +43,21 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Samhail fáis scannán tungstain–carbóin">
     <meta property="og:description" content="Conas a fhásann scannán measctha de thungstan agus de charbón: mín agus cothrom ar dtús, ansin ina cholúin agus ina chruinníní.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-wc-film-growth-model.jpg?v=1797909369">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-wc-film-growth-model.jpg?v=1797911834">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Scannán tungstain–carbóin i dtrí chéim: measctha go cothrom nuair atá sé tanaí, colúin shaibhre i dtungstan le cruinníní saibhre i gcarbón nuair atá sé níos tibhe, agus ag scealpadh de nuair atá sé róthiubh.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797909369">
+    <link rel="stylesheet" href="styles/styles.css?v=1797911834">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/rail.css?v=1797909369" />
-    <link rel="stylesheet" href="styles/project.css?v=1797909369" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797911834" />
+    <link rel="stylesheet" href="styles/project.css?v=1797911834" />
 
 </head>
 
@@ -236,10 +237,22 @@ function setupHeaderScrollTitle() {
     window.addEventListener('resize', updateHeaderHeight);
 }
 
-// The language list closes like a menu: a click elsewhere or Escape.
+// The language list closes like a menu: a click elsewhere or Escape. A language picked in it is kept for the
+// next visits (partials/language_pick.html); the middle button, which opens a new tab, counts as a pick too.
 function setupLanguageMenu() {
     const menu = document.querySelector('.lang-menu');
     if (!menu) return;
+    const keep = (e) => {
+        const link = e.target.closest('.lang-list a');
+        if (!link || e.button > 1) return;
+        try {
+            localStorage.setItem('cvLang', link.hreflang);
+        } catch (err) {
+            return;
+        }
+    };
+    menu.addEventListener('click', keep);
+    menu.addEventListener('auxclick', keep);
     document.addEventListener('click', (e) => {
         if (menu.open && !menu.contains(e.target)) menu.open = false;
     });
@@ -264,7 +277,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797909369"></script>
+    <script src="scripts/scroltotop.js?v=1797911834"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Ar ais go barr" aria-hidden="true">
@@ -346,7 +359,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="project-mobile-actions">
                     <a href="/ga/projects.html#wc-film-growth-model" class="back-link back-link--mobile">← Tionscadail</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Samhail fáis</p><h1 class="project-title">Samhail fáis scannán tungstain–carbóin</h1><p class="project-subtitle">Conas a fhásann scannán measctha de thungstan agus de charbón: mín agus cothrom ar dtús, ansin ina cholúin agus ina chruinníní.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Scannán tungstain–carbóin i dtrí chéim: measctha go cothrom nuair atá sé tanaí, colúin shaibhre i dtungstan le cruinníní saibhre i gcarbón nuair atá sé níos tibhe, agus ag scealpadh de nuair atá sé róthiubh." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/wc-film-growth-model.webp?v=1797909369" width="960"/><img alt="Scannán tungstain–carbóin i dtrí chéim: measctha go cothrom nuair atá sé tanaí, colúin shaibhre i dtungstan le cruinníní saibhre i gcarbón nuair atá sé níos tibhe, agus ag scealpadh de nuair atá sé róthiubh." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/wc-film-growth-model-dark.webp?v=1797909369" width="960"/><figcaption>Bíonn scannán W–C mín agus measctha go cothrom ar dtús. Ó thiús thart ar 0.1 µm, scarann sé ina cholúin atá saibhir i dtungstan, le cruinníní atá saibhir i gcarbón eatarthu, agus ar chruach dhosmálta tosaíonn sé ag scealpadh ó thart ar 0.75 µm. Líníochtaí atá sa chéad dá chéim; micreagraf leictreonach atá sa tríú ceann.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Samhail fáis</p><h1 class="project-title">Samhail fáis scannán tungstain–carbóin</h1><p class="project-subtitle">Conas a fhásann scannán measctha de thungstan agus de charbón: mín agus cothrom ar dtús, ansin ina cholúin agus ina chruinníní.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Scannán tungstain–carbóin i dtrí chéim: measctha go cothrom nuair atá sé tanaí, colúin shaibhre i dtungstan le cruinníní saibhre i gcarbón nuair atá sé níos tibhe, agus ag scealpadh de nuair atá sé róthiubh." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/wc-film-growth-model.webp?v=1797911834" width="960"/><img alt="Scannán tungstain–carbóin i dtrí chéim: measctha go cothrom nuair atá sé tanaí, colúin shaibhre i dtungstan le cruinníní saibhre i gcarbón nuair atá sé níos tibhe, agus ag scealpadh de nuair atá sé róthiubh." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/wc-film-growth-model-dark.webp?v=1797911834" width="960"/><figcaption>Bíonn scannán W–C mín agus measctha go cothrom ar dtús. Ó thiús thart ar 0.1 µm, scarann sé ina cholúin atá saibhir i dtungstan, le cruinníní atá saibhir i gcarbón eatarthu, agus ar chruach dhosmálta tosaíonn sé ag scealpadh ó thart ar 0.75 µm. Líníochtaí atá sa chéad dá chéim; micreagraf leictreonach atá sa tríú ceann.
 </figcaption></figure><article class="project-body"><p>Rinne mé scannáin de thungstan agus de charbón trí thargaidí den dá ábhar a
 spriúchadh san am céanna, le hiain ó phlasma argóin. Ansin, le
 leictreonmhicreascóp scanacháin, lean mé an chaoi a n-athraíonn scannán de réir
@@ -366,7 +379,7 @@ cruinníní beaga chun cinn, thart ar 100 nm trasna, den chuid is mó san áit a
 dtagann cnocáin an dromchla le chéile. Tagann níos mó agus níos mó acu, ach is
 ar éigean a éiríonn aon cheann acu níos leithne. Fásann siad aníos, in éineacht
 leis an scannán.</p>
-<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: Ar thungstan" class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/flake-on-edge.jpg" decoding="async" height="955" loading="lazy" src="generated/pages/projects/wc-film-growth-model/flake-on-edge.jpg.webp?v=1797909369" width="1280"/></button><figcaption>Ar thungstan</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Ar chruach dhosmálta" class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/flakes-lifting-off-steel.jpg" decoding="async" height="955" loading="lazy" src="generated/pages/projects/wc-film-growth-model/flakes-lifting-off-steel.jpg.webp?v=1797909369" width="1280"/></button><figcaption>Ar chruach dhosmálta</figcaption></figure></div><figcaption class="picture-row-caption">Dhá scealpóg ón taobh, Samhain 2010. Feictear na colúin ar a n-imill bhriste.
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: Ar thungstan" class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/flake-on-edge.jpg" decoding="async" height="955" loading="lazy" src="generated/pages/projects/wc-film-growth-model/flake-on-edge.jpg.webp?v=1797911834" width="1280"/></button><figcaption>Ar thungstan</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Ar chruach dhosmálta" class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/flakes-lifting-off-steel.jpg" decoding="async" height="955" loading="lazy" src="generated/pages/projects/wc-film-growth-model/flakes-lifting-off-steel.jpg.webp?v=1797911834" width="1280"/></button><figcaption>Ar chruach dhosmálta</figcaption></figure></div><figcaption class="picture-row-caption">Dhá scealpóg ón taobh, Samhain 2010. Feictear na colúin ar a n-imill bhriste.
 </figcaption></figure>
 <h2 id="cruach-scamhann-sé-go-luath">Cruach: scamhann sé go luath</h2>
 <p>Ar chruach dhosmálta fanann an scannán cothrom go dtí thart ar 0.4 µm. Ag thart
@@ -374,20 +387,20 @@ ar 0.5 µm osclaíonn na chéad scoilteanna, agus ag thart ar 0.75 µm titeann
 scealpóga de i ngach áit. Tá scannán de charbón amháin, a rinneadh sa ghléas
 céanna, níos tibhe agus níl aon scoilt ann. Greamaíonn an scannán measctha i
 bhfad níos measa den phláta.</p>
-<figure class="picture-row picture-row--4"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: 0.4 µm: cothrom" class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/steel-04.jpg" decoding="async" height="600" loading="lazy" src="generated/pages/projects/wc-film-growth-model/steel-04.jpg.webp?v=1797909369" width="800"/></button><figcaption>0.4 µm: cothrom</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: 0.5 µm: na chéad scoilteanna" class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/steel-05.jpg" decoding="async" height="600" loading="lazy" src="generated/pages/projects/wc-film-growth-model/steel-05.jpg.webp?v=1797909369" width="800"/></button><figcaption>0.5 µm: na chéad scoilteanna</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: 0.75 µm: scealpóga" class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/steel-075.jpg" decoding="async" height="600" loading="lazy" src="generated/pages/projects/wc-film-growth-model/steel-075.jpg.webp?v=1797909369" width="800"/></button><figcaption>0.75 µm: scealpóga</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Carbón amháin, 0.9 µm: gan scoilteanna" class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/steel-carbon-09.jpg" decoding="async" height="600" loading="lazy" src="generated/pages/projects/wc-film-growth-model/steel-carbon-09.jpg.webp?v=1797909369" width="800"/></button><figcaption>Carbón amháin, 0.9 µm: gan scoilteanna</figcaption></figure></div><figcaption class="picture-row-caption">Scannáin ar chruach dhosmálta, iad go léir ar an scála céanna: tá gach pictiúr 100 µm ar leithead. Is ón bpláta cruach a thagann na línte díreacha sa phictiúr deireanach.
+<figure class="picture-row picture-row--4"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: 0.4 µm: cothrom" class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/steel-04.jpg" decoding="async" height="600" loading="lazy" src="generated/pages/projects/wc-film-growth-model/steel-04.jpg.webp?v=1797911834" width="800"/></button><figcaption>0.4 µm: cothrom</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: 0.5 µm: na chéad scoilteanna" class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/steel-05.jpg" decoding="async" height="600" loading="lazy" src="generated/pages/projects/wc-film-growth-model/steel-05.jpg.webp?v=1797911834" width="800"/></button><figcaption>0.5 µm: na chéad scoilteanna</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: 0.75 µm: scealpóga" class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/steel-075.jpg" decoding="async" height="600" loading="lazy" src="generated/pages/projects/wc-film-growth-model/steel-075.jpg.webp?v=1797911834" width="800"/></button><figcaption>0.75 µm: scealpóga</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Carbón amháin, 0.9 µm: gan scoilteanna" class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/steel-carbon-09.jpg" decoding="async" height="600" loading="lazy" src="generated/pages/projects/wc-film-growth-model/steel-carbon-09.jpg.webp?v=1797911834" width="800"/></button><figcaption>Carbón amháin, 0.9 µm: gan scoilteanna</figcaption></figure></div><figcaption class="picture-row-caption">Scannáin ar chruach dhosmálta, iad go léir ar an scála céanna: tá gach pictiúr 100 µm ar leithead. Is ón bpláta cruach a thagann na línte díreacha sa phictiúr deireanach.
 </figcaption></figure>
 <h2 id="graifít-éiríonn-sé-ach-fanann-sé">Graifít: éiríonn sé, ach fanann sé</h2>
 <p>Ar ghraifít, éiríonn atanna ag 0.48 µm, agus ag 0.72 µm osclaíonn scoilteanna
 feadh a n-imeall. Tá cuasa faoin scannán. Mar sin féin, ní scealpann sé go dtí
 thart ar 2.5 µm.</p>
-<figure class="md-figure"><button aria-label="Méadaigh: Imeall briste pláta graifíte le scannán 0.96 µm, Nollaig 2010." class="thumb" type="button"><img alt="Micreagraf leictreonach de phláta graifíte briste ón taobh, le trí lipéad: colúin sa scannán, cruinnín cruinn, agus cuas dorcha idir an scannán agus an ghraifít." data-full="/projects/wc-film-growth-model/cross-section-on-graphite.jpg" decoding="async" height="771" loading="lazy" src="generated/pages/projects/wc-film-growth-model/cross-section-on-graphite.jpg.webp?v=1797909369" width="1600"/></button><figcaption>Imeall briste pláta graifíte le scannán 0.96 µm, Nollaig 2010.</figcaption></figure>
+<figure class="md-figure"><button aria-label="Méadaigh: Imeall briste pláta graifíte le scannán 0.96 µm, Nollaig 2010." class="thumb" type="button"><img alt="Micreagraf leictreonach de phláta graifíte briste ón taobh, le trí lipéad: colúin sa scannán, cruinnín cruinn, agus cuas dorcha idir an scannán agus an ghraifít." data-full="/projects/wc-film-growth-model/cross-section-on-graphite.jpg" decoding="async" height="771" loading="lazy" src="generated/pages/projects/wc-film-growth-model/cross-section-on-graphite.jpg.webp?v=1797911834" width="1600"/></button><figcaption>Imeall briste pláta graifíte le scannán 0.96 µm, Nollaig 2010.</figcaption></figure>
 <h2 id="an-fáth-a-bhfásann-sé-mar-seo">An fáth a bhfásann sé mar seo</h2>
 <p>Meascán cothrom gan chriostail atá sa chéad 0.1 µm. Ansin tosaíonn criostail
 atá saibhir i dtungstan ag fás, ina gcolúin. Brúitear an carbón nach bhfuil áit
 dó iontu chuig a n-imill, áit a mbailíonn sé ina chruinníní, agus tarraingíonn
 na cruinníní tuilleadh carbóin isteach. Fásann scannáin de dhá mhiotal nach
 ndéanann cóimhiotal le chéile ar an gcaoi chéanna.</p>
-<figure class="md-figure"><button aria-label="Méadaigh: Mo shamhail fáis mar sceitse, ní de réir scála." class="thumb" type="button"><img alt="Sceitse le hadaimh i dtrí chéim: socraíonn tungstan agus carbón ina meascán cothrom; brúnn colúin atá saibhir i dtungstan adaimh charbóin chuig a n-imill; bailíonn an carbón ansin ina chruinníní a sheasann amach as an scannán." class="theme-light" data-full="/projects/wc-film-growth-model/growth-model.jpg" decoding="async" height="840" loading="lazy" src="generated/pages/projects/wc-film-growth-model/growth-model.jpg.webp?v=1797909369" width="1600"/><img alt="Sceitse le hadaimh i dtrí chéim: socraíonn tungstan agus carbón ina meascán cothrom; brúnn colúin atá saibhir i dtungstan adaimh charbóin chuig a n-imill; bailíonn an carbón ansin ina chruinníní a sheasann amach as an scannán." class="theme-dark" data-full="/projects/wc-film-growth-model/growth-model-dark.jpg" decoding="async" height="840" loading="lazy" src="generated/pages/projects/wc-film-growth-model/growth-model-dark.jpg.webp?v=1797909369" width="1600"/></button><figcaption>Mo shamhail fáis mar sceitse, ní de réir scála.</figcaption></figure>
+<figure class="md-figure"><button aria-label="Méadaigh: Mo shamhail fáis mar sceitse, ní de réir scála." class="thumb" type="button"><img alt="Sceitse le hadaimh i dtrí chéim: socraíonn tungstan agus carbón ina meascán cothrom; brúnn colúin atá saibhir i dtungstan adaimh charbóin chuig a n-imill; bailíonn an carbón ansin ina chruinníní a sheasann amach as an scannán." class="theme-light" data-full="/projects/wc-film-growth-model/growth-model.jpg" decoding="async" height="840" loading="lazy" src="generated/pages/projects/wc-film-growth-model/growth-model.jpg.webp?v=1797911834" width="1600"/><img alt="Sceitse le hadaimh i dtrí chéim: socraíonn tungstan agus carbón ina meascán cothrom; brúnn colúin atá saibhir i dtungstan adaimh charbóin chuig a n-imill; bailíonn an carbón ansin ina chruinníní a sheasann amach as an scannán." class="theme-dark" data-full="/projects/wc-film-growth-model/growth-model-dark.jpg" decoding="async" height="840" loading="lazy" src="generated/pages/projects/wc-film-growth-model/growth-model-dark.jpg.webp?v=1797911834" width="1600"/></button><figcaption>Mo shamhail fáis mar sceitse, ní de réir scála.</figcaption></figure>
 <h2 id="i-bhfigiúirí">I bhfigiúirí</h2>
 <table>
 <thead>
@@ -422,15 +435,15 @@ ndéanann cóimhiotal le chéile ar an gcaoi chéanna.</p>
 <p>Bhí fuinneamh 700 eV ag na hiain, agus d'fhás an scannán 0.35 µm san uair. Fuair
 mé a thiús trí na samplaí a mheá. Is cuid de mo thráchtas PhD an obair seo, agus
 rinneadh na scannáin sa
-<a href="/ga/projects/deposition-device/">ghléas sil-leagain W–C</a>.</p></section><h2 class="project-section-title" id="gailearaí">Gailearaí</h2><div class="gallery"><figure><button aria-label="Méadaigh: Ar chruach dhosmálta, Samhain 2010. Is é an scannán atá fágtha an chuid gheal, agus cruach lom an chuid dhorcha." class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/steel-peeled-like-a-map.jpg" decoding="async" height="955" loading="lazy" src="generated/pages/projects/wc-film-growth-model/steel-peeled-like-a-map.jpg.webp?v=1797909369" width="1280"/></button><figcaption>Ar chruach dhosmálta, Samhain 2010. Is é an scannán atá fágtha an chuid gheal, agus cruach lom an chuid dhorcha.</figcaption></figure><figure><button aria-label="Méadaigh: Ar ghraifít, Meán Fómhair 2010. Rinneadh an scannán seo, 1.5 µm ar tiús, d'aon iarraidh." class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/graphite-cauliflower.jpg" decoding="async" height="955" loading="lazy" src="generated/pages/projects/wc-film-growth-model/graphite-cauliflower.jpg.webp?v=1797909369" width="1280"/></button><figcaption>Ar ghraifít, Meán Fómhair 2010. Rinneadh an scannán seo, 1.5 µm ar tiús, d'aon iarraidh.</figcaption></figure><figure><button aria-label="Méadaigh: Ar ghraifít, Samhain 2010. Tá scealpóg scartha ó scannán 2.5 µm ar tiús, agus tá scannán nua ag clúdach na háite cheana féin." class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/graphite-crater.jpg" decoding="async" height="955" loading="lazy" src="generated/pages/projects/wc-film-growth-model/graphite-crater.jpg.webp?v=1797909369" width="1280"/></button><figcaption>Ar ghraifít, Samhain 2010. Tá scealpóg scartha ó scannán 2.5 µm ar tiús, agus tá scannán nua ag clúdach na háite cheana féin.</figcaption></figure><figure><button aria-label="Méadaigh: Pláta graifíte briste ón taobh, Samhain 2010. Tá bearnaí faoin scannán." class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/broken-graphite-edge.jpg" decoding="async" height="955" loading="lazy" src="generated/pages/projects/wc-film-growth-model/broken-graphite-edge.jpg.webp?v=1797909369" width="1280"/></button><figcaption>Pláta graifíte briste ón taobh, Samhain 2010. Tá bearnaí faoin scannán.</figcaption></figure><figure><button aria-label="Méadaigh: Cornaíonn an scannán aníos ó imeall briste pláta graifíte, Nollaig 2010." class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/broken-graphite-curl.jpg" decoding="async" height="955" loading="lazy" src="generated/pages/projects/wc-film-growth-model/broken-graphite-curl.jpg.webp?v=1797909369" width="1280"/></button><figcaption>Cornaíonn an scannán aníos ó imeall briste pláta graifíte, Nollaig 2010.</figcaption></figure></div></div>
+<a href="/ga/projects/deposition-device/">ghléas sil-leagain W–C</a>.</p></section><h2 class="project-section-title" id="gailearaí">Gailearaí</h2><div class="gallery"><figure><button aria-label="Méadaigh: Ar chruach dhosmálta, Samhain 2010. Is é an scannán atá fágtha an chuid gheal, agus cruach lom an chuid dhorcha." class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/steel-peeled-like-a-map.jpg" decoding="async" height="955" loading="lazy" src="generated/pages/projects/wc-film-growth-model/steel-peeled-like-a-map.jpg.webp?v=1797911834" width="1280"/></button><figcaption>Ar chruach dhosmálta, Samhain 2010. Is é an scannán atá fágtha an chuid gheal, agus cruach lom an chuid dhorcha.</figcaption></figure><figure><button aria-label="Méadaigh: Ar ghraifít, Meán Fómhair 2010. Rinneadh an scannán seo, 1.5 µm ar tiús, d'aon iarraidh." class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/graphite-cauliflower.jpg" decoding="async" height="955" loading="lazy" src="generated/pages/projects/wc-film-growth-model/graphite-cauliflower.jpg.webp?v=1797911834" width="1280"/></button><figcaption>Ar ghraifít, Meán Fómhair 2010. Rinneadh an scannán seo, 1.5 µm ar tiús, d'aon iarraidh.</figcaption></figure><figure><button aria-label="Méadaigh: Ar ghraifít, Samhain 2010. Tá scealpóg scartha ó scannán 2.5 µm ar tiús, agus tá scannán nua ag clúdach na háite cheana féin." class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/graphite-crater.jpg" decoding="async" height="955" loading="lazy" src="generated/pages/projects/wc-film-growth-model/graphite-crater.jpg.webp?v=1797911834" width="1280"/></button><figcaption>Ar ghraifít, Samhain 2010. Tá scealpóg scartha ó scannán 2.5 µm ar tiús, agus tá scannán nua ag clúdach na háite cheana féin.</figcaption></figure><figure><button aria-label="Méadaigh: Pláta graifíte briste ón taobh, Samhain 2010. Tá bearnaí faoin scannán." class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/broken-graphite-edge.jpg" decoding="async" height="955" loading="lazy" src="generated/pages/projects/wc-film-growth-model/broken-graphite-edge.jpg.webp?v=1797911834" width="1280"/></button><figcaption>Pláta graifíte briste ón taobh, Samhain 2010. Tá bearnaí faoin scannán.</figcaption></figure><figure><button aria-label="Méadaigh: Cornaíonn an scannán aníos ó imeall briste pláta graifíte, Nollaig 2010." class="thumb" type="button"><img alt="" data-full="/projects/wc-film-growth-model/broken-graphite-curl.jpg" decoding="async" height="955" loading="lazy" src="generated/pages/projects/wc-film-growth-model/broken-graphite-curl.jpg.webp?v=1797911834" width="1280"/></button><figcaption>Cornaíonn an scannán aníos ó imeall briste pláta graifíte, Nollaig 2010.</figcaption></figure></div></div>
 
                 <nav class="project-next" aria-label="Tuilleadh tionscadal">
                     <a class="project-next-card" href="/ga/projects/oxygen-effect-hydrogen-retention/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/oxygen-effect-hydrogen-retention.webp?v=1797909369" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/oxygen-effect-hydrogen-retention.webp?v=1797911834" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/oxygen-effect-hydrogen-retention-dark.webp?v=1797909369" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/oxygen-effect-hydrogen-retention-dark.webp?v=1797911834" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -608,7 +621,7 @@ rinneadh na scannáin sa
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797909369"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797911834"></script>
 
 </body>
 

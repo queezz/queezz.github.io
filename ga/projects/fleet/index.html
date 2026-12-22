@@ -2,6 +2,7 @@
 <html lang="ga">
 
 <head>
+
     <script>
         (function () {
             var storedTheme = null;
@@ -42,21 +43,21 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Fleet: gníomhairí IS ar fud mo thaighde">
     <meta property="og:description" content="Léarscáil amháin de bhreis is céad stórlann taighde, rialacha tí comhroinnte, agus criú gníomhairí IS a bhfuil ainmneacha agus róil acu.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-fleet.jpg?v=1797909369">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-fleet.jpg?v=1797911834">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Cabhlach long seoil ag luí na gréine, agus dhá phortráid chruinne den chriú: Misha, máistir cuain i gcóta gorm, agus Ivan Vasilievich i hata fionnaidh.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797909369">
+    <link rel="stylesheet" href="styles/styles.css?v=1797911834">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/rail.css?v=1797909369" />
-    <link rel="stylesheet" href="styles/project.css?v=1797909369" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797911834" />
+    <link rel="stylesheet" href="styles/project.css?v=1797911834" />
 
 </head>
 
@@ -236,10 +237,22 @@ function setupHeaderScrollTitle() {
     window.addEventListener('resize', updateHeaderHeight);
 }
 
-// The language list closes like a menu: a click elsewhere or Escape.
+// The language list closes like a menu: a click elsewhere or Escape. A language picked in it is kept for the
+// next visits (partials/language_pick.html); the middle button, which opens a new tab, counts as a pick too.
 function setupLanguageMenu() {
     const menu = document.querySelector('.lang-menu');
     if (!menu) return;
+    const keep = (e) => {
+        const link = e.target.closest('.lang-list a');
+        if (!link || e.button > 1) return;
+        try {
+            localStorage.setItem('cvLang', link.hreflang);
+        } catch (err) {
+            return;
+        }
+    };
+    menu.addEventListener('click', keep);
+    menu.addEventListener('auxclick', keep);
     document.addEventListener('click', (e) => {
         if (menu.open && !menu.contains(e.target)) menu.open = false;
     });
@@ -264,7 +277,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797909369"></script>
+    <script src="scripts/scroltotop.js?v=1797911834"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Ar ais go barr" aria-hidden="true">
@@ -350,7 +363,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="project-mobile-actions">
                     <a href="/ga/projects.html#fleet" class="back-link back-link--mobile">← Tionscadail</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Bonneagar taighde</p><h1 class="project-title">Fleet: gníomhairí IS ar fud mo thaighde</h1><p class="project-subtitle">Léarscáil amháin de bhreis is céad stórlann taighde, rialacha tí comhroinnte, agus criú gníomhairí IS a bhfuil ainmneacha agus róil acu.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Cabhlach long seoil ag luí na gréine, agus dhá phortráid chruinne den chriú: Misha, máistir cuain i gcóta gorm, agus Ivan Vasilievich i hata fionnaidh." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fleet.webp?v=1797909369" width="960"/><img alt="Cabhlach long seoil ag luí na gréine, agus dhá phortráid chruinne den chriú: Misha, máistir cuain i gcóta gorm, agus Ivan Vasilievich i hata fionnaidh." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fleet-dark.webp?v=1797909369" width="960"/><figcaption>An cabhlach, le Misha agus Ivan Vasilievich óna chriú. Rinneadh na trí phictiúr ar fad le samhail ghiniúna íomhánna, do dheais Fleet féin.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Bonneagar taighde</p><h1 class="project-title">Fleet: gníomhairí IS ar fud mo thaighde</h1><p class="project-subtitle">Léarscáil amháin de bhreis is céad stórlann taighde, rialacha tí comhroinnte, agus criú gníomhairí IS a bhfuil ainmneacha agus róil acu.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Cabhlach long seoil ag luí na gréine, agus dhá phortráid chruinne den chriú: Misha, máistir cuain i gcóta gorm, agus Ivan Vasilievich i hata fionnaidh." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fleet.webp?v=1797911834" width="960"/><img alt="Cabhlach long seoil ag luí na gréine, agus dhá phortráid chruinne den chriú: Misha, máistir cuain i gcóta gorm, agus Ivan Vasilievich i hata fionnaidh." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/fleet-dark.webp?v=1797911834" width="960"/><figcaption>An cabhlach, le Misha agus Ivan Vasilievich óna chriú. Rinneadh na trí phictiúr ar fad le samhail ghiniúna íomhánna, do dheais Fleet féin.
 </figcaption></figure><article class="project-body"><p>Tá mo thaighde scaipthe ar bhreis mhaith is céad stórlann git: cód anailíse,
 páipéir, léachtaí, ionstraimí saotharlainne agus CAD. Is gníomhairí códaithe
 intleachta saorga (IS) a dhéanann cuid mhór den obair laethúil iontu anois. Is
@@ -370,7 +383,7 @@ tionscadal, sraith amháin rialacha tí, agus criú.</p></article></section><sec
 <li><strong>Cuan do smaointe nua.</strong> Déantar smaointeoireacht ar smaoineamh, dearadh
   agus ceadú sula bhfaigheann sé stórlann dá chuid féin. Ansin seoltar é.</li>
 </ul>
-<figure class="picture-row picture-row--4"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: Smaointeoireacht: sceitse" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-brainstorm.jpg" width="960"/></button><figcaption>Smaointeoireacht: sceitse</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Deartha: gormchló" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-designed.jpg" width="960"/></button><figcaption>Deartha: gormchló</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Ceadaithe: tá an droichead síos" class="thumb" type="button"><img alt="" data-full="/projects/fleet/harbor-cleared.jpg" decoding="async" height="540" loading="lazy" src="generated/pages/projects/fleet/harbor-cleared.jpg.webp?v=1797909369" width="960"/></button><figcaption>Ceadaithe: tá an droichead síos</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Seolta: stórlann ar muir" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-launched.jpg" width="960"/></button><figcaption>Seolta: stórlann ar muir</figcaption></figure></div><figcaption class="picture-row-caption">Na ceithre chéim a ghabhann smaoineamh nua tríd sa chuan sula ndéantar stórlann de. Taispeánann an deais gach smaoineamh le pictiúr a chéime, a rinneadh le samhail ghiniúna íomhánna.
+<figure class="picture-row picture-row--4"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: Smaointeoireacht: sceitse" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-brainstorm.jpg" width="960"/></button><figcaption>Smaointeoireacht: sceitse</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Deartha: gormchló" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-designed.jpg" width="960"/></button><figcaption>Deartha: gormchló</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Ceadaithe: tá an droichead síos" class="thumb" type="button"><img alt="" data-full="/projects/fleet/harbor-cleared.jpg" decoding="async" height="540" loading="lazy" src="generated/pages/projects/fleet/harbor-cleared.jpg.webp?v=1797911834" width="960"/></button><figcaption>Ceadaithe: tá an droichead síos</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Seolta: stórlann ar muir" class="thumb" type="button"><img alt="" decoding="async" height="540" loading="lazy" src="/projects/fleet/harbor-launched.jpg" width="960"/></button><figcaption>Seolta: stórlann ar muir</figcaption></figure></div><figcaption class="picture-row-caption">Na ceithre chéim a ghabhann smaoineamh nua tríd sa chuan sula ndéantar stórlann de. Taispeánann an deais gach smaoineamh le pictiúr a chéime, a rinneadh le samhail ghiniúna íomhánna.
 </figcaption></figure>
 <h2 id="criú-ní-bosca-uirlisí">Criú, ní bosca uirlisí</h2>
 <p>Fuair na róil bhuana ainmneacha, pearsantachtaí agus portráidí, agus
@@ -381,7 +394,7 @@ ar feadh a sheala féin, agus uimhir air mar a bhíonn ar fhaire loinge. Glaoite
 ar Ivan Vasilievich nuair is gá uirlisí nua gníomhairí a chur ar bun agus a
 chur in ord; deir a bhratach go dteastaíonn rialtóir ó uathoibriú
 neamhsheasmhach.</p>
-<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: Misha, an máistir cuain, ar faire" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-misha.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-misha.jpg.webp?v=1797909369" width="800"/></button><figcaption>Misha, an máistir cuain, ar faire</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Cuireann Ivan Vasilievich uirlisí nua in ord" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-ivan.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-ivan.jpg.webp?v=1797909369" width="800"/></button><figcaption>Cuireann Ivan Vasilievich uirlisí nua in ord</figcaption></figure></div><figcaption class="picture-row-caption">Misha agus Ivan Vasilievich, leis na portráidí a bhí acu i bhfómhar 2026, déanta le samhail ghiniúna íomhánna.
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: Misha, an máistir cuain, ar faire" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-misha.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-misha.jpg.webp?v=1797911834" width="800"/></button><figcaption>Misha, an máistir cuain, ar faire</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Cuireann Ivan Vasilievich uirlisí nua in ord" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-ivan.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-ivan.jpg.webp?v=1797911834" width="800"/></button><figcaption>Cuireann Ivan Vasilievich uirlisí nua in ord</figcaption></figure></div><figcaption class="picture-row-caption">Misha agus Ivan Vasilievich, leis na portráidí a bhí acu i bhfómhar 2026, déanta le samhail ghiniúna íomhánna.
 </figcaption></figure>
 <p>Tagann dhá ról eile agus imíonn siad leis an obair. Coimisiúnaíonn an
 máistir cuain an saor loinge do thógáil theoranta amháin, lena comhaid,
@@ -392,13 +405,13 @@ gcúntóir nuair atá faire ina seasamh cheana, go minic ar ríomhaire eile.
 Fiosraíonn sé ceist amháin, tuairiscíonn sé i litir lena fhianaise, agus ní
 athraíonn sé faic. Tógálaí is ea duine acu, a chuirtear amach le jab; finné
 is ea an duine eile, a ghlaoitear isteach taobh leis an bhfaire.</p>
-<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: Tógann an saor loinge jab amháin a coimisiúnaíodh" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-shipwright.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-shipwright.jpg.webp?v=1797909369" width="800"/></button><figcaption>Tógann an saor loinge jab amháin a coimisiúnaíodh</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Breathnaíonn an cúntóir, meánn sé agus tuairiscíonn sé" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-aide.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-aide.jpg.webp?v=1797909369" width="800"/></button><figcaption>Breathnaíonn an cúntóir, meánn sé agus tuairiscíonn sé</figcaption></figure></div><figcaption class="picture-row-caption">An saor loinge agus an cúntóir, ina bportráidí ó fhómhar 2026, déanta le samhail ghiniúna íomhánna.
+<figure class="picture-row picture-row--2"><div class="picture-row-set"><figure class="shot"><button aria-label="Méadaigh: Tógann an saor loinge jab amháin a coimisiúnaíodh" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-shipwright.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-shipwright.jpg.webp?v=1797911834" width="800"/></button><figcaption>Tógann an saor loinge jab amháin a coimisiúnaíodh</figcaption></figure><figure class="shot"><button aria-label="Méadaigh: Breathnaíonn an cúntóir, meánn sé agus tuairiscíonn sé" class="thumb" type="button"><img alt="" data-full="/projects/fleet/crew-aide.jpg" decoding="async" height="1000" loading="lazy" src="generated/pages/projects/fleet/crew-aide.jpg.webp?v=1797911834" width="800"/></button><figcaption>Breathnaíonn an cúntóir, meánn sé agus tuairiscíonn sé</figcaption></figure></div><figcaption class="picture-row-caption">An saor loinge agus an cúntóir, ina bportráidí ó fhómhar 2026, déanta le samhail ghiniúna íomhánna.
 </figcaption></figure>
 <p>Tá saotharlann ag an gcriú freisin: an seomra ina gcuirtear seirbhísí
 áitiúla ag obair agus ina stoptar iad. Ritheann gach deais nó freastalaí
 tástála a theastaíonn ó ghníomhaire tríthi, as radharc, le loga agus bealach
 glan lena stopadh, ionas nach bhfágtar aon rud ag rith ina dhiaidh.</p>
-<figure class="md-figure"><button aria-label="Méadaigh: An tsaotharlann, déanta le samhail ghiniúna íomhánna, cosúil leis na portráidí." class="thumb" type="button"><img alt="Saotharlann bhán ar stáisiún spáis: fáinne lonrach plasma in árthach cruinn, deasc rialaithe, leabhair fhisice agus cat ina chodladh." data-full="/projects/fleet/lab.jpg" decoding="async" height="540" loading="lazy" src="generated/pages/projects/fleet/lab.jpg.webp?v=1797909369" width="960"/></button><figcaption>An tsaotharlann, déanta le samhail ghiniúna íomhánna, cosúil leis na portráidí.</figcaption></figure>
+<figure class="md-figure"><button aria-label="Méadaigh: An tsaotharlann, déanta le samhail ghiniúna íomhánna, cosúil leis na portráidí." class="thumb" type="button"><img alt="Saotharlann bhán ar stáisiún spáis: fáinne lonrach plasma in árthach cruinn, deasc rialaithe, leabhair fhisice agus cat ina chodladh." data-full="/projects/fleet/lab.jpg" decoding="async" height="540" loading="lazy" src="generated/pages/projects/fleet/lab.jpg.webp?v=1797911834" width="960"/></button><figcaption>An tsaotharlann, déanta le samhail ghiniúna íomhánna, cosúil leis na portráidí.</figcaption></figure>
 <p>Is tábhachtach an phearsantacht. Is fusa treoir a thabhairt do ghníomhaire a
 bhfuil ainm agus post soiléir aige, agus é a choinneáil leis an bpost sin, ná
 d'uirlis gan ainm. Stop mé ag déanamh portráidí ó shin, ach seasann an pointe.</p>
@@ -408,9 +421,9 @@ d'uirlis gan ainm. Stop mé ag déanamh portráidí ó shin, ach seasann an poin
                     <a class="project-next-card" href="/ga/projects/cell-adhesion-study/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/cell-adhesion-study.webp?v=1797909369" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/cell-adhesion-study.webp?v=1797911834" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/cell-adhesion-study-dark.webp?v=1797909369" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/cell-adhesion-study-dark.webp?v=1797911834" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -572,7 +585,7 @@ d'uirlis gan ainm. Stop mé ag déanamh portráidí ó shin, ach seasann an poin
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797909369"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797911834"></script>
 
 </body>
 

@@ -2,6 +2,34 @@
 <html lang="en">
 
 <head>
+
+    <script>
+        // Someone arriving at an English address gets the language they once picked in the menu, or else the first
+        // one of their browser's that the site has. Links inside the site, Back, Forward and a reload change
+        // nothing, and an address that names its language (/ru/, /ja/, /ga/) has no such script.
+        (function (pages, offered) {
+            var visit = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+            if (visit && visit.type !== 'navigate') return;
+            if (document.referrer.indexOf(location.origin + '/') === 0) return;
+            var picked = null;
+            try {
+                picked = localStorage.getItem('cvLang');
+            } catch (e) {
+                picked = null;
+            }
+            if (!Object.prototype.hasOwnProperty.call(pages, picked)) {
+                picked = (navigator.languages || [navigator.language || '']).map(function (code) {
+                    return code.toLowerCase().split('-')[0];
+                }).filter(function (code) {
+                    return offered.indexOf(code) !== -1;
+                })[0];
+            }
+            if (picked && picked !== document.documentElement.lang) {
+                location.replace(pages[picked] + location.search + location.hash);
+            }
+        })({"en": "/projects/oxygen-removal-graphite-wall/", "ga": "/ga/projects/oxygen-removal-graphite-wall/", "ja": "/ja/projects/oxygen-removal-graphite-wall/", "ru": "/ru/projects/oxygen-removal-graphite-wall/"}, ["en", "ru", "ja"]);
+    </script>
+
     <script>
         (function () {
             var storedTheme = null;
@@ -41,21 +69,21 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Oxygen Removal from Graphite Wall">
     <meta property="og:description" content="How energetic can cleaning ions be before they start burying the oxygen they are meant to remove? A part of my doctoral work.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-oxygen-removal-graphite-wall.jpg?v=1797909369">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-oxygen-removal-graphite-wall.jpg?v=1797911834">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797909369">
+    <link rel="stylesheet" href="styles/styles.css?v=1797911834">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/rail.css?v=1797909369" />
-    <link rel="stylesheet" href="styles/project.css?v=1797909369" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797911834" />
+    <link rel="stylesheet" href="styles/project.css?v=1797911834" />
 
 </head>
 
@@ -235,10 +263,22 @@ function setupHeaderScrollTitle() {
     window.addEventListener('resize', updateHeaderHeight);
 }
 
-// The language list closes like a menu: a click elsewhere or Escape.
+// The language list closes like a menu: a click elsewhere or Escape. A language picked in it is kept for the
+// next visits (partials/language_pick.html); the middle button, which opens a new tab, counts as a pick too.
 function setupLanguageMenu() {
     const menu = document.querySelector('.lang-menu');
     if (!menu) return;
+    const keep = (e) => {
+        const link = e.target.closest('.lang-list a');
+        if (!link || e.button > 1) return;
+        try {
+            localStorage.setItem('cvLang', link.hreflang);
+        } catch (err) {
+            return;
+        }
+    };
+    menu.addEventListener('click', keep);
+    menu.addEventListener('auxclick', keep);
     document.addEventListener('click', (e) => {
         if (menu.open && !menu.contains(e.target)) menu.open = false;
     });
@@ -263,7 +303,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797909369"></script>
+    <script src="scripts/scroltotop.js?v=1797911834"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -345,7 +385,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="project-mobile-actions">
                     <a href="projects.html#oxygen-removal-graphite-wall" class="back-link back-link--mobile">← Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Plasma cleaning</p><h1 class="project-title">Oxygen Removal from Graphite Wall</h1><p class="project-subtitle">Choosing the ion energy for glow-discharge cleaning of a carbon wall.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-removal-graphite-wall.webp?v=1797909369" width="960"/><img alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-removal-graphite-wall-dark.webp?v=1797909369" width="960"/><figcaption>Two processes compete during cleaning. Ions strip the carbon wall layer by layer and the oxygen leaves with it; the same ions also knock oxygen deeper. A 100 eV ion displaces 4–5 atoms, a 400 eV ion at least 11–16, so harsh cleaning is faster but has to strip twice as much. The depths in the drawing are schematic.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Plasma cleaning</p><h1 class="project-title">Oxygen Removal from Graphite Wall</h1><p class="project-subtitle">Choosing the ion energy for glow-discharge cleaning of a carbon wall.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-removal-graphite-wall.webp?v=1797911834" width="960"/><img alt="Two processes compete under deuterium ions: oxygen leaves together with the stripped carbon, and oxygen is knocked deeper. Harsh 400 eV ions push it much deeper than gentle 100 eV ions." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/oxygen-removal-graphite-wall-dark.webp?v=1797911834" width="960"/><figcaption>Two processes compete during cleaning. Ions strip the carbon wall layer by layer and the oxygen leaves with it; the same ions also knock oxygen deeper. A 100 eV ion displaces 4–5 atoms, a 400 eV ion at least 11–16, so harsh cleaning is faster but has to strip twice as much. The depths in the drawing are schematic.
 </figcaption></figure><article class="project-body"><p>How do you remove oxygen from the first wall of a tokamak? One way is to strip
 the surface with ions from a glow discharge. In my doctoral work I studied this
 cleaning for carbon walls. More energetic ions turned out not to be always
@@ -368,7 +408,7 @@ surface, so a layer of about 500 nm had to be sputtered away. Cleaning with
 sputtered the surface also drove oxygen deeper into the composite by collision
 cascades. The wall was being cleaned and mixed at the same time.</p>
 <p>The practical optimum is a compromise between the sputtering rate, the cleaning
-time, and how far the ions carry the oxygen into the wall.</p></article></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: Oxygen left in carbon-fiber composite during deuterium glow-discharge cleaning, against the thickness sputtered away. The energy of the cleaning ions decides: at high energy they sputter faster, but they also drive oxygen deeper, so a thicker layer must be removed." class="thumb" type="button"><img alt="" data-full="/img/CO2-m.png" decoding="async" height="639" loading="lazy" src="generated/pages/img/CO2-m.png.webp?v=1797909369" width="881"/></button><figcaption>Oxygen left in carbon-fiber composite during deuterium glow-discharge cleaning, against the thickness sputtered away. The energy of the cleaning ions decides: at high energy they sputter faster, but they also drive oxygen deeper, so a thicker layer must be removed.</figcaption></figure></div></div>
+time, and how far the ions carry the oxygen into the wall.</p></article></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: Oxygen left in carbon-fiber composite during deuterium glow-discharge cleaning, against the thickness sputtered away. The energy of the cleaning ions decides: at high energy they sputter faster, but they also drive oxygen deeper, so a thicker layer must be removed." class="thumb" type="button"><img alt="" data-full="/img/CO2-m.png" decoding="async" height="639" loading="lazy" src="generated/pages/img/CO2-m.png.webp?v=1797911834" width="881"/></button><figcaption>Oxygen left in carbon-fiber composite during deuterium glow-discharge cleaning, against the thickness sputtered away. The energy of the cleaning ions decides: at high energy they sputter faster, but they also drive oxygen deeper, so a thicker layer must be removed.</figcaption></figure></div></div>
 
                 
                 <section class="project-end" aria-labelledby="project-end-title">
@@ -388,9 +428,9 @@ time, and how far the ions carry the oxygen into the wall.</p></article></sectio
                     <a class="project-next-card" href="projects/hydrogen-retention-tore-supra/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797909369" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/hydrogen-retention-tore-supra.webp?v=1797911834" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/hydrogen-retention-tore-supra-dark.webp?v=1797909369" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/hydrogen-retention-tore-supra-dark.webp?v=1797911834" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -582,7 +622,7 @@ time, and how far the ions carry the oxygen into the wall.</p></article></sectio
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797909369"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797911834"></script>
 
 </body>
 

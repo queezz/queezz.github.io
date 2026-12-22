@@ -2,6 +2,34 @@
 <html lang="en">
 
 <head>
+
+    <script>
+        // Someone arriving at an English address gets the language they once picked in the menu, or else the first
+        // one of their browser's that the site has. Links inside the site, Back, Forward and a reload change
+        // nothing, and an address that names its language (/ru/, /ja/, /ga/) has no such script.
+        (function (pages, offered) {
+            var visit = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+            if (visit && visit.type !== 'navigate') return;
+            if (document.referrer.indexOf(location.origin + '/') === 0) return;
+            var picked = null;
+            try {
+                picked = localStorage.getItem('cvLang');
+            } catch (e) {
+                picked = null;
+            }
+            if (!Object.prototype.hasOwnProperty.call(pages, picked)) {
+                picked = (navigator.languages || [navigator.language || '']).map(function (code) {
+                    return code.toLowerCase().split('-')[0];
+                }).filter(function (code) {
+                    return offered.indexOf(code) !== -1;
+                })[0];
+            }
+            if (picked && picked !== document.documentElement.lang) {
+                location.replace(pages[picked] + location.search + location.hash);
+            }
+        })({"en": "/projects/quest-permeation-experiments/", "ga": "/ga/projects/quest-permeation-experiments/", "ja": "/ja/projects/quest-permeation-experiments/", "ru": "/ru/projects/quest-permeation-experiments/"}, ["en", "ru", "ja"]);
+    </script>
+
     <script>
         (function () {
             var storedTheme = null;
@@ -41,21 +69,21 @@
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Permeation Experiments in QUEST">
     <meta property="og:description" content="Hydrogen flux measurements with membrane probes in the QUEST tokamak.">
-    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-quest-permeation-experiments.jpg?v=1797909369">
+    <meta property="og:image" content="https://arseniykuzmin.github.io/generated/share/project-quest-permeation-experiments.jpg?v=1797911834">
     <meta property="og:image:width" content="1008">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="The author inside the QUEST vacuum vessel, the tokamak in section with its wall probes, and a probe that counts the hydrogen atoms passing through its membrane.">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="static/favicon.ico">
-    <link rel="stylesheet" href="styles/styles.css?v=1797909369">
+    <link rel="stylesheet" href="styles/styles.css?v=1797911834">
     <script type="speculationrules">
     {"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}
     </script>
     
     <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" href="styles/rail.css?v=1797909369" />
-    <link rel="stylesheet" href="styles/project.css?v=1797909369" />
+    <link rel="stylesheet" href="styles/rail.css?v=1797911834" />
+    <link rel="stylesheet" href="styles/project.css?v=1797911834" />
 
 </head>
 
@@ -235,10 +263,22 @@ function setupHeaderScrollTitle() {
     window.addEventListener('resize', updateHeaderHeight);
 }
 
-// The language list closes like a menu: a click elsewhere or Escape.
+// The language list closes like a menu: a click elsewhere or Escape. A language picked in it is kept for the
+// next visits (partials/language_pick.html); the middle button, which opens a new tab, counts as a pick too.
 function setupLanguageMenu() {
     const menu = document.querySelector('.lang-menu');
     if (!menu) return;
+    const keep = (e) => {
+        const link = e.target.closest('.lang-list a');
+        if (!link || e.button > 1) return;
+        try {
+            localStorage.setItem('cvLang', link.hreflang);
+        } catch (err) {
+            return;
+        }
+    };
+    menu.addEventListener('click', keep);
+    menu.addEventListener('auxclick', keep);
     document.addEventListener('click', (e) => {
         if (menu.open && !menu.contains(e.target)) menu.open = false;
     });
@@ -263,7 +303,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
     initNavbarChrome();
 }
     </script>
-    <script src="scripts/scroltotop.js?v=1797909369"></script>
+    <script src="scripts/scroltotop.js?v=1797911834"></script>
 
     <!-- Floating button to go back to the top -->
     <button class="scroll-to-top-button" id="scrollToTopButton" type="button" aria-label="Back to top" aria-hidden="true">
@@ -335,7 +375,7 @@ if (document.readyState === 'loading' && !document.querySelector('.site-header')
                 <div class="project-mobile-actions">
                     <a href="projects.html#quest-permeation-experiments" class="back-link back-link--mobile">← Projects</a>
                 </div>
-                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Tokamak diagnostic</p><h1 class="project-title">Permeation Experiments in QUEST</h1><p class="project-subtitle">Measuring the atomic and ionic hydrogen flux that reaches the walls of a steady-state tokamak.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="The author inside the QUEST vacuum vessel, the tokamak in section with its wall probes, and a probe that counts the hydrogen atoms passing through its membrane." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/quest-permeation-experiments.webp?v=1797909369" width="960"/><img alt="The author inside the QUEST vacuum vessel, the tokamak in section with its wall probes, and a probe that counts the hydrogen atoms passing through its membrane." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/quest-permeation-experiments-dark.webp?v=1797909369" width="960"/><figcaption>Membrane probes in the wall of QUEST catch the hydrogen that reaches it. Left: inside the vessel in 2014, during the installation of a probe. Vessel and probe positions are drawn to scale.
+                <div id="projectContainer" class="project-content"><header class="project-header"><p class="project-kicker">Tokamak diagnostic</p><h1 class="project-title">Permeation Experiments in QUEST</h1><p class="project-subtitle">Measuring the atomic and ionic hydrogen flux that reaches the walls of a steady-state tokamak.</p></header><section class="project-layout flow"><figure class="project-figure"><img alt="The author inside the QUEST vacuum vessel, the tokamak in section with its wall probes, and a probe that counts the hydrogen atoms passing through its membrane." class="theme-light" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/quest-permeation-experiments.webp?v=1797911834" width="960"/><img alt="The author inside the QUEST vacuum vessel, the tokamak in section with its wall probes, and a probe that counts the hydrogen atoms passing through its membrane." class="theme-dark" decoding="async" fetchpriority="high" height="600" loading="lazy" src="generated/project-cards/quest-permeation-experiments-dark.webp?v=1797911834" width="960"/><figcaption>Membrane probes in the wall of QUEST catch the hydrogen that reaches it. Left: inside the vessel in 2014, during the installation of a probe. Vessel and probe positions are drawn to scale.
 </figcaption></figure><article class="project-body"><p>From 2013 to 2017 I was a member of the QUEST spherical tokamak team at
 Kyushu University. My work there was about one question: how much hydrogen is
 the wall really taking in, and where? To answer it I used permeation membrane
@@ -387,7 +427,7 @@ one head: a monitor for both the atomic and the ionic hydrogen flux to
 plasma-facing components. It covers fluxes from 10¹⁶ to more than
 10²⁰ H m⁻² s⁻¹ with a 0.1–0.5 s response. A preparation chamber cleans the
 membrane with argon plasma, and visible spectroscopy gives an absolute
-calibration.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: Inside the QUEST vacuum vessel." class="thumb" type="button"><img alt="" data-full="/projects/quest-permeation-experiments/quest-vessel-2014.jpg" decoding="async" height="1067" loading="lazy" src="generated/pages/projects/quest-permeation-experiments/quest-vessel-2014.jpg.webp?v=1797909369" width="1600"/></button><figcaption>Inside the QUEST vacuum vessel.</figcaption></figure></div></div>
+calibration.</p></section><h2 class="project-section-title" id="gallery">Gallery</h2><div class="gallery"><figure><button aria-label="Enlarge: Inside the QUEST vacuum vessel." class="thumb" type="button"><img alt="" data-full="/projects/quest-permeation-experiments/quest-vessel-2014.jpg" decoding="async" height="1067" loading="lazy" src="generated/pages/projects/quest-permeation-experiments/quest-vessel-2014.jpg.webp?v=1797911834" width="1600"/></button><figcaption>Inside the QUEST vacuum vessel.</figcaption></figure></div></div>
 
                 
                 <section class="project-end" aria-labelledby="project-end-title">
@@ -427,9 +467,9 @@ calibration.</p></section><h2 class="project-section-title" id="gallery">Gallery
                     <a class="project-next-card" href="projects/x-ray-filter-inspection/">
                         <span class="project-next-picture">
 
-                            <img class="theme-light" src="generated/project-cards/x-ray-filter-inspection.webp?v=1797909369" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-light" src="generated/project-cards/x-ray-filter-inspection.webp?v=1797911834" alt="" width="960" height="600" loading="lazy" decoding="async">
 
-                            <img class="theme-dark" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797909369" alt="" width="960" height="600" loading="lazy" decoding="async">
+                            <img class="theme-dark" src="generated/project-cards/x-ray-filter-inspection-dark.webp?v=1797911834" alt="" width="960" height="600" loading="lazy" decoding="async">
 
                         </span>
                         <span class="project-next-words">
@@ -745,7 +785,7 @@ calibration.</p></section><h2 class="project-section-title" id="gallery">Gallery
 </script>
 
 
-  <script defer src="scripts/project_detail_ui.js?v=1797909369"></script>
+  <script defer src="scripts/project_detail_ui.js?v=1797911834"></script>
 
 </body>
 
